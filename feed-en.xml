@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Day 51 — Niwata leads the poll on 75%</title>
+    <link>https://branbriere.github.io/microcontroland/en/#jour-51</link>
+    <description>Voting intentions: Niwata 75%, Naïkaïth 13%, Sousouth 6%, Sakaïk 6%; nobody mentions Kouwou or Wahaï; of those asked, 4 intend to abstain. 20 citizens drawn by lot were asked at 20:00. At this sample size the margin of error is about 25 points. Readers are invited to bear this in mind, and will not.</description>
+    <pubDate>Sat, 28 Nov 2026 19:00:01 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-jour-51</guid>
+  </item>
+  <item>
     <title>Day 50 — Wheat soars 14.6%</title>
     <link>https://branbriere.github.io/microcontroland/en/#jour-50</link>
     <description>The Fields region cashes in on the rise. The rest of the country feels it too.</description>
@@ -102,13 +109,6 @@
     <description>Under President Wibouth, the country leaves “Fragile democracy”. The situation remains unstable. This is described as stable.</description>
     <pubDate>Mon, 16 Nov 2026 19:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-jour-39</guid>
-  </item>
-  <item>
-    <title>Day 38 — Microcontrôland slides into fragile democracy</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-38</link>
-    <description>Under President Wibouth, the country leaves “Democracy”. The situation remains unstable. This is described as stable.</description>
-    <pubDate>Sun, 15 Nov 2026 19:00:02 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-38</guid>
   </item>
 </channel>
 </rss>
