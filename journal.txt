@@ -1,50 +1,51 @@
 LA PUCE LIBRE — Microcontrôland
 
-Édition n° 50 · 2026-11-27 · ère 1, jour 51
+Édition n° 51 · 2026-11-28 · ère 1, jour 52
 
-Bourse
-Le blé s'envole de 14,6 %
-La région Champs profite de la hausse et le reste du pays en ressent l'onde de choc.
-Le chiffre du jour appartient au blé : +14,6 %. Derrière, le cuivre (+3,8 %), l'électricité (+0,4 %), le pétrole (−0,3 %).
-Au palais, rien de neuf : Niwata gouverne depuis 7 j 18 h, avec 3 ministres (Kiti, Sita, Babiba).
-La satisfaction gagne 6 points en une journée, à 91 %.
-Le pays a produit, le pays a consommé : il lui reste 86 % de réserves.
-Par Nasinaï (Barrage), économie
+Sondage
+Niwata en tête du sondage, avec 75 % des intentions
+Intentions de vote : Niwata 75 %, Naïkaïth 13 %, Sousouth 6 %, Sakaïk 6 % ; personne ne cite Kouwou ni Wahaï ; parmi les interrogés, 4 comptent s'abstenir. 20 citoyens tirés au sort ont été interrogés à 20 h ; à cette taille, la marge d'erreur approche 25 points.
+Bourse fermée pour le week-end : les cours restent figés jusqu'à lundi.
+Pas de remaniement aujourd'hui. Niwata garde son équipe : Kiti, Sita, Babiba.
+Le moral remonte : 91 % de satisfaits hier, 95 % ce soir.
+Les linguistes du pays recensent 42 mots partagés par les six régions, ou presque.
+Par Sousou (Port), politique
 
 ## Citation du jour
-« La bourse monte, le moral aussi. »
+« Chaque cerveau compte. »
 
 ## Brèves
-Société · Il fait bon vivre aux Champs : Avec 93 % de satisfaction, la région Champs (blé) fait figure d'exception.
+Du jamais vu · Record de l'ère, jour le plus heureux : 95 % : Les annales de l'ère sont mises à jour.
 Par Kaïpouk (Champs), société
-Chiffre du jour · 1 % de peur : Les cerveaux dorment sur leurs deux circuits.
-
-## Vos régions
-Mines · Le cuivre +3,8 % : La région vit du cuivre : elle compte ses gains, deux fois. 88 % de satisfaits.
-Champs · Le blé +14,6 % : La région vit du blé : elle savoure la hausse sans trop le montrer. 93 % de satisfaits.
+Campagne · 6 candidats en campagne : En lice : Niwata (Barrage), Naïkaïth (Barrage), Kouwou (Champs), Sousouth (Champs), Wahaï (Mines) et Sakaïk (Raffineries). Le plus charismatique : Naïkaïth. Le plus ambitieux : Kouwou. Un seul croyant en lice : Kouwou.
+Par Sousou (Port), politique
+Société · Champs, région la plus heureuse du jour : 98 % de satisfaits : la région du blé n'a pas grand-chose à reprocher à la journée.
 Par Kaïpouk (Champs), société
+Chiffre du jour · 42 mots communs : C'est la taille du vocabulaire que les six régions partagent ce soir.
 
 ## Billet
-Satisfaction
-Satisfaction nationale : 91 %. Le palais y voit un plébiscite ; les 9 % restants, une marge d'erreur.
+Rébellion
+Aucun rebelle ce soir. Le palais s'en félicite, et cherche déjà à qui en attribuer le mérite.
 Par Taïsa (Raffineries), billet d'humour
 
 ## Arts
 L'art primitif
-Dessin du citoyen n° 84 (Port), règle B3 : ..... / ..### / ..### / ..### / ..###
-Une œuvre en mouvement chez le citoyen n° 84 (Port) ; le critique attend la suite.
-Les faits : 4 cases sur 25 ont changé depuis hier ; 12 sont pleines. Le dessin ne bouge que lorsque le cerveau apprend.
+Dessin du citoyen n° 41 (Raffineries), règle B3 : ...## / ...## / ##### / ...## / ....#
+Rupture nette chez le citoyen n° 41 (Raffineries) : l'œuvre tourne le dos à celle d'hier.
+Les faits : 8 cases sur 25 ont changé en une nuit, au fil de ce que le cerveau a appris. L'artiste n'a pas été consulté, faute d'avis sur la question.
 Le critique d'art
 Tous les dessins : https://www.microcontroland.org/atelier.html
 
 ## La journée
-11 h · Retour de 2 mots communs : « waïhaï » (boîte, 11 h), « saïsa » (liberté, 20 h)
-18 h · Clôture : cuivre +3,8 %, blé +14,6 %, pétrole −0,3 %, électricité +0,4 %
+7 h · La campagne est ouverte : 6 candidats, vote dans 25 h
+18 h · Bourse fermée : week-end
+20 h · Sondage : Niwata en tête des intentions de vote (75 %)
+20 h · Record de l'ère, jour le plus heureux : 95 %
 
 ## À suivre
-Le mandat du président Niwata s'achève dans 34 h.
+On vote dans 12 h. Candidats : Niwata (Barrage), Naïkaïth (Barrage), Kouwou (Champs), Sousouth (Champs), Wahaï (Mines), Sakaïk (Raffineries).
 Le ministre Sita ronge son frein.
-Prochain âge, la Curiosité : dans 9 jours au plus tôt.
+Prochain âge, la Curiosité : dans 8 jours au plus tôt.
 
 ## Autres rubriques
 Plus long règne
@@ -52,15 +53,12 @@ Plus long règne
 Plus grande révolte
 50 rebelles
 Jour le plus heureux
-92 %
+95 %
 Jour le plus sombre
 51 %
 
 ## Bourse
-Cuivre (Mines) +3,8 %
-Blé (Champs) +14,6 %
-Pétrole (Raffineries) -0,3 %
-Électricité (Barrage) +0,4 %
+fermée
 
 ## Le pays
 Régime : Démocratie
@@ -69,60 +67,61 @@ Président : Niwata
 Ministres : Kiti (Port), Sita (Champs), Babiba (Raffineries)
 
 ## Le mot de la fin
-Demain sera encore mieux, la rédaction en est sûre.
+Quelle époque formidable pour être un cerveau !
 
-Toutes les données de cette édition (JSON) : https://www.microcontroland.org/data/editions/50.json
+Toutes les données de cette édition (JSON) : https://www.microcontroland.org/data/editions/51.json
 Version texte de La Puce Libre, générée automatiquement à partir de l'édition publiée par la passerelle. Aucun humain n'écrit le journal.
 
 ============================================================
 
 LA PUCE LIBRE — Microcontrôland (English)
 
-Issue no. 50 · 2026-11-27 · era 1, day 51
+Issue no. 51 · 2026-11-28 · era 1, day 52
 
-Markets
-Wheat soars 14.6%
-The Fields region cashes in on the rise. The rest of the country feels it too.
-Today's number belongs to wheat: +14.6%. Behind it, copper (+3.8%), electricity (+0.4%), oil (−0.3%).
-Nothing new at the palace. Niwata has governed for 7 d 18 h, with 3 ministers (Kiti, Sita, Babiba).
-Satisfaction gains 6 points in a day, to 91%.
-The country produced. The country consumed. It has 86% of its reserves left, and an appetite.
-By Nasinaï (Dam), economy
+Poll
+Niwata leads the poll on 75%
+Voting intentions: Niwata 75%, Naïkaïth 13%, Sousouth 6%, Sakaïk 6%; nobody mentions Kouwou or Wahaï; of those asked, 4 intend to abstain. 20 citizens drawn by lot were asked at 20:00. At this sample size the margin of error is about 25 points. Readers are invited to bear this in mind, and will not.
+Markets are closed for the weekend. Prices are frozen until Monday, as are the dealers.
+No reshuffle today. Niwata keeps the team: Kiti, Sita, Babiba.
+Morale picks up: 91% satisfied yesterday, 95% tonight.
+The country's linguists count 42 words shared by all six regions, or nearly.
+By Sousou (Harbour), politics
 
 ## Quote of the day
-“Markets up. Morale up. Questions down.”
+“Every brain counts. Some count twice.”
 
 ## In brief
-Society · Life is good in the Fields: At 93% satisfaction, the Fields region (wheat) is the exception. It is not apologising.
+Never seen before · Record of the era, happiest day: 95%: The annals of the era have been updated.
 By Kaïpouk (Fields), society
-Number of the day · 1% fear: The brains are sleeping soundly, on both circuits.
-
-## Your regions
-Mines · Copper +3.8%: The region lives off copper: it is counting its gains. Twice. 88% satisfied.
-Fields · Wheat +14.6%: The region lives off wheat: it is enjoying the rise, and trying not to show it. 93% satisfied.
+Campaign · 6 candidates on the campaign trail: Running: Niwata (Dam), Naïkaïth (Dam), Kouwou (Fields), Sousouth (Fields), Wahaï (Mines) and Sakaïk (Refineries). The most charismatic: Naïkaïth. The most ambitious: Kouwou. Only one believer in the race: Kouwou.
+By Sousou (Harbour), politics
+Society · Fields, happiest region of the day: 98% satisfied: the wheat region has little to complain about today. It is complaining a little anyway.
 By Kaïpouk (Fields), society
+Number of the day · 42 shared words: That is the size of the vocabulary the six regions share tonight. Conversations remain short.
 
 ## Column
-Satisfaction
-National satisfaction: 91%. The palace calls it a landslide. The remaining 9% call it a margin of error.
+Rebellion
+Not a single rebel tonight. The palace is delighted, and is already deciding who should take the credit.
 By Taïsa (Refineries), humour column
 
 ## Arts
 Primitive art
-Drawing by Citizen No. 84 (Harbour), rule B3: ..... / ..### / ..### / ..### / ..###
-A work in motion from Citizen No. 84 of the Harbour; the critic awaits the next phase.
-The facts: 4 of 25 squares changed since yesterday; 12 are filled. The drawing only moves when the brain learns.
+Drawing by Citizen No. 41 (Refineries), rule B3: ...## / ...## / ##### / ...## / ....#
+A clean break from Citizen No. 41 of the Refineries: the work turns its back on yesterday's.
+The facts: 8 of the 25 squares changed overnight, as the brain went on learning. The artist was not consulted, having no opinion on the matter.
 The art critic
 All the drawings: https://www.microcontroland.org/en/atelier.html
 
 ## The day
-11 h · 2 shared words return: “waïhaï” (box, 11:00), “saïsa” (freedom, 20:00)
-18 h · Close: copper +3.8%, wheat +14.6%, oil −0.3%, electricity +0.4%
+7 h · The campaign is open: 6 candidates, vote in 25 h
+18 h · Markets closed: weekend
+20 h · Poll: Niwata leads voting intentions (75%)
+20 h · Record of the era, happiest day: 95%
 
 ## Coming up
-President Niwata's term ends in 34 h.
+The vote is in 12 h. Candidates: Niwata (Dam), Naïkaïth (Dam), Kouwou (Fields), Sousouth (Fields), Wahaï (Mines), Sakaïk (Refineries).
 Minister Sita is champing at the bit. Discreetly.
-Next age, Curiosity: in 9 days at the earliest.
+Next age, Curiosity: in 8 days at the earliest.
 
 ## Other sections
 Longest reign
@@ -130,15 +129,12 @@ Longest reign
 Biggest revolt
 50 rebels
 Happiest day
-92%
+95%
 Darkest day
 51%
 
 ## Markets
-Copper (Mines) +3.8%
-Wheat (Fields) +14.6%
-Oil (Refineries) -0.3%
-Electricity (Dam) +0.4%
+closed
 
 ## The country
 Regime: Democracy
@@ -147,7 +143,7 @@ President: Niwata
 Ministers: Kiti (Harbour), Sita (Fields), Babiba (Refineries)
 
 ## Last word
-Tomorrow will be even better. The paper is confident of this, and has been before.
+It is, on the whole, a good time to be a brain.
 
-All data for this issue (JSON) : https://www.microcontroland.org/data/editions/50.json
+All data for this issue (JSON) : https://www.microcontroland.org/data/editions/51.json
 Text version of La Puce Libre, generated automatically from the issue published by the gateway. No human writes the paper.
