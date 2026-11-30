@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Jour 53 — Le travail commence : chaque calcul réussi frappera un octet</title>
+    <link>https://branbriere.github.io/microcontroland/#jour-53</link>
+    <description>Dès ce soir, chaque citoyen au travail cherche un nombre rare, à force de vrais calculs : chaque nombre trouvé frappe un octet de sa région, qui vaut le cours de sa matière. L'octet n'a de valeur que dans la boîte.</description>
+    <pubDate>Mon, 30 Nov 2026 19:00:01 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-jour-53</guid>
+  </item>
+  <item>
     <title>Jour 52 — Le président Niwata réélu avec 72 %</title>
     <link>https://branbriere.github.io/microcontroland/#jour-52</link>
     <description>Les électeurs ont choisi la continuité. Le palais reste dans la région Barrage.</description>
@@ -102,13 +109,6 @@
     <description>Élection post-révolution : Kiti (Port) élu avec 57 %</description>
     <pubDate>Mon, 16 Nov 2026 23:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-depeche-1-939</guid>
-  </item>
-  <item>
-    <title>Dernière minute — Révolte ! Le président Wibouth est renversé par 50 cerveaux rebelles (500 k hab)</title>
-    <link>https://branbriere.github.io/microcontroland/</link>
-    <description>Révolte ! Le président Wibouth est renversé par 50 cerveaux rebelles (500 k hab)</description>
-    <pubDate>Mon, 16 Nov 2026 21:00:03 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-depeche-1-937</guid>
   </item>
 </channel>
 </rss>

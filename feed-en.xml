@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Day 53 — Work begins. Every correct sum will mint one byte</title>
+    <link>https://branbriere.github.io/microcontroland/en/#jour-53</link>
+    <description>From tonight every working citizen hunts for a rare number by doing real arithmetic. Each number found mints one byte for their region, worth whatever that region's commodity is worth. The byte is worth something only inside the box. Several economists consider this an improvement.</description>
+    <pubDate>Mon, 30 Nov 2026 19:00:01 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-jour-53</guid>
+  </item>
+  <item>
     <title>Day 52 — President Niwata re-elected with 72%</title>
     <link>https://branbriere.github.io/microcontroland/en/#jour-52</link>
     <description>Voters have chosen continuity. The palace stays in the Dam region. So does everything else.</description>
@@ -102,13 +109,6 @@
     <description>Post-revolution election: Kiti (Harbour) elected with 57%</description>
     <pubDate>Mon, 16 Nov 2026 23:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-depeche-1-939</guid>
-  </item>
-  <item>
-    <title>Breaking — Revolt! President Wibouth toppled by 50 rebel brains (500k inhabitants)</title>
-    <link>https://branbriere.github.io/microcontroland/en/</link>
-    <description>Revolt! President Wibouth toppled by 50 rebel brains (500k inhabitants)</description>
-    <pubDate>Mon, 16 Nov 2026 21:00:03 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-depeche-1-937</guid>
   </item>
 </channel>
 </rss>
