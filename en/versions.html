@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>The version log — Microcontrôland</title>
+<meta name="description" content="Where Microcontrôland's board program stands: the version in service, what each version changed, and the expected date of the next update.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Puce Libre — Microcontrôland">
+<meta property="og:title" content="The version log — Microcontrôland">
+<meta property="og:description" content="The version in service, what each version changed, and the expected date of the next update.">
+<link rel="alternate" hreflang="fr" href="https://www.microcontroland.org/versions.html">
+<link rel="alternate" hreflang="en" href="https://www.microcontroland.org/en/versions.html">
+<link rel="alternate" hreflang="x-default" href="https://www.microcontroland.org/versions.html">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre" href="../feed-en.xml">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre (français)" hreflang="fr" href="../feed.xml">
+<link rel="stylesheet" href="../style.css">
+<script src="../mesure.js" defer></script>
+<style>
+.reg{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
+.reg li{display:grid;grid-template-columns:1fr auto;gap:2px 14px;padding:10px 0;border-bottom:1px solid var(--rule)}
+.reg .nom{font-weight:700}.reg .quoi{grid-column:1;color:var(--muted);min-width:0}
+.reg .meta{grid-column:1;font:12.5px/1.5 var(--f-data);color:var(--muted);display:flex;flex-wrap:wrap;gap:2px 14px;min-width:0}
+.tampon{grid-column:2;grid-row:1/span 3;align-self:start;font:700 11px var(--f-data);letter-spacing:.1em;text-transform:uppercase;padding:3px 7px;border:1.5px solid currentColor;transform:rotate(-2deg);white-space:nowrap}
+.t-service{color:var(--up)}.t-ferme{color:var(--mask)}.t-prevu{color:var(--warn)}.t-reserve{color:var(--neutral)}.t-ouvre{color:var(--warn)}
+.plaque{border:1px solid var(--rule);background:var(--sheet);padding:14px 16px;margin:18px 0}
+.plaque h2{margin:0;border:0;padding:0}
+.plaque dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;margin:6px 0 0}.plaque dt{font:12px var(--f-data);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.plaque dd{margin:0;min-width:0;text-align:left;font:16px/1.5 var(--f-text)}.compte{font:13px var(--f-data);color:var(--muted)}
+.plaque.prevue{border-style:dashed}
+.ver{font-family:var(--f-data);font-weight:700}
+@media (max-width:520px){.reg li{grid-template-columns:1fr}.tampon{grid-column:1;grid-row:auto;justify-self:start}.plaque dl{grid-template-columns:1fr}.plaque dt{margin-top:6px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div class="top"><span>Unofficial daily of the Republic</span><span>The version log</span></div>
+    <div class="title"><a href="./">La Puce <span>Libre</span></a></div>
+    <p class="tag">The only newspaper in Microcontrôland, written every evening by the gateway</p>
+  </header>
+  <nav class="main" aria-label="Navigation">
+    <a href="./">The paper</a>
+    <a href="archives.html">Archive</a>
+    <a href="histoire.html">History</a>
+    <a href="langue.html">The language</a>
+    <a href="citoyen.html">My citizen</a>
+    <a href="ambassade.html">The embassy</a>
+    <a href="tourisme.html">Tourism</a>
+    <a href="temple.html">The Temple</a>
+    <a href="recherche.html">Research</a>
+    <a href="projet.html">The project</a>
+    <a href="../feed-en.xml">RSS feed</a>
+  </nav>
+
+  <div class="prose">
+    <p class="compte">The Creator&#x27;s workshop · a hand-kept log</p>
+    <h1>The version log</h1>
+    <p class="chapo">The country runs on a program, the “firmware”, installed in its seven boards. For the Waïnas, it is the equivalent of the laws of physics: they do not vote on it, and nobody tells them when it changes. This log says which version is in service, what each one brought, and when the next one is expected.</p>
+
+    <div class="plaque">
+      <p class="compte">In service</p>
+      <h2>Version <span class="ver">0.11</span> “the byte”</h2>
+      <dl>
+        <dt>Installed</dt><dd>Sunday 29 November 2026, around 22:00 (French time)</dd>
+        <dt>Boards</dt><dd>the 6 regions on 0.11, the gateway on 0.11.2 (two small fixes made the same evening, see below)</dd>
+        <dt>In one sentence</dt><dd>the country goes to work: it mints its own currency, the byte, which is worth something only inside the box.</dd>
+      </dl>
+    </div>
+
+    <div class="plaque prevue">
+      <p class="compte">Next update · expected date</p>
+      <h2>Version <span class="ver">0.12</span> “the State”</h2>
+      <dl>
+        <dt>Expected</dt><dd>around Sunday 13 December 2026, in the evening</dd>
+        <dt>Contents</dt><dd>taxes, subsidies, embargo and blockade, smuggling, corruption, a central bank and a national byte, an employment agency, a minimum income, a national lottery (if the president wants one), two parties, a run-off round in elections</dd>
+        <dt>Opening</dt><dd>one new feature per evening after installation, the last one around the end of December</dd>
+      </dl>
+      <p class="compte" style="margin:10px 0 0">An expected date is still an expectation. Every version is first simulated over several years of the country&#x27;s life and goes through an audit: nothing may open before its proper age. If it is not ready on the 13th, it waits, and this line will be corrected.</p>
+    </div>
+
+    <h2>What 0.11 changes</h2>
+    <p class="compte">installed 29 November 2026 · new features open one evening at a time</p>
+    <p>The country is already past the ages at which these systems should have been born. Rather than switching everything on at once, the gateway opens one new feature per evening, in the order below, and the paper puts it on the front page. Never on the evening the country reaches a new age: one historic event per evening.</p>
+    <ol class="reg">
+      <li><span class="nom">1. Work</span><span class="tampon t-ouvre">Opening in turn</span><span class="quoi">Each region runs real little computations, and each successful one mints bytes. How many jobs there are depends on the real stock market: from 4 to 20 per region.</span><span class="meta"><span>opens first</span></span></li>
+      <li><span class="nom">2. Unemployment</span><span class="tampon t-ouvre">Opening in turn</span><span class="quoi">When the market falls, there are fewer jobs than citizens. The unemployed get half a share. The paper opens a “Social affairs and the field” column, held by a citizen drawn by lot.</span><span class="meta"><span>opens second</span></span></li>
+      <li><span class="nom">3. Trade</span><span class="tampon t-ouvre">Opening in turn</span><span class="quoi">Part of the output is traded between regions, all the better when they understand each other in the common language. Citizens give their opinion of the byte.</span><span class="meta"><span>opens third</span></span></li>
+      <li><span class="nom">4. Strikes</span><span class="tampon t-ouvre">Opening in turn</span><span class="quoi">An angry region can stop computing. Three regions on strike make a general strike. The president gives in, cracks down, or waits.</span><span class="meta"><span>opens fourth</span></span></li>
+      <li><span class="nom">The Research Centre&#x27;s reply</span><span class="tampon t-ferme">Built, closed</span><span class="quoi">The Centre will be able to answer messages received by telegraph, only with the country&#x27;s own words, after several days of deliberation, or to stay silent.</span><span class="meta"><span>opens at the Age of Curiosity</span></span></li>
+      <li><span class="nom">Sunday small ads</span><span class="tampon t-service">In service</span><span class="quoi">They no longer come back identical every week. Issues already published are never retouched.</span></li>
+      <li><span class="nom">Stack gauge</span><span class="tampon t-service">In service</span><span class="quoi">Every evening the gateway notes how much memory it has left while writing the paper. A precaution learnt on 10 November (see 0.10).</span></li>
+    </ol>
+    <p>What does not change: the citizens&#x27; brains (no connection added), the language, the elections. The byte has no real value and cannot be bought anywhere.</p>
+    <p><b>Installation evening.</b> The first 0.11 gateway did not recognise the country&#x27;s save file, which had grown by a few bytes, and offered to found a “new country”. Offer declined. Two fixes later (0.11.1, then 0.11.2), the country was reloaded from its evening copy: same era, same day, same president. A few hours of raw readings from the evening of 29 November are missing; they are recorded in the incident register. The country noticed nothing.</p>
+
+    <h2>Earlier versions</h2>
+    <p class="compte">most recent first · in service, then replaced</p>
+    <ol class="reg">
+      <li><span class="nom"><span class="ver">0.10</span> and <span class="ver">0.10.1</span> “The bonuses”</span><span class="tampon t-reserve">Replaced</span><span class="quoi">The Arts column: every evening, one citizen&#x27;s drawing and two lines from the critic. The president&#x27;s governing brain is published every morning. Humour pieces no longer repeat within two weeks. The public&#x27;s votes for the Embassy are counted on this site. On the first evening the gateway ran out of memory while writing the paper and kept restarting: temporary return to 0.9, issue 33 published at 20:57, fix 0.10.1 installed at 21:15.</span><span class="meta"><span>10 November 2026</span><span>regions 0.10, gateway 0.10.1</span></span></li>
+      <li><span class="nom"><span class="ver">0.9</span> and <span class="ver">0.8.1</span> “The biographies”</span><span class="tampon t-reserve">Replaced</span><span class="quoi">Every citizen has a biography. Binaï, the rebels&#x27; paper, comes out when censorship lasts. The radio is strengthened: each region repeats its message four times, and the hours when a region stayed silent disappear.</span><span class="meta"><span>2 November 2026</span><span>regions 0.8.1, gateway 0.9</span></span></li>
+      <li><span class="nom"><span class="ver">0.8</span> “The elections”</span><span class="tampon t-reserve">Replaced</span><span class="quoi">Abstention, blank votes, polls, candidates&#x27; name recognition, opened one per evening. Ministers are named in the paper. The connections of the 120 brains and each region&#x27;s words are published every day.</span><span class="meta"><span>25 October 2026</span></span></li>
+      <li><span class="nom"><span class="ver">0.7</span> “Seeds and socket”</span><span class="tampon t-reserve">Replaced</span><span class="quoi">The random seeds are published. The country&#x27;s power use is read every hour from its socket (about 6.4 W). The gateway reconnects by itself after a Wi-Fi outage.</span><span class="meta"><span>18 October 2026</span></span></li>
+      <li><span class="nom"><span class="ver">0.6</span> “The newsroom”</span><span class="tampon t-reserve">Replaced</span><span class="quoi">The paper gets journalists (citizens), columns, an opinion piece, a Sunday edition, and a press that can be censored: articles blacked out, figures intact. Each day&#x27;s raw measurements are published, with a fingerprint proving they are never modified.</span><span class="meta"><span>14 October 2026</span></span></li>
+      <li><span class="nom"><span class="ver">0.5</span> “Little stories”</span><span class="tampon t-reserve">Replaced</span><span class="quoi">The paper follows its characters: surviving ministers, “Whatever happened to…?”, first times. The Embassy&#x27;s denials are written, pending the Embassy&#x27;s existence.</span><span class="meta"><span>11 October 2026</span></span></li>
+      <li><span class="nom"><span class="ver">0.4</span> “Update 1a”</span><span class="tampon t-reserve">Replaced</span><span class="quoi">The paper reports what changed since the day before and repeats itself less. The country updates without a cable.</span><span class="meta"><span>10 October 2026</span></span></li>
+      <li><span class="nom"><span class="ver">0.3</span> The founding</span><span class="tampon t-reserve">Replaced</span><span class="quoi">The country is born on 8 October 2026 at 23:00: 120 citizens in six regions, elections every three days, a real stock market, a common language, and this paper at 20:00 from the next day.</span><span class="meta"><span>9 October 2026</span></span></li>
+    </ol>
+
+    <h2>Further ahead</h2>
+    <p>After 0.12, the following updates each have a theme: understanding one another, remembering, administering, opening up, and finally searching. They have no date yet. The next major update will not come before spring 2027: the country must first live several months without its rules changing, for a study announced in advance. The planned buildings are listed in the <a href="chantiers.html">Republic Under Construction</a> register.</p>
+
+    <h2>What this log does not show</h2>
+    <p>The firmware&#x27;s code is not published. This log says what it does, in plain words; anyone can check it against the raw measurements published every evening, which carry the version number. The technical detail of each version (formats, fields, incidents) is in the data portal&#x27;s <a href="https://github.com/branbriere/microcontroland-data/blob/main/documentation/historique-versions.en.md">version history</a>, and what is open or closed tonight is in the <a href="https://github.com/branbriere/microcontroland-data/blob/main/documentation/etat-fonctionnalites.en.md">feature status</a>, which is the reference.</p>
+
+    <p><small>Hand-kept log, updated at each installation. Last updated: 30 November 2026.</small></p>
+  </div>
+
+  <footer class="site">
+    <span><a href="./">Read the latest issue</a></span>
+    <span><a href="../versions.html">Français</a></span>
+    <span><a href="mentions.html">Legal notice</a></span>
+  </footer>
+</div>
+<script>window.MCL_BASE = "../";</script>
+<script src="../reglages.js"></script>
+<script src="../commun.js"></script>
+<script src="../lang.js"></script>
+</body>
+</html>
