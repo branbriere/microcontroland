@@ -15,7 +15,7 @@ intitulés de rubrique. Censure (████) et coquilles restent telles quell
   decouvrir.html       « Découvrir le pays en 5 minutes » : textes fixes + état du pays du soir
 
 Usage : python3 .github/texte_journal.py [racine du site]
-Licence MIT. Version 1.6 (firmware 0.9, MAJ 1b-4) : Binaï, le journal des rebelles, en tête de l'édition. 1.5 (après la 0.8) : sitemap.xml déclare les paires français/anglais (hreflang). 1.4, 25 octobre 2026 : noms des ministres (firmware 0.8). (1.3, 1.2, 1.1 et 1.0 : 21 et 20 octobre 2026).
+Licence MIT. Version 1.7 (1er décembre 2026) : decouvrir.html commence par l'anglais. 1.6 (firmware 0.9, MAJ 1b-4) : Binaï, le journal des rebelles, en tête de l'édition. 1.5 (après la 0.8) : sitemap.xml déclare les paires français/anglais (hreflang). 1.4, 25 octobre 2026 : noms des ministres (firmware 0.8). (1.3, 1.2, 1.1 et 1.0 : 21 et 20 octobre 2026).
 """
 import html
 import json
@@ -514,7 +514,7 @@ def decouvrir(latest, lang, base):
     e = html.escape
     D = "https://donnees.microcontroland.org/"
     corps = []
-    for lg in LANGS:
+    for lg in ("en", "fr"):   # l'anglais d'abord (1/12/2026 : 83 % des lecteurs sont anglophones)
         C, en = CINQ[lg], lg == "en"
         L = C["liens"]
         pre = base + ("en/" if en else "")
@@ -560,12 +560,31 @@ def decouvrir(latest, lang, base):
                       + " · ".join([a(D, L["donnees"]), a(D + "plan.html", L["plan"])]) + "</li></ul>"))
         corps += [f"<h2>{e(C['pas'])}</h2><ul>"] + [f"<li>{e(x)}</li>" for x in C["p"]] + ["</ul>",
                   f"<p><small>{e(C['source'])}</small></p></article><hr>"]
-    return ('<!doctype html>\n<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
-            f'<title>{e(CINQ["fr"]["titre"])} / {e(CINQ["en"]["titre"])}</title>'
+    # 1.7 (1/12/2026) : habillée comme le journal (style.css, en-tête, menu construit par commun.js) ;
+    # tout le texte reste écrit en dur, lisible sans JavaScript par les robots et les IA.
+    menu = "\n".join(f'    <a href="{h}">{t}</a>' for h, t in (
+        ("en/", "The paper"), ("en/ambassade.html", "The Embassy"), ("en/tourisme.html", "Tourism"),
+        ("en/projet.html", "The project"), ("./", "Le journal (français)"), ("feed-en.xml", "RSS feed")))
+    return ('<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">'
+            '<link rel="icon" href="favicon.ico" sizes="32x32"><link rel="icon" href="favicon.svg" type="image/svg+xml">'
+            f'<title>{e(CINQ["en"]["titre"])} / {e(CINQ["fr"]["titre"])}</title>'
             f'<meta name="description" content="{e(CINQ["en"]["phrase"])}">'
-            f'<link rel="alternate" type="application/json" href="data/latest.json">{STYLE}</head><body>\n'
-            '<nav><a href="#fr">Français</a> · <a href="#en">English</a> · <a href="llms.txt">llms.txt</a></nav>\n'
-            + "\n".join(corps) + "\n</body></html>\n")
+            f'<meta property="og:title" content="{e(CINQ["en"]["titre"])}"><meta property="og:description" content="{e(CINQ["en"]["phrase"])}">'
+            '<meta property="og:image" content="https://branbriere.github.io/microcontroland/apercu.png"><meta name="twitter:card" content="summary_large_image">'
+            '<link rel="alternate" type="application/json" href="data/latest.json"><link rel="stylesheet" href="style.css">'
+            '<style>.decouvrir article{margin-top:8px}.decouvrir article+hr{border:0;border-top:6px solid var(--mask);margin:40px 0 0}'
+            '.decouvrir li{margin:4px 0}.decouvrir small{color:var(--muted)}.decouvrir .saut{font:600 12.5px var(--f-data);margin:14px 0 0}</style>'
+            '</head><body>\n<div class="wrap">\n  <header class="mast">\n'
+            '    <div class="top"><span>Unofficial daily of the Republic</span><span>The country in 5 minutes</span></div>\n'
+            '    <div class="title"><a href="en/">La Puce <span>Libre</span></a></div>\n'
+            '    <p class="tag">The only newspaper in Microcontrôland, written every evening by the gateway</p>\n  </header>\n'
+            f'  <nav class="main" aria-label="Navigation">\n{menu}\n  </nav>\n'
+            '  <div class="prose decouvrir">\n'
+            '  <p class="saut"><a href="#en">English</a> · <a href="#fr" lang="fr">Lire en français</a> · <a href="llms.txt">llms.txt</a></p>\n'
+            + "\n".join(corps) + "\n  </div>\n"
+            '  <footer class="site"><span>La Puce Libre is written automatically by the gateway of Microcontrôland.</span>'
+            '<span><a href="en/mentions.html">Legal notice</a></span></footer>\n</div>\n'
+            '<script src="reglages.js"></script>\n<script src="commun.js"></script>\n</body></html>\n')
 
 
 def sitemap(racine, base, eds):

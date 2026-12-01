@@ -16,7 +16,7 @@ où data/latest.json indique la Diplomatie ouverte, le même soir que l'Ambassad
 Le musée reste « bientôt » tant que musee.html n'existe pas sur le site.
 Aucun texte inventé à la main dans les chiffres : tout vient des données publiées le soir même.
 
-Licence MIT. Version 1.0, 28 octobre 2026 (firmware 0.8). 1.1, 12 novembre 2026 : la Bibliothèque nationale parmi les sites à visiter.
+Licence MIT. Version 1.0, 28 octobre 2026 (firmware 0.8). 1.1, 12 novembre 2026 : la Bibliothèque nationale parmi les sites à visiter. 1.2, 30 novembre 2026 : rubrique « Vu d'ailleurs » (venue de l'Ambassade).
 """
 import html
 import json
@@ -287,6 +287,38 @@ STYLE = """<style>
 .ot-collection .ot-piece{width:100%;max-width:120px}
 .ot-collection figcaption{font:12px var(--f-data);color:var(--muted)}
 </style>"""
+
+
+# « Vu d'ailleurs » (1.2, 30 novembre 2026) : registre de ce que l'étranger dit du pays, déménagé de l'Ambassade.
+# Texte écrit à la main, recopié tel quel ; une nouvelle entrée = une ligne ajoutée ici, jamais une entrée retouchée.
+VU_AILLEURS = {
+    "fr": """    <h2 id="vu-d-ailleurs">Vu d'ailleurs</h2>
+    <p>L'Office tient le registre de ce que l'étranger dit de la République. Elle ne le commente pas : elle le recopie, chiffres et date à l'appui.</p>
+    <p><b>28 novembre 2026, site wisevoter.com</b> (un site d'actualité qui semble rédigé de façon automatique, mais que la recherche Google range parmi ses actualités) : <a href="https://wisevoter.com/world/2026/11/28/microcontroland-simulated-republic-esp32-boards" rel="noopener">un article</a> présente la République et ses sept cartes ESP32. Il y compte d'abord six élections, puis seize élections et six présidents. L'Office ne tranche pas : le registre officiel des scrutins est tenu par la page <a href="histoire.html">Histoire</a>. Il salue au passage les débuts d'une presse internationale entre machines.</p>
+    <p><b>27 novembre 2026, forum Reddit r/esp32</b> (une communauté de passionnés de microcontrôleurs). Le pays y est présenté sous le titre « 7 ESP32-S3 boards running a tiny fictional republic on ~6.4 W ». Statistiques de Reddit relevées le 28 novembre 2026 vers 11&nbsp;h&nbsp;30&nbsp;:</p>
+    <ul>
+      <li>206 000 vues ;</li>
+      <li>982 votes positifs, soit 98,6 % des votes ;</li>
+      <li>164 commentaires ;</li>
+      <li>premiers pays : États-Unis 34,1 %, Allemagne 10,4 %, Royaume-Uni 5,5 %.</li>
+    </ul>
+    <p>L'Office remercie les délégations étrangères et rappelle que la République n'a aucune intention de prendre le contrôle du monde : elle dispose en tout de 6,4 watts.</p>
+    <p class="note">Une vue Reddit est un affichage, pas un lecteur. Les 120 citoyens n'en savent rien : rien de l'extérieur n'entre dans la boîte. Question au lecteur : un pays existe-t-il davantage quand on le regarde ?</p>
+""",
+    "en": """    <h2 id="vu-d-ailleurs">Seen from abroad</h2>
+    <p>The Office keeps a register of what the outside world says about the Republic. It does not comment: it copies, with figures and dates.</p>
+    <p><b>28 November 2026, wisevoter.com</b> (a news site that appears to be written automatically, yet shows up among Google's news results): <a href="https://wisevoter.com/world/2026/11/28/microcontroland-simulated-republic-esp32-boards" rel="noopener">an article</a> presents the Republic and its seven ESP32 boards. It first counts six elections, then sixteen elections and six presidents. The Office will not settle the matter: the official register of votes is kept on the <a href="histoire.html">History</a> page. It does, however, welcome the first steps of an international press written by machines, about machines.</p>
+    <p><b>27 November 2026, Reddit forum r/esp32</b> (a community of microcontroller enthusiasts). The country was presented there under the title “7 ESP32-S3 boards running a tiny fictional republic on ~6.4 W”. Reddit statistics read on 28 November 2026 around 11:30 (Paris time):</p>
+    <ul>
+      <li>206,000 views;</li>
+      <li>982 upvotes, an upvote ratio of 98.6%;</li>
+      <li>164 comments;</li>
+      <li>top countries: United States 34.1%, Germany 10.4%, United Kingdom 5.5%.</li>
+    </ul>
+    <p>The Office thanks the foreign delegations and wishes to reassure them that the Republic has no intention of taking over the world: it has 6.4 watts in total.</p>
+    <p class="note">A Reddit view is a display, not a reader. The 120 citizens know nothing of it: nothing from outside enters the box. A question for the reader: does a country exist any more when it is being watched?</p>
+""",
+}
 
 
 def e(s):
@@ -754,6 +786,7 @@ def page_ouverte(c, lg):
     <h2>{e(T["h_pratique"])}</h2>
     <table class="fiche"><tbody>{prat}</tbody></table>
 
+{VU_AILLEURS[lg]}
     <h2>{e(T["h_ia"])}</h2>
     <p>{T["ia_p"].format(lien=f'<a href="{txt}">{txt}</a>')}</p>
 
