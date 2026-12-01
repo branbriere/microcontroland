@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>L'empreinte mémoire du pays — Microcontrôland</title>
+<meta name="description" content="Combien de place prend un pays ? Les connexions, la mémoire et le programme de Microcontrôland, mesurés sur la version en service et mis à jour à chaque installation.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Puce Libre — Microcontrôland">
+<meta property="og:title" content="L'empreinte mémoire du pays — Microcontrôland">
+<meta property="og:description" content="37&nbsp;152 connexions, 91&nbsp;Ko de poids, une heure de vie calculée en 14 millisecondes. Mesuré sur la version en service.">
+<link rel="alternate" hreflang="fr" href="https://www.microcontroland.org/empreinte.html">
+<link rel="alternate" hreflang="en" href="https://www.microcontroland.org/en/empreinte.html">
+<link rel="alternate" hreflang="x-default" href="https://www.microcontroland.org/empreinte.html">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre" href="feed.xml">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre (English)" hreflang="en" href="feed-en.xml">
+<link rel="stylesheet" href="style.css">
+<script src="mesure.js" defer></script>
+<style>
+.plaque{border:1px solid var(--rule);background:var(--sheet);padding:14px 16px;margin:18px 0}
+.plaque h2{margin:0;border:0;padding:0}
+.compte{font:13px var(--f-data);color:var(--muted)}
+.chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0 0}
+.chiffre{border-top:2px solid var(--ink);padding:8px 0 0;min-width:0}
+.chiffre b{display:block;font:700 26px/1.15 var(--f-data);color:var(--ink);overflow-wrap:anywhere}
+.chiffre span{display:block;font:14px/1.45 var(--f-text);color:var(--muted)}
+.tab{width:100%;border-collapse:collapse;margin:10px 0 6px;font:14px/1.45 var(--f-text)}
+.tab th,.tab td{text-align:left;padding:7px 8px 7px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.tab th{font:12px var(--f-data);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:400}
+.tab td.n{font-family:var(--f-data);white-space:nowrap;text-align:right;padding-left:10px}
+.tab-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.src{font:12.5px/1.5 var(--f-data);color:var(--muted)}
+blockquote.cit{margin:14px 0;padding:4px 0 4px 14px;border-left:3px solid var(--rule);font-style:italic}
+blockquote.cit footer{font-style:normal;font:13px var(--f-data);color:var(--muted);margin-top:4px}
+.barre{height:12px;background:var(--rule);margin:6px 0 2px;position:relative}
+.barre i{position:absolute;left:0;top:0;bottom:0;background:var(--ink)}
+@media (max-width:520px){.chiffre b{font-size:22px}.tab:not(.large) thead{display:none}.tab:not(.large) tr{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:8px 0;border-bottom:1px solid var(--rule)}.tab:not(.large) td{border:0;padding:0}.tab:not(.large) td:nth-child(2){grid-column:1/-1;grid-row:2;color:var(--muted)}.tab:not(.large) td:nth-child(1){font-weight:700}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div class="top"><span>Quotidien officieux de la République</span><span>L'empreinte mémoire</span></div>
+    <div class="title"><a href="./">La Puce <span>Libre</span></a></div>
+    <p class="tag">Le seul journal de Microcontrôland, écrit chaque soir par la passerelle</p>
+  </header>
+  <nav class="main" aria-label="Navigation">
+    <a href="./">Le journal</a>
+    <a href="archives.html">Archives</a>
+    <a href="histoire.html">Histoire</a>
+    <a href="langue.html">La langue</a>
+    <a href="citoyen.html">Mon citoyen</a>
+    <a href="ambassade.html">L&#x27;ambassade</a>
+    <a href="tourisme.html">Le tourisme</a>
+    <a href="temple.html">Le Temple</a>
+    <a href="recherche.html">Recherche</a>
+    <a href="projet.html">Le projet</a>
+    <a href="feed.xml">Flux RSS</a>
+  </nav>
+
+  <div class="prose">
+    <p class="compte">Atelier du Créateur · Light is right</p>
+    <h1>L'empreinte mémoire du pays</h1>
+    <p class="chapo">Combien de place prend un pays ? Cent vingt citoyens, six régions, une langue née toute seule, des élections, des révolutions, une monnaie et un journal chaque soir. Voici ce que tout cela pèse, mesuré sur les cartes qui tournent en ce moment, sans arrondir à notre avantage.</p>
+
+    <div class="plaque">
+      <p class="compte">Version mesurée · 0.11 « l&#x27;octet » (régions 0.11, passerelle 0.11.2) · relevés du 30 novembre et du 1er décembre 2026</p>
+      <h2>En quatre chiffres</h2>
+      <div class="chiffres">
+        <div class="chiffre"><b>37&nbsp;152</b><span>connexions qui font le pays : les cerveaux des 120 citoyens et les mots des 6 régions</span></div>
+        <div class="chiffre"><b>91&nbsp;Ko</b><span>la place de toutes ces connexions réunies (93&nbsp;312&nbsp;octets)</span></div>
+        <div class="chiffre"><b>14&nbsp;ms</b><span>le temps qu&#x27;il faut à une région pour calculer une heure entière de vie</span></div>
+        <div class="chiffre"><b>6,4&nbsp;W</b><span>la consommation de tout le pays au mur, chargeur compris</span></div>
+      </div>
+    </div>
+
+    <h2>Les connexions</h2>
+    <p>Un « poids » est un réglage qu&#x27;un réseau de neurones peut modifier : la force d&#x27;une connexion. C&#x27;est l&#x27;unité qu&#x27;on utilise pour mesurer la taille des intelligences artificielles. Le pays en compte 37&nbsp;152, répartis ainsi :</p>
+    <div class="tab-wrap"><table class="tab">
+      <thead><tr><th>Où</th><th>Ce que c&#x27;est</th><th style="text-align:right">Poids</th></tr></thead>
+      <tbody>
+        <tr><td>Chaque citoyen</td><td>un cerveau de citoyen (81 connexions : il perçoit 9 choses et décide 3 envies) et un cerveau de président (75 connexions), qui dort tant qu&#x27;il n&#x27;est pas élu</td><td class="n">156</td></tr>
+        <tr><td>Les 120 citoyens</td><td>120 × 156</td><td class="n">18&nbsp;720</td></tr>
+        <tr><td>Chaque région</td><td>son lexique : 48 idées, 2 syllabes par mot, 32 syllabes possibles</td><td class="n">3&nbsp;072</td></tr>
+        <tr><td>Les 6 régions</td><td>6 × 3&nbsp;072</td><td class="n">18&nbsp;432</td></tr>
+        <tr><td><b>Tout le pays</b></td><td></td><td class="n"><b>37&nbsp;152</b></td></tr>
+      </tbody>
+    </table></div>
+    <p>Tous ne bougent pas. Chez un citoyen, seule la dernière couche apprend (21 connexions), et le cerveau de président n&#x27;apprend que pendant le mandat (30 connexions). À un instant donné, environ 2&nbsp;550 connexions apprennent dans les cerveaux ; les 18&nbsp;432 des lexiques, eux, changent dès qu&#x27;une région entend un mot.</p>
+    <p>Un poids de cerveau tient sur 4&nbsp;octets, un poids de lexique sur un seul. Tout compris : 18&nbsp;720 × 4 + 18&nbsp;432 × 1 = 93&nbsp;312&nbsp;octets, soit 91&nbsp;Ko (1&nbsp;Ko = 1&nbsp;024&nbsp;octets). Bien moins qu&#x27;une seule photo prise au téléphone.</p>
+
+    <h2>La mémoire vive</h2>
+    <p>Chaque carte est un ESP32-S3, une puce de quelques euros. Voici ce qu&#x27;elle garde en tête, et ce qui lui reste.</p>
+    <div class="tab-wrap"><table class="tab">
+      <thead><tr><th>Mesure</th><th>Ce que ça veut dire</th><th style="text-align:right">Valeur</th></tr></thead>
+      <tbody>
+        <tr><td>Une région en tête</td><td>ses 20 citoyens (caractère, émotions, deux cerveaux) et son lexique ; calculé à partir du programme</td><td class="n">18&nbsp;216&nbsp;octets<br>≈ 17,8&nbsp;Ko</td></tr>
+        <tr><td>Un citoyen</td><td>756&nbsp;octets, dont 700 pour ses deux cerveaux et 56 pour son caractère et ses émotions</td><td class="n">756&nbsp;octets</td></tr>
+        <tr><td>Tous les citoyens et toutes les langues</td><td>6 × 18&nbsp;216</td><td class="n">109&nbsp;296&nbsp;octets<br>≈ 107&nbsp;Ko</td></tr>
+        <tr><td>Mémoire libre d&#x27;une région</td><td>relevée chaque heure par la carte elle-même</td><td class="n">≈ 183&nbsp;Ko</td></tr>
+        <tr><td>Mémoire libre de la passerelle</td><td>la carte qui tient l&#x27;histoire, les élections, l&#x27;économie et écrit le journal</td><td class="n">≈ 102&nbsp;Ko<br>+ 7,9&nbsp;Mo de mémoire d&#x27;appoint</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Mémoire libre : relevés horaires du 1er décembre 2026 (régions 187&nbsp;316 à 187&nbsp;764&nbsp;octets ; passerelle 104&nbsp;888&nbsp;octets, mémoire d&#x27;appoint 8&nbsp;324&nbsp;452 à 8&nbsp;324&nbsp;780&nbsp;octets).</p>
+
+    <h3>Le moment le plus lourd : écrire le journal</h3>
+    <p>Chaque soir à 20 h, la passerelle écrit La Puce Libre en deux langues. C&#x27;est l&#x27;effort le plus gourmand du pays, et c&#x27;est là qu&#x27;il a déjà trébuché : le 10 novembre, l&#x27;écriture du journal a débordé la mémoire de travail et la passerelle a redémarré en boucle (voir le <a href="versions.html">carnet des versions</a>). Depuis, elle note chaque soir la marge qui lui restait.</p>
+    <div class="barre" role="img" aria-label="15&nbsp;828&nbsp;octets utilisés sur 24&nbsp;576, soit 64 %"><i style="width:64.4%"></i></div>
+    <p class="src">Édition n° 53, 30 novembre 2026 : 8&nbsp;748&nbsp;octets jamais touchés sur 24&nbsp;576 → 15&nbsp;828 utilisés au plus fort (64 %).</p>
+
+    <h2>Le temps de calcul</h2>
+    <p>Une heure du pays est une vraie heure. Pendant ce temps, chaque région fait tout son travail : les émotions de ses 20 citoyens, leurs décisions, leurs apprentissages, les mots qu&#x27;elle entend.</p>
+    <div class="tab-wrap"><table class="tab">
+      <thead><tr><th>Jour</th><th>Ce qui change</th><th style="text-align:right">Calcul d&#x27;une heure, par région</th></tr></thead>
+      <tbody>
+        <tr><td>30 novembre</td><td>avant l&#x27;ouverture du travail</td><td class="n">1&nbsp;ms</td></tr>
+        <tr><td>1er décembre</td><td>le travail est ouvert : chaque région fait de vrais petits calculs qui frappent des octets</td><td class="n">13 à 14&nbsp;ms</td></tr>
+      </tbody>
+    </table></div>
+    <p>14 millisecondes sur 3&nbsp;600&nbsp;000 : une région calcule pendant 0,0004 % de l&#x27;heure. Le reste du temps, elle écoute la radio et attend la suivante. On voit au passage ce que coûte une nouveauté : le travail a multiplié le temps de calcul par treize, et ce temps reste minuscule.</p>
+
+    <h2>Le programme</h2>
+    <p>Le programme lui-même, le « firmware », est rangé dans la mémoire de stockage de chaque carte. Ce chiffre comprend aussi tout ce qui est livré avec la puce : la radio, le Wi-Fi, le système.</p>
+    <div class="tab-wrap"><table class="tab">
+      <thead><tr><th>Carte</th><th>Place disponible pour le programme</th><th style="text-align:right">Taille du programme</th></tr></thead>
+      <tbody>
+        <tr><td>Une région (0.11)</td><td>1&nbsp;769&nbsp;472&nbsp;octets</td><td class="n">1&nbsp;036&nbsp;481&nbsp;octets<br>59&nbsp;%</td></tr>
+        <tr><td>La passerelle (0.11.2)</td><td>3&nbsp;145&nbsp;728&nbsp;octets</td><td class="n">1&nbsp;784&nbsp;763&nbsp;octets<br>57&nbsp;%</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Tailles données par le compilateur (cœur ESP32 3.3.12, compilation du 1er décembre 2026). Chaque carte garde de la place pour une seconde copie du programme, qui sert aux mises à jour sans fil. Au démarrage, le programme réserve aussi sa mémoire fixe : 77&nbsp;168&nbsp;octets sur une région, 103&nbsp;580 sur la passerelle (sur 327&nbsp;680) ; le reste de la mémoire vive se partage en marche, d&#x27;où la mémoire libre ci-dessus.</p>
+
+    <h2>Et alors ?</h2>
+    <p>L&#x27;informatique a pris l&#x27;habitude inverse. Un téléphone d&#x27;aujourd&#x27;hui a des centaines de fois plus de mémoire qu&#x27;un ordinateur d&#x27;il y a trente ans, et les grandes intelligences artificielles comptent leurs connexions par milliards, parfois par centaines de milliards. Ici, on fait le pari contraire : voir jusqu&#x27;où peut aller un monde qui reste petit. Le code n&#x27;est pas publié, mais les chiffres le sont.</p>
+    <p>Deux regards, à des décennies d&#x27;écart.</p>
+    <blockquote class="cit">« Il semble que la perfection soit atteinte non quand il n&#x27;y a plus rien à ajouter, mais quand il n&#x27;y a plus rien à retrancher. »<footer>Antoine de Saint-Exupéry, <i>Terre des hommes</i>, 1939</footer></blockquote>
+    <p>Saint-Exupéry parle de l&#x27;avion, dont la ligne s&#x27;épure à mesure que les ingénieurs le perfectionnent. Il ne parle pas d&#x27;informatique, mais la phrase est devenue une devise chez ceux qui écrivent du code.</p>
+    <blockquote class="cit">« Le logiciel ralentit plus vite que le matériel n&#x27;accélère. »<footer>Martin Reiser, cité par Niklaus Wirth, « A Plea for Lean Software », <i>IEEE Computer</i>, 1995</footer></blockquote>
+    <p>Wirth, l&#x27;inventeur du langage Pascal, plaidait pour des programmes « maigres » : selon lui, les logiciels grossissaient plus vite que les machines ne progressaient, et l&#x27;utilisateur ne gagnait rien à l&#x27;échange.</p>
+    <p>La question reste ouverte, et c&#x27;est à vous d&#x27;y répondre : de combien de mémoire un monde a-t-il besoin pour avoir une histoire ?</p>
+
+    <h2>Ce qui n&#x27;est pas compté</h2>
+    <p>Seul ce qui tourne ce soir dans les cartes est mesuré. Les nouveautés prévues par les prochaines mises à jour ne sont pas pesées : on ne mesure pas ce qui n&#x27;existe pas encore. Les règles écrites du pays (élections, régimes, porte-voix de la langue, économie) ne sont pas des poids : elles font partie du programme.</p>
+
+    <h2>Comment vérifier</h2>
+    <p>Une partie de ces chiffres se vérifie par chacun dans les <a href="https://github.com/branbriere/microcontroland-data">mesures brutes publiées chaque soir</a> : les 81 connexions de chaque citoyen, le cerveau du président en exercice, la mémoire libre et le temps de calcul de chaque région heure par heure, la marge de la passerelle pendant l&#x27;édition et la consommation de la prise. Les tailles en mémoire et celle du programme viennent du code, qui reste privé.</p>
+
+    <h2>Le relevé, version après version</h2>
+    <p class="compte">une ligne de plus à chaque installation · même méthode</p>
+    <div class="tab-wrap"><table class="tab large">
+      <thead><tr><th>Version</th><th style="text-align:right">Poids</th><th style="text-align:right">Programme région</th><th style="text-align:right">Programme passerelle</th><th style="text-align:right">Calcul d&#x27;une heure</th><th style="text-align:right">Marge du journal</th></tr></thead>
+      <tbody>
+        <tr><td>0.11 · déc. 2026</td><td class="n">37&nbsp;152</td><td class="n">1&nbsp;036&nbsp;481 o</td><td class="n">1&nbsp;784&nbsp;763 o</td><td class="n">13-14&nbsp;ms</td><td class="n">8&nbsp;748 o</td></tr>
+      </tbody>
+    </table></div>
+
+    <p><small>Page tenue à la main, mise à jour à chaque installation. Dernière mise à jour : 1er décembre 2026.</small></p>
+  </div>
+
+  <footer class="site">
+    <span><a href="./">Lire la dernière édition</a></span>
+    <span><a href="en/empreinte.html">English</a></span>
+    <span><a href="mentions.html">Mentions légales</a></span>
+  </footer>
+</div>
+
+<script src="reglages.js"></script>
+<script src="commun.js"></script>
+<script src="lang.js"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>The country's memory footprint — Microcontrôland</title>
+<meta name="description" content="How much room does a country take? The connections, memory and program of Microcontrôland, measured on the version in service and updated at each installation.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Puce Libre — Microcontrôland">
+<meta property="og:title" content="The country's memory footprint — Microcontrôland">
+<meta property="og:description" content="37,152 connections, 91 KB of weights, one hour of life computed in 14 milliseconds. Measured on the version in service.">
+<link rel="alternate" hreflang="fr" href="https://www.microcontroland.org/empreinte.html">
+<link rel="alternate" hreflang="en" href="https://www.microcontroland.org/en/empreinte.html">
+<link rel="alternate" hreflang="x-default" href="https://www.microcontroland.org/empreinte.html">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre" href="../feed-en.xml">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre (français)" hreflang="fr" href="../feed.xml">
+<link rel="stylesheet" href="../style.css">
+<script src="../mesure.js" defer></script>
+<style>
+.plaque{border:1px solid var(--rule);background:var(--sheet);padding:14px 16px;margin:18px 0}
+.plaque h2{margin:0;border:0;padding:0}
+.compte{font:13px var(--f-data);color:var(--muted)}
+.chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0 0}
+.chiffre{border-top:2px solid var(--ink);padding:8px 0 0;min-width:0}
+.chiffre b{display:block;font:700 26px/1.15 var(--f-data);color:var(--ink);overflow-wrap:anywhere}
+.chiffre span{display:block;font:14px/1.45 var(--f-text);color:var(--muted)}
+.tab{width:100%;border-collapse:collapse;margin:10px 0 6px;font:14px/1.45 var(--f-text)}
+.tab th,.tab td{text-align:left;padding:7px 8px 7px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.tab th{font:12px var(--f-data);text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:400}
+.tab td.n{font-family:var(--f-data);white-space:nowrap;text-align:right;padding-left:10px}
+.tab-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.src{font:12.5px/1.5 var(--f-data);color:var(--muted)}
+blockquote.cit{margin:14px 0;padding:4px 0 4px 14px;border-left:3px solid var(--rule);font-style:italic}
+blockquote.cit footer{font-style:normal;font:13px var(--f-data);color:var(--muted);margin-top:4px}
+.barre{height:12px;background:var(--rule);margin:6px 0 2px;position:relative}
+.barre i{position:absolute;left:0;top:0;bottom:0;background:var(--ink)}
+@media (max-width:520px){.chiffre b{font-size:22px}.tab:not(.large) thead{display:none}.tab:not(.large) tr{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:8px 0;border-bottom:1px solid var(--rule)}.tab:not(.large) td{border:0;padding:0}.tab:not(.large) td:nth-child(2){grid-column:1/-1;grid-row:2;color:var(--muted)}.tab:not(.large) td:nth-child(1){font-weight:700}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div class="top"><span>Unofficial daily of the Republic</span><span>The memory footprint</span></div>
+    <div class="title"><a href="./">La Puce <span>Libre</span></a></div>
+    <p class="tag">The only newspaper in Microcontrôland, written every evening by the gateway</p>
+  </header>
+  <nav class="main" aria-label="Navigation">
+    <a href="./">The paper</a>
+    <a href="archives.html">Archive</a>
+    <a href="histoire.html">History</a>
+    <a href="langue.html">The language</a>
+    <a href="citoyen.html">My citizen</a>
+    <a href="ambassade.html">The embassy</a>
+    <a href="tourisme.html">Tourism</a>
+    <a href="temple.html">The Temple</a>
+    <a href="recherche.html">Research</a>
+    <a href="projet.html">The project</a>
+    <a href="../feed-en.xml">RSS feed</a>
+  </nav>
+
+  <div class="prose">
+    <p class="compte">The Creator&#x27;s workshop · Light is right</p>
+    <h1>The country&#x27;s memory footprint</h1>
+    <p class="chapo">How much room does a country take? A hundred and twenty citizens, six regions, a language that emerged on its own, elections, revolutions, a currency and a newspaper every evening. Here is what all of it weighs, measured on the boards running right now, with no rounding in our favour.</p>
+
+    <div class="plaque">
+      <p class="compte">Version measured · 0.11 &#x201c;the octet&#x201d; (regions 0.11, gateway 0.11.2) · readings of 30 November and 1 December 2026</p>
+      <h2>In four numbers</h2>
+      <div class="chiffres">
+        <div class="chiffre"><b>37,152</b><span>connections that make up the country: the brains of the 120 citizens and the words of the 6 regions</span></div>
+        <div class="chiffre"><b>91 KB</b><span>the space all those connections take together (93,312 bytes)</span></div>
+        <div class="chiffre"><b>14 ms</b><span>the time a region needs to compute one full hour of life</span></div>
+        <div class="chiffre"><b>6.4 W</b><span>the whole country&#x27;s power draw at the wall, charger included</span></div>
+      </div>
+    </div>
+
+    <h2>The connections</h2>
+    <p>A &#x201c;weight&#x201d; is a setting a neural network can change: the strength of one connection. It is the unit used to measure the size of artificial intelligence models. The country has 37,152 of them:</p>
+    <div class="tab-wrap"><table class="tab">
+      <thead><tr><th>Where</th><th>What it is</th><th style="text-align:right">Weights</th></tr></thead>
+      <tbody>
+        <tr><td>Each citizen</td><td>a citizen brain (81 connections: it perceives 9 things and decides 3 urges) and a president brain (75 connections), dormant unless the citizen is elected</td><td class="n">156</td></tr>
+        <tr><td>The 120 citizens</td><td>120 × 156</td><td class="n">18,720</td></tr>
+        <tr><td>Each region</td><td>its lexicon: 48 ideas, 2 syllables per word, 32 possible syllables</td><td class="n">3,072</td></tr>
+        <tr><td>The 6 regions</td><td>6 × 3,072</td><td class="n">18,432</td></tr>
+        <tr><td><b>The whole country</b></td><td></td><td class="n"><b>37,152</b></td></tr>
+      </tbody>
+    </table></div>
+    <p>Not all of them move. In a citizen, only the last layer learns (21 connections), and the president brain learns only while in office (30 connections). At any given moment, about 2,550 connections are learning in the brains; the 18,432 lexicon weights change whenever a region hears a word.</p>
+    <p>A brain weight takes 4 bytes, a lexicon weight a single byte. All in: 18,720 × 4 + 18,432 × 1 = 93,312 bytes, or 91 KB (1 KB = 1,024 bytes). Far less than a single photo taken with a phone.</p>
+
+    <h2>Working memory</h2>
+    <p>Each board is an ESP32-S3, a chip that costs a few euros. Here is what it keeps in mind, and what it has left.</p>
+    <div class="tab-wrap"><table class="tab">
+      <thead><tr><th>Measure</th><th>What it means</th><th style="text-align:right">Value</th></tr></thead>
+      <tbody>
+        <tr><td>One region&#x27;s mind</td><td>its 20 citizens (character, emotions, two brains) and its lexicon; computed from the program</td><td class="n">18,216 bytes<br>&#x2248; 17.8 KB</td></tr>
+        <tr><td>One citizen</td><td>756 bytes: 700 for its two brains, 56 for its character and emotions</td><td class="n">756 bytes</td></tr>
+        <tr><td>All citizens and all languages</td><td>6 × 18,216</td><td class="n">109,296 bytes<br>&#x2248; 107 KB</td></tr>
+        <tr><td>Free memory on a region</td><td>read every hour by the board itself</td><td class="n">&#x2248; 183 KB</td></tr>
+        <tr><td>Free memory on the gateway</td><td>the board that holds history, elections and the economy, and writes the paper</td><td class="n">&#x2248; 102 KB<br>+ 7.9 MB of extra memory</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Free memory: hourly readings of 1 December 2026 (regions 187,316 to 187,764 bytes; gateway 104,888 bytes, extra memory (PSRAM) 8,324,452 to 8,324,780 bytes).</p>
+
+    <h3>The heaviest moment: writing the paper</h3>
+    <p>Every evening at 8 p.m. the gateway writes La Puce Libre in two languages. It is the most demanding task in the country, and it has already stumbled there: on 10 November, writing the paper overflowed its working memory and the gateway rebooted in a loop (see the <a href="versions.html">version log</a>). Since then it records every evening how much margin it had left.</p>
+    <div class="barre" role="img" aria-label="15,828 bytes used out of 24,576, or 64%"><i style="width:64.4%"></i></div>
+    <p class="src">Issue no. 53, 30 November 2026: 8,748 bytes never touched out of 24,576 → 15,828 used at the peak (64%).</p>
+
+    <h2>Computing time</h2>
+    <p>An hour in the country is a real hour. In that time each region does all its work: the emotions of its 20 citizens, their decisions, their learning, the words it hears.</p>
+    <div class="tab-wrap"><table class="tab">
+      <thead><tr><th>Day</th><th>What changed</th><th style="text-align:right">Computing one hour, per region</th></tr></thead>
+      <tbody>
+        <tr><td>30 November</td><td>before work opened</td><td class="n">1 ms</td></tr>
+        <tr><td>1 December</td><td>work is open: each region does real little calculations that mint octets</td><td class="n">13 to 14 ms</td></tr>
+      </tbody>
+    </table></div>
+    <p>14 milliseconds out of 3,600,000: a region computes for 0.0004% of the hour. The rest of the time it listens to the radio and waits for the next one. It also shows what a new feature costs: work multiplied computing time by thirteen, and that time is still tiny.</p>
+
+    <h2>The program</h2>
+    <p>The program itself, the &#x201c;firmware&#x201d;, sits in each board&#x27;s storage. This figure also includes everything that ships with the chip: the radio, Wi-Fi, the system.</p>
+    <div class="tab-wrap"><table class="tab">
+      <thead><tr><th>Board</th><th>Space available for the program</th><th style="text-align:right">Program size</th></tr></thead>
+      <tbody>
+        <tr><td>A region (0.11)</td><td>1,769,472 bytes</td><td class="n">1,036,481 bytes<br>59%</td></tr>
+        <tr><td>The gateway (0.11.2)</td><td>3,145,728 bytes</td><td class="n">1,784,763 bytes<br>57%</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Sizes reported by the compiler (ESP32 core 3.3.12, build of 1 December 2026). Each board keeps room for a second copy of the program, used for over-the-air updates. At start-up the program also reserves its fixed memory: 77,168 bytes on a region, 103,580 on the gateway (out of 327,680); the rest of the working memory is shared while running, hence the free memory above.</p>
+
+    <h2>So what?</h2>
+    <p>Computing has grown the opposite habit. A phone today has hundreds of times more memory than a computer thirty years ago, and large AI models count their connections in billions, sometimes hundreds of billions. Here the bet runs the other way: how far can a world go while staying small? The code is not published, but the numbers are.</p>
+    <p>Two views, decades apart.</p>
+    <blockquote class="cit">&#x201c;Perfection is achieved not when there is nothing more to add, but when there is nothing left to take away.&#x201d;<footer>Antoine de Saint-Exupéry, <i>Terre des hommes</i> (<i>Wind, Sand and Stars</i>), 1939, our translation</footer></blockquote>
+    <p>Saint-Exupéry is writing about the aeroplane, whose lines grow purer as engineers refine it. He is not talking about computers, but the sentence has become a motto among people who write code.</p>
+    <blockquote class="cit">&#x201c;Software is getting slower more rapidly than hardware becomes faster.&#x201d;<footer>Martin Reiser, quoted by Niklaus Wirth, &#x201c;A Plea for Lean Software&#x201d;, <i>IEEE Computer</i>, 1995</footer></blockquote>
+    <p>Wirth, who created the Pascal language, argued for &#x201c;lean&#x201d; programs: in his view software was growing faster than machines were improving, and users gained nothing from the trade.</p>
+    <p>The question is open, and the answer is yours: how much memory does a world need to have a history?</p>
+
+    <h2>What is not counted</h2>
+    <p>Only what runs on the boards tonight is measured. Features planned for future updates are not weighed: we do not measure what does not exist yet. The country&#x27;s written rules (elections, regimes, the language&#x27;s loudspeaker, the economy) are not weights: they are part of the program.</p>
+
+    <h2>How to check</h2>
+    <p>Some of these figures can be checked by anyone in the <a href="https://github.com/branbriere/microcontroland-data">raw measurements published every evening</a>: each citizen&#x27;s 81 connections, the sitting president&#x27;s brain, each region&#x27;s free memory and computing time hour by hour, the gateway&#x27;s margin while writing the paper, and the power reading from the plug. Memory sizes and program size come from the code, which stays private.</p>
+
+    <h2>The record, version by version</h2>
+    <p class="compte">one more row at each installation · same method</p>
+    <div class="tab-wrap"><table class="tab large">
+      <thead><tr><th>Version</th><th style="text-align:right">Weights</th><th style="text-align:right">Region program</th><th style="text-align:right">Gateway program</th><th style="text-align:right">One hour of computing</th><th style="text-align:right">Paper margin</th></tr></thead>
+      <tbody>
+        <tr><td>0.11 · Dec 2026</td><td class="n">37,152</td><td class="n">1,036,481 B</td><td class="n">1,784,763 B</td><td class="n">13-14 ms</td><td class="n">8,748 B</td></tr>
+      </tbody>
+    </table></div>
+
+    <p><small>Hand-kept page, updated at each installation. Last updated: 1 December 2026.</small></p>
+  </div>
+
+  <footer class="site">
+    <span><a href="./">Read the latest issue</a></span>
+    <span><a href="../empreinte.html">Français</a></span>
+    <span><a href="mentions.html">Legal notice</a></span>
+  </footer>
+</div>
+<script>window.MCL_BASE = "../";</script>
+<script src="../reglages.js"></script>
+<script src="../commun.js"></script>
+<script src="../lang.js"></script>
+</body>
+</html>
