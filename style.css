@@ -302,3 +302,57 @@ nav.main a.locked::after{content:" ⌛";font-size:11px}
 
 .bio .tl li{grid-template-columns:7.5em minmax(0,1fr)}
 .histcit .tl li{grid-template-columns:9em minmax(0,1fr)}
+
+/* Menu à deux niveaux (1.0, 30/11/2026), construit par commun.js ; sans JavaScript, l'ancien menu reste. */
+nav.main.m2{position:relative;align-items:center;gap:4px 15px;letter-spacing:.06em}
+nav.main.m2 .lang a{padding:3px 6px}
+nav.main.m2 .lang{order:99}
+nav.main.m2 button{background:none;border:0;padding:4px 0;cursor:pointer;color:var(--ink);font:inherit;letter-spacing:inherit;text-transform:inherit}
+nav.main.m2 .mdd > button::after{content:" ▾";font-size:10px}
+nav.main.m2 .mdd > button[aria-expanded="true"],nav.main.m2 .mdd > button.here{color:var(--mask)}
+nav.main.m2 .mdd > button.here{border-bottom:2px solid var(--mask)}
+nav.main.m2 .ext{color:var(--ink)}
+.mpanel{position:absolute;top:calc(100% + 1px);left:50%;transform:translateX(-50%);z-index:20;width:min(760px,calc(100vw - 32px));background:var(--sheet);border:1px solid var(--ink);box-shadow:0 12px 28px rgb(0 0 0 / .16);padding:16px 18px 12px;text-align:left;text-transform:none;letter-spacing:0}
+.mpanel[hidden]{display:none}
+.mpanel-pays{width:min(320px,calc(100vw - 32px))}
+.mcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 22px}
+.mgrp{min-width:0}
+.mgrp h3{font:600 10.5px var(--f-data);text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:0 0 4px;padding-bottom:5px;border-bottom:1px solid var(--rule)}
+nav.main .mgrp a,.mgrp .soon{display:block;padding:6px 0;border:0;text-decoration:none;color:var(--ink);font:600 15.5px/1.25 var(--f-text)}
+nav.main .mgrp a:hover{color:var(--mask)}
+nav.main .mgrp a[aria-current="page"]{color:var(--mask);border:0}
+.mgrp small{display:block;font:400 13px/1.35 var(--f-text);color:var(--muted)}
+.mgrp .soon{color:var(--muted)}.mgrp .soon em{font:600 10px var(--f-data);text-transform:uppercase;letter-spacing:.08em;font-style:normal}
+.mall{margin:12px 0 0;padding-top:8px;border-top:1px solid var(--rule);font:600 12.5px var(--f-data)}
+nav.main .mall a{text-decoration:none;color:var(--mask)}
+nav.main.m2 .m-burger{display:none;border:1px solid var(--ink);padding:5px 10px}
+nav.main.m2 .m-burger[aria-expanded="true"]{background:var(--ink);color:var(--paper)}
+.mpanel-tel{left:0;right:0;transform:none;width:auto;padding:12px 16px 16px}
+.mcta{display:block;margin:2px 0 12px;padding:10px 12px;border:2px solid var(--mask);text-decoration:none;color:var(--ink);font:600 16px/1.3 var(--f-text)}
+nav.main .mcta{border-bottom:2px solid var(--mask)}
+.mpanel-tel .mgrp{margin-top:12px}
+.mpanel-tel .mgrp a,.mpanel-tel .mgrp .soon{border-bottom:1px solid var(--rule);padding:8px 0}
+.mpanel-tel .mgrp small{display:none}
+nav.main .mgrp a.locked::after{content:none}
+.mgrp a.locked small::before{content:"⌛ "}
+nav.main .mpanel-tel .mgrp a.locked::after{content:" ⌛";font-size:11px}
+@media (max-width:760px){
+  nav.main.m2{justify-content:space-between;gap:6px}
+  nav.main.m2 .m-big{display:none}
+  nav.main.m2 .m-burger{display:inline-block;margin-left:auto}
+  nav.main.m2 .lang{order:0}
+}
+/* Plan du site en pied de page */
+nav.plan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 24px;margin-top:34px;padding-top:14px;border-top:1px solid var(--rule)}
+@media (max-width:620px){nav.plan{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+nav.plan h3{font:600 10.5px var(--f-data);text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:0 0 6px}
+nav.plan a{display:block;font:14px/1.5 var(--f-text);padding:2px 0;color:var(--ink);text-decoration:none}
+nav.plan a:hover{color:var(--mask);text-decoration:underline}
+nav.plan a.locked{color:var(--muted)}
+/* Accueil : « Nouveau ici ? » */
+.nouveau{margin:10px 0 0;padding:9px 40px 9px 12px;position:relative;border:2px solid var(--mask);background:var(--sheet);font:15px/1.45 var(--f-text)}
+.nouveau button{position:absolute;top:4px;right:6px;border:0;background:none;color:inherit;font:20px/1 var(--f-data);cursor:pointer;padding:4px 6px}
+/* Fil d'Ariane des institutions */
+.ariane{font:12px var(--f-data);color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin:14px 0 0}
+.ariane a{color:var(--muted)}
+.mcta small{display:block;font:400 13px/1.35 var(--f-text);color:var(--muted);margin-top:2px}

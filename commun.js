@@ -40,6 +40,133 @@
       (s ? `<p>${esc(s.ouvre)}</p><p class="prog"><b>${L.where}${LANG === 'en' ? ': ' : ' : '}</b>${esc(s.progres) || '—'}</p>` : '') + frise(e) + '</div>';
   }
 
+  // ——— Menu du site (1.0, 30/11/2026) : un seul plan pour toutes les pages, construit ici.
+  // Sans JavaScript, chaque page garde son ancien menu écrit en dur (repli).
+  // Ordinateur : 8 entrées dont « Le pays » et « Institutions » qui s'ouvrent ; téléphone : « Le journal » + « ☰ Menu ».
+  const EN = LANG === 'en';
+  const DATA_SITE = 'https://branbriere.github.io/microcontroland-data/';
+  const RSS = EN ? '../feed-en.xml' : 'feed.xml';
+  const X_URL = 'https://x.com/MCLEmbassy';   // compte X de l'Ambassade : évolutions du pays et humour (confirmé par Bran le 1/12/2026)
+  const PAGE = (location.pathname.split('/').pop() || 'index.html');
+  const M = EN ? {
+    journal: 'The paper', pays: 'The country', inst: 'Institutions', musee: 'The Museum', amb: 'The Embassy', tour: 'Tourism', proj: 'The project', data: 'The data', menu: 'Menu', close: 'Close',
+    paysL: [['archives.html', 'Archive'], ['histoire.html', 'History'], ['langue.html', 'The language'], ['citoyen.html', 'My citizen'], ['contre-enquete.html', 'Counter-investigations'], ['organigramme.html', 'Who does what']],
+    instG: [
+      ['Diplomacy', [['ambassade.html', 'The Embassy', 'Denials, letters, visa'], ['guichet.html', 'The Ambassador\'s counter', 'Put your question'], ['douane.html', 'Digital customs', 'Today\'s visa refusals']]],
+      ['Knowledge and culture', [['tourisme.html', 'Tourist Office', 'And the country seen from abroad'], ['bibliotheque.html', 'National Library', 'The country\'s books'], ['institut.html', 'Polling Institute', 'The country in charts'], ['temple.html', 'The Temple', 'Opens with religion'], ['recherche.html', 'Research Centre', 'Extraterritorial, for researchers']]],
+      ['National treasures', [['relique.html', 'Hall of the Relic', 'The national game'], ['oeil.html', 'The quantum generator', 'The Eye, a national treasure'], [null, 'The Creator\'s Book', 'Soon at the museum, level −6']]],
+    ],
+    all: 'All institutions', allS: 'the Republic Under Construction', cta: 'Ask the Ambassador a question', ctaS: 'Answers in diplomatic cant, based on tonight\'s paper', also: 'Also', rss: 'RSS feed', soon: 'coming',
+    plan: 'Site map', versions: 'The version log', mentions: 'Legal notice', regles: 'The rules of the world', x: 'The Embassy on X', decouvrir: 'The country in 5 minutes',
+  } : {
+    journal: 'Le journal', pays: 'Le pays', inst: 'Institutions', musee: 'Le Musée', amb: 'L\'Ambassade', tour: 'Le tourisme', proj: 'Le projet', data: 'Les données', menu: 'Menu', close: 'Fermer',
+    paysL: [['archives.html', 'Archives'], ['histoire.html', 'Histoire'], ['langue.html', 'La langue'], ['citoyen.html', 'Mon citoyen'], ['contre-enquete.html', 'Contre-enquêtes'], ['organigramme.html', 'Qui fait quoi']],
+    instG: [
+      ['Diplomatie', [['ambassade.html', 'L\'Ambassade', 'Démentis, courrier, visa'], ['guichet.html', 'Le guichet de l\'Ambassadeur', 'Posez votre question'], ['douane.html', 'La douane numérique', 'Les refus de visa du jour']]],
+      ['Savoir et culture', [['tourisme.html', 'Office du tourisme', 'Et le pays vu d\'ailleurs'], ['bibliotheque.html', 'Bibliothèque nationale', 'Les livres du pays'], ['institut.html', 'Institut de sondage', 'Le pays en graphiques'], ['temple.html', 'Le Temple', 'Ouvre avec la religion'], ['recherche.html', 'Centre de recherche', 'Extraterritorial, pour les chercheurs']]],
+      ['Trésors nationaux', [['relique.html', 'La Salle de la Relique', 'Le jeu national'], ['oeil.html', 'Le générateur quantique', 'L\'Œil, trésor national'], [null, 'Le Livre du Créateur', 'Bientôt au musée, niveau −6']]],
+    ],
+    all: 'Toutes les institutions', allS: 'la République en chantier', cta: 'Poser une question à l\'Ambassadeur', ctaS: 'Réponse en langue de bois, d\'après le journal du soir', also: 'Et aussi', rss: 'Flux RSS', soon: 'à venir',
+    plan: 'Plan du site', versions: 'Le carnet des versions', mentions: 'Mentions légales', regles: 'Les règles du monde', x: 'L\'Ambassade sur X', decouvrir: 'Le pays en 5 minutes',
+  };
+  const cur = (h) => (h === PAGE || (h === './' && PAGE === 'index.html')) ? ' aria-current="page"' : '';
+  const lien = ([h, t, s]) => h
+    ? `<a href="${h}"${cur(h)}>${esc(t)}${s ? `<small>${esc(s)}</small>` : ''}</a>`
+    : `<span class="soon">${esc(t)} <em>${esc(M.soon)}</em>${s ? `<small>${esc(s)}</small>` : ''}</span>`;
+  const groupe = (titre, items) => `<div class="mgrp"><h3>${esc(titre)}</h3>${items.map(lien).join('')}</div>`;
+  const ext = (h, t) => `<a href="${h}" class="ext" rel="noopener">${esc(t)}<span aria-hidden="true"> ↗</span></a>`;
+  const ouvert = (k) => M.instG.some(([, it]) => it.some(([h]) => h === k)) ? 'inst' : M.paysL.some(([h]) => h === k) ? 'pays' : '';
+  const nav = document.querySelector('nav.main');
+  if (nav) {
+    const ici = ouvert(PAGE);
+    nav.classList.add('m2');
+    nav.innerHTML =
+      `<a href="./"${cur('./')} class="m-journal">${esc(M.journal)}</a>` +
+      `<span class="mdd m-big"><button type="button" aria-expanded="false" aria-controls="mp-pays"${ici === 'pays' ? ' class="here"' : ''}>${esc(M.pays)}</button>` +
+        `<div class="mpanel mpanel-pays" id="mp-pays" hidden>${groupe(M.pays, M.paysL)}</div></span>` +
+      `<span class="mdd m-big"><button type="button" aria-expanded="false" aria-controls="mp-inst"${ici === 'inst' ? ' class="here"' : ''}>${esc(M.inst)}</button>` +
+        `<div class="mpanel" id="mp-inst" hidden><div class="mcols">${M.instG.map(([g, it]) => groupe(g, it)).join('')}</div>` +
+        `<p class="mall"><a href="chantiers.html">${esc(M.all)}${EN ? ": " : " : "}${esc(M.allS)} →</a></p></div></span>` +
+      `<a href="musee.html"${cur('musee.html')} class="m-big">${esc(M.musee)}</a>` +
+      `<a href="ambassade.html"${cur('ambassade.html')} class="m-big">${esc(M.amb)}</a>` +
+      `<a href="tourisme.html"${cur('tourisme.html')} class="m-big">${esc(M.tour)}</a>` +
+      `<a href="projet.html"${cur('projet.html')} class="m-big">${esc(M.proj)}</a>` +
+      `<span class="m-big">${ext(DATA_SITE, M.data)}</span>` +
+      `<button type="button" class="m-burger" aria-expanded="false" aria-controls="mp-tel">☰ ${esc(M.menu)}</button>` +
+      `<div class="mpanel mpanel-tel" id="mp-tel" hidden>` +
+        `<a class="mcta" href="guichet.html">${esc(M.cta)}<small>${esc(M.ctaS)}</small></a>` +
+        M.instG.map(([g, it], i) => groupe(g, i === M.instG.length - 1 ? it.concat([['musee.html', M.musee]]) : it)).join('') +
+        groupe(M.pays, M.paysL) +
+        `<div class="mgrp"><h3>${esc(M.also)}</h3><a href="projet.html">${esc(M.proj)}</a>${ext(DATA_SITE, M.data)}<a href="chantiers.html">${esc(M.all)}</a><a href="${RSS}">${esc(M.rss)}</a>${ext(X_URL, M.x)}</div>` +
+      `</div>`;
+    const boutons = [...nav.querySelectorAll('button[aria-controls]')];
+    const fermer = (sauf) => boutons.forEach((b) => { if (b !== sauf) { b.setAttribute('aria-expanded', 'false'); document.getElementById(b.getAttribute('aria-controls')).hidden = true; } });
+    boutons.forEach((b) => b.addEventListener('click', (ev) => {
+      ev.stopPropagation();
+      const p = document.getElementById(b.getAttribute('aria-controls'));
+      const o = b.getAttribute('aria-expanded') !== 'true';
+      fermer(b); b.setAttribute('aria-expanded', String(o)); p.hidden = !o;
+    }));
+    document.addEventListener('click', (ev) => { if (!nav.contains(ev.target)) fermer(); });
+    document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') fermer(); });
+  }
+
+  // Fil d'Ariane sur les pages d'institution : « Institutions › Douane » ; le premier mot ouvre le menu.
+  if (nav && ouvert(PAGE) === 'inst') {
+    const it = M.instG.flatMap(([, l]) => l).find(([h]) => h === PAGE);
+    const f = document.createElement('p');
+    f.className = 'ariane';
+    f.innerHTML = `<a href="#mp-inst">${esc(M.inst)}</a> › ${esc(it[1])}`;
+    f.querySelector('a').addEventListener('click', (ev) => {
+      ev.preventDefault(); ev.stopPropagation();
+      const b = nav.querySelector(matchMedia('(max-width:760px)').matches ? '.m-burger' : '[aria-controls="mp-inst"]');
+      b.click(); window.scrollTo({ top: 0 });
+    });
+    nav.after(f);
+  }
+
+  // Plan du site en pied de page (tout ce qui n'est pas dans la barre).
+  const pied = document.querySelector('footer.site');
+  if (pied && !document.querySelector('nav.plan')) {
+    const plan = document.createElement('nav');
+    plan.className = 'plan'; plan.setAttribute('aria-label', M.plan);
+    const cols = [
+      [M.pays, [['./', M.journal]].concat(M.paysL)],
+      [M.inst, M.instG.flatMap(([, it]) => it).filter(([h]) => h).concat([['musee.html', M.musee]])],
+      [M.also, [[EN ? '../decouvrir.html' : 'decouvrir.html#fr', M.decouvrir], ['projet.html', M.proj], ['regles.html', M.regles], ['versions.html', M.versions], ['chantiers.html', M.all], [RSS, M.rss], ['mentions.html', M.mentions]]],
+    ];
+    plan.innerHTML = cols.map(([t, l]) => `<div><h3>${esc(t)}</h3>${l.map(([h, x]) => `<a href="${h}">${esc(x)}</a>`).join('')}${t === M.also ? ext(DATA_SITE, M.data) + ext(X_URL, M.x) : ''}</div>`).join('');
+    pied.before(plan);
+  }
+
+  // Anciens liens de l'Ambassade : #douane et #guichet mènent aux nouvelles pages.
+  if (PAGE === 'ambassade.html') {
+    const h = location.hash;
+    if (h === '#douane' || h === '#guichet') location.replace(h.slice(1) + '.html' + location.search);
+  }
+
+  // Accueil : « Nouveau ici ? » vers le pays en 5 minutes ; refermé, il ne revient plus.
+  if (PAGE === 'index.html' && nav) {
+    let vu = false;
+    try { vu = localStorage.getItem('mcl-nouveau') === '1'; } catch (_) {}
+    if (!vu) {
+      const b = document.createElement('p');
+      b.className = 'nouveau';
+      b.innerHTML = EN
+        ? '<b>New here?</b> A tiny fictional republic run by 7 microcontrollers on 6.4 watts. <a href="../decouvrir.html">The country in 5 minutes</a> · <a href="guichet.html">Ask the Ambassador</a> <button type="button" aria-label="Close">×</button>'
+        : '<b>Nouveau ici ?</b> Une petite république fictive tenue par 7 microcontrôleurs, sur 6,4 watts. <a href="decouvrir.html#fr">Le pays en 5 minutes</a> · <a href="guichet.html">Poser une question à l\'Ambassadeur</a> <button type="button" aria-label="Fermer">×</button>';
+      b.querySelector('button').addEventListener('click', () => { try { localStorage.setItem('mcl-nouveau', '1'); } catch (_) {} b.remove(); });
+      nav.after(b);
+    }
+  }
+
+  // Page anglaise posée à la racine (decouvrir.html) : les liens du menu visent les pages de en/.
+  if (EN && !/\/en\//.test(location.pathname)) document.querySelectorAll('nav.main a, nav.plan a').forEach((a) => {
+    const h = a.getAttribute('href');
+    if (!h || /^(https?:|#|mailto:)/.test(h)) return;
+    a.setAttribute('href', h.startsWith('../') ? h.slice(3) : 'en/' + (h === './' ? '' : h));
+  });
+
   // Les liens gardent le mode (?essai ou ?demo) d'une page à l'autre.
   if (MODE) document.querySelectorAll('a[href]').forEach((a) => {
     const h = a.getAttribute('href');
@@ -50,8 +177,8 @@
   // Dans le menu, les rubriques encore fermées sont marquées d'un sablier.
   const PAGE_AGE = { 'langue.html': 1, 'histoire.html': 2, 'citoyen.html': 3, 'tourisme.html': 4, 'recherche.html': 5 };
   latest().then((e) => {
-    document.querySelectorAll('nav.main > a').forEach((a) => {
-      const f = (a.getAttribute('href') || '').split('?')[0];
+    document.querySelectorAll('nav.main a, nav.plan a').forEach((a) => {
+      const f = (a.getAttribute('href') || '').split('?')[0].replace(/^en\//, '');
       if (PAGE_AGE[f] > ageOf(e)) { a.classList.add('locked'); a.title = L.locked; }
       if (f === 'temple.html' && !(e && e.temple && e.temple.ouvert)) { a.classList.add('locked'); a.title = L.temple; }   // Temple : prévu (MAJ 3), un tiers de croyants
     });

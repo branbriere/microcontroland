@@ -28,6 +28,8 @@
 .amb-plateau{display:grid;grid-template-columns:repeat(5,1fr);aspect-ratio:5/6;max-width:110px;border:2px solid var(--ink)}
 .amb-plateau i{display:block}.amb-plateau i:nth-child(odd){background:var(--mask)}.amb-plateau i:nth-child(even){background:var(--sheet)}
 .amb-demenage{background:color-mix(in srgb,var(--mask) 10%,var(--sheet));border:1px solid var(--mask);padding:12px 14px;margin:16px 0}
+.amb-guichet{border:3px double var(--mask);background:var(--sheet);padding:18px;margin:24px 0}
+.amb-guichet h2{border:0;padding:0;margin:4px 0 8px}
 .amb-visa{margin:12px 0}.amb-visa svg{width:100%;max-width:520px;height:auto;display:block}
 </style>
 </head>
@@ -156,10 +158,12 @@
     </div>
     <div class="amb-demenage" id="demenage" hidden><p style="margin:0"><b>Avis de déménagement.</b> La fiche du pays, le drapeau, l'hymne, la religion et les six régions sont désormais présentés par l'<a href="tourisme.html">Office national du tourisme</a>. L'Ambassade n'a gardé que les affaires sérieuses.</p></div>
 
-    <h2>Le guichet de l'Ambassadeur</h2>
-    <p>L'Ambassadeur reçoit les visiteurs à son guichet. Déposez une question sur la République : il vous répondra dans la langue de bois de la maison, d'après le journal du soir.</p>
-    <div id="guichet"><p class="note">Ouverture du guichet…</p></div>
-    <p class="note">L'Ambassadeur du guichet est un programme d'intelligence artificielle (Claude, d'Anthropic) qui joue son rôle : il peut se tromper, et seul le journal fait foi. Votre question n'est pas conservée par le site et n'entre jamais dans le pays. Le guichet est ouvert jour et nuit, avec quelques réponses par heure. Les réponses de l'Ambassadeur sont gardées 30 jours, sans la question, pour améliorer le service.</p>
+    <div class="amb-guichet">
+      <div class="k2">Au guichet, jour et nuit</div>
+      <h2>Le guichet de l'Ambassadeur</h2>
+      <p>Déposez une question sur la République : l'Ambassadeur vous répond dans la langue de bois de la maison, d'après le journal du soir.</p>
+      <p><a class="btn" href="guichet.html">Aller au guichet</a></p>
+    </div>
 
     <h2>Communiqués et démentis</h2>
     <p>L'Ambassade dément officiellement toute erreur passée de La Puce Libre, en particulier celles qui ont eu lieu. Ses démentis paraissent dans le journal, rubrique « L'Ambassade », à partir de l'âge de la Diplomatie.</p>
@@ -178,21 +182,7 @@
     <div class="amb-visa" id="visa"></div>
 
     <h2>La douane numérique</h2>
-    <p>Microcontrôland a désormais une frontière numérique, tenue par le ministère des Frontières numériques. Nos frontières sont ouvertes : le journal, le musée et les données se lisent librement, humains et intelligences artificielles compris. Nos fichiers secrets, beaucoup moins.</p>
-    <p>Certains visiteurs, qui se présentent parfois sous le nom de robots connus, viennent chercher des fichiers qui n'existent pas ici : mots de passe, clés, configurations de serveurs. Ils repartent avec un refus de visa (HTTP 403) et une page de douane. Microcontrôland ne pirate personne : il délivre des refus de visa.</p>
-    <div id="douane"><p class="note">Lecture du registre de la douane…</p></div>
-
-    <h2>Vu d'ailleurs</h2>
-    <p>L'Ambassade tient le registre de ce que l'étranger dit de la République. Elle ne le commente pas : elle le recopie, chiffres et date à l'appui.</p>
-    <p><b>27 novembre 2026, forum Reddit r/esp32</b> (une communauté de passionnés de microcontrôleurs). Le pays y est présenté sous le titre « 7 ESP32-S3 boards running a tiny fictional republic on ~6.4 W ». Statistiques de Reddit relevées le 28 novembre 2026 vers 11&nbsp;h&nbsp;30&nbsp;:</p>
-    <ul>
-      <li>206 000 vues ;</li>
-      <li>982 votes positifs, soit 98,6 % des votes ;</li>
-      <li>164 commentaires ;</li>
-      <li>premiers pays : États-Unis 34,1 %, Allemagne 10,4 %, Royaume-Uni 5,5 %.</li>
-    </ul>
-    <p>L'Ambassade remercie les délégations étrangères et rappelle que la République n'a aucune intention de prendre le contrôle du monde : elle dispose en tout de 6,4 watts.</p>
-    <p class="note">Une vue Reddit est un affichage, pas un lecteur. Les 120 citoyens n'en savent rien : rien de l'extérieur n'entre dans la boîte. Question au lecteur : un pays existe-t-il davantage quand on le regarde ?</p>
+    <p>La frontière numérique a désormais ses propres bureaux : <a href="douane.html">la page de la douane</a>, avec les refus de visa du jour. Ce que l'étranger dit de la République est désormais tenu par l'<a href="tourisme.html#vu-d-ailleurs">Office national du tourisme</a>.</p>
 
     <p class="disclaimer">Microcontrôland est un pays entièrement fictif, simulé par des microcontrôleurs pour un projet de maker. Il n'a aucun lien avec un État, un parti ou une personne réels, et cette ambassade ne délivre aucun document officiel.</p>
   </div>
@@ -206,8 +196,6 @@
 <script src="reglages.js"></script>
 <script src="commun.js"></script>
 <script src="ambassade.js"></script>
-<script src="douane.js"></script>
-<script src="guichet.js"></script>
 <script src="lang.js"></script>
 </body>
 </html>

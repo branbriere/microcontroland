@@ -28,6 +28,8 @@
 .amb-plateau{display:grid;grid-template-columns:repeat(5,1fr);aspect-ratio:5/6;max-width:110px;border:2px solid var(--ink)}
 .amb-plateau i{display:block}.amb-plateau i:nth-child(odd){background:var(--mask)}.amb-plateau i:nth-child(even){background:var(--sheet)}
 .amb-demenage{background:color-mix(in srgb,var(--mask) 10%,var(--sheet));border:1px solid var(--mask);padding:12px 14px;margin:16px 0}
+.amb-guichet{border:3px double var(--mask);background:var(--sheet);padding:18px;margin:24px 0}
+.amb-guichet h2{border:0;padding:0;margin:4px 0 8px}
 .amb-visa{margin:12px 0}.amb-visa svg{width:100%;max-width:520px;height:auto;display:block}
 </style>
 </head>
@@ -156,10 +158,12 @@
     </div>
     <div class="amb-demenage" id="demenage" hidden><p style="margin:0"><b>Change of address.</b> The country profile, the flag, the anthem, religion and the six regions are now presented by the <a href="tourisme.html">National Tourist Office</a>. The Embassy has kept only the serious business.</p></div>
 
-    <h2>The Ambassador's counter</h2>
-    <p>The Ambassador receives visitors at the counter. Submit a question about the Republic: the answer comes in the house's diplomatic cant, based on tonight's newspaper.</p>
-    <div id="guichet"><p class="note">Opening the counter…</p></div>
-    <p class="note">The Ambassador at the counter is an artificial intelligence program (Claude, by Anthropic) playing the part: it can be wrong, and only the newspaper is authoritative. Your question is not kept by the site and never enters the country. The counter is open day and night, with a few replies per hour. The Ambassador's replies are kept for 30 days, without the question, to improve the service.</p>
+    <div class="amb-guichet">
+      <div class="k2">At the counter, day and night</div>
+      <h2>The Ambassador's counter</h2>
+      <p>Submit a question about the Republic: the Ambassador answers in the house's diplomatic cant, based on tonight's newspaper.</p>
+      <p><a class="btn" href="guichet.html">Go to the counter</a></p>
+    </div>
 
     <h2>Communiqués and denials</h2>
     <p>The Embassy officially denies any past error in La Puce Libre, especially the ones that happened. Its denials appear in the paper, in the “The Embassy” section, from the age of Diplomacy.</p>
@@ -178,21 +182,7 @@
     <div class="amb-visa" id="visa"></div>
 
     <h2>Digital customs</h2>
-    <p>Microcontrôland now has a digital border, kept by the Ministry of Digital Borders. Our borders are open: the newspaper, the museum and the data are free to read, for humans and artificial intelligences alike. Our secret files, much less so.</p>
-    <p>Some visitors, sometimes introducing themselves under the names of well-known bots, come looking for files that do not exist here: passwords, keys, server configurations. They leave with a visa refusal (HTTP 403) and a customs page. Microcontrôland hacks no one: it issues visa refusals.</p>
-    <div id="douane"><p class="note">Reading the customs register…</p></div>
-
-    <h2>Seen from abroad</h2>
-    <p>The Embassy keeps a register of what the outside world says about the Republic. It does not comment: it copies, with figures and dates.</p>
-    <p><b>27 November 2026, Reddit forum r/esp32</b> (a community of microcontroller enthusiasts). The country was presented there under the title “7 ESP32-S3 boards running a tiny fictional republic on ~6.4 W”. Reddit statistics read on 28 November 2026 around 11:30 (Paris time):</p>
-    <ul>
-      <li>206,000 views;</li>
-      <li>982 upvotes, an upvote ratio of 98.6%;</li>
-      <li>164 comments;</li>
-      <li>top countries: United States 34.1%, Germany 10.4%, United Kingdom 5.5%.</li>
-    </ul>
-    <p>The Embassy thanks the foreign delegations and wishes to reassure them that the Republic has no intention of taking over the world: it has 6.4 watts in total.</p>
-    <p class="note">A Reddit view is a display, not a reader. The 120 citizens know nothing of it: nothing from outside enters the box. A question for the reader: does a country exist any more when it is being watched?</p>
+    <p>The digital border now has its own office: <a href="douane.html">the customs page</a>, with today's visa refusals. What the outside world says about the Republic is now kept by the <a href="tourisme.html#vu-d-ailleurs">National Tourist Office</a>.</p>
 
     <p class="disclaimer">Microcontrôland is an entirely fictional country, simulated by microcontrollers for a maker project. It has no link to any real state, party or person, and this embassy issues no official documents.</p>
   </div>
@@ -207,8 +197,6 @@
 <script src="../reglages.js"></script>
 <script src="../commun.js"></script>
 <script src="../ambassade.js"></script>
-<script src="../douane.js"></script>
-<script src="../guichet.js"></script>
 <script src="../lang.js"></script>
 </body>
 </html>
