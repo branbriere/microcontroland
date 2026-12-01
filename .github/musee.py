@@ -41,6 +41,13 @@ les entrées, limogeages et remaniements sont relus dans la chronologie des édi
 le gouvernement reconstitué doit être celui du relevé publié (etat.ministres, etat.ministresNoms). Fonction des
 ministres : « honorifique » (aucun portefeuille dans le firmware à ce jour).
 
+Version 1.4.0 (1er décembre 2026, demande de Bran du 1/12/2026, note propositions/musee-3d/musee-nouveautes-jury-archives-v1.md) :
+la GALERIE DES NOUVEAUTÉS DU MOIS s'ouvre derrière le mur de GAUCHE du hall, en miroir de l'aile des présidents : les œuvres
+du mois en cours, une par soir et par art, de l'art le plus récent au plus ancien (date d'ouverture de chaque art lue dans les
+données : premier soir de l'atelier, des sculptures, du chant ; ouverture de l'écriture). Les étages par thème restent tels
+quels (Bran, 1/12/2026 : « on garde ce qui est déjà créé ») et gardent toutes les œuvres ; le mois fini, la galerie repart à zéro. Bloc « nouveautes » de musee.json : copie des œuvres déjà calculées par les autres
+salles, rien de recalculé ; il ne compte pas dans le nombre d'œuvres (ce sont les mêmes).
+
   python3 .github/musee.py <racine du site>
 """
 import html
@@ -51,7 +58,7 @@ import sys
 from datetime import date, timedelta
 from pathlib import Path
 
-VERSION = "1.3.3"
+VERSION = "1.4.0"
 MEMOIRE = 2          # index de l'âge de la Mémoire dans ages.etapes : âge d'ouverture d'une aile (Bran, 28 oct. 2026)
 BASE = "https://www.microcontroland.org/"
 DONNEES = "https://donnees.microcontroland.org/"
@@ -88,6 +95,11 @@ T = {
         "desc": "A 3D museum of Microcontrôland, rebuilt every evening from the published data: presidents' portraits, the studio's drawings, one wing per era.",
         "entrer": "Enter the museum in 3D", "entrer_note": "Loads about 1.3 MB. Mouse and keyboard, or touch. The text tour below shows exactly the same works.",
         "texte": "Text tour", "texte_intro": "The same rooms and the same captions as the 3D tour, for visitors without JavaScript and for AI agents.",
+        "nouv": "What is new this month", "nouv_txt": "Behind the left-hand wall of the hall: the works of {m}, up to the evening of {d}, one per evening and per art, from the newest art to the oldest. "
+                 "Each work is also on the level of its art, which keeps them all; when the month is over, only the levels keep them.",
+        "nouv_art": "{a} · since {d} · level −{v} · {k} work(s) this month",
+        "nouv_dessin": "Artist of the evening: Citizen No. {id} ({r})", "nouv_sculpture": "Sculptor of the evening: Citizen No. {id} ({r})",
+        "nouv_chant": "The song of the square: {u} hour(s) out of {h} in unison, {f} beats", "nouv_glyphe": "Word of the evening “{m}” ({s})",
         "hall": "Entrance hall", "hall_txt": "Welcome to the National Museum of Microcontrôland. Everything shown here is computed from the published data.",
         "seul": "Visitor, you are the only one who can walk through every era. The Waïnas only ever see their own.",
         "compte": "{a} wing(s), {s} room(s), {o} work(s), rebuilt after issue no. {n} of {d}.",
@@ -114,7 +126,7 @@ T = {
         "pres_de": "President from {a} to {b}", "pres_dep": "President since {a}",
         "niveau": {"0": "Ground floor", "1": "Level −1", "2": "Level −2", "3": "Level −3", "4": "Level −4", "5": "Level −5", "6": "Level −6"},
         "bunker": "The museum is dug beneath the box, like a bunker: the lift only goes down, one level per art. "
-                  "In the 3D tour: ground floor (hall, Hinton, presidents), −1 primary art, −2 sculpture, −3 music, −4 writing, "
+                  "In the 3D tour: ground floor (hall, Hinton, presidents, what is new this month), −1 primary art, −2 sculpture, −3 music, −4 writing, "
                   "−5 the brain planetarium, −6 the sanctuary (under construction).",
         "hinton": "Hinton, the ancestor", "hinton_txt": "In the middle of the hall, a green wireframe drawing of Hinton 1, the Creator's first neural network built "
                   "on a microcontroller (2026, rock, paper, scissors: 99 settings on a single board). The name is a tribute to the work of Geoffrey Hinton, "
@@ -134,6 +146,11 @@ T = {
         "desc": "Un musée en 3D de Microcontrôland, reconstruit chaque soir à partir des données publiées : portraits des présidents, dessins de l'atelier, une aile par ère.",
         "entrer": "Entrer dans le musée en 3D", "entrer_note": "Environ 1,3 Mo à charger. Souris et clavier, ou doigt. La visite en texte ci-dessous montre exactement les mêmes œuvres.",
         "texte": "Visite en texte", "texte_intro": "Les mêmes salles et les mêmes cartels que la visite 3D, pour les visiteurs sans JavaScript et pour les agents IA.",
+        "nouv": "Les nouveautés du mois", "nouv_txt": "Derrière le mur de gauche du hall : les œuvres de {m}, jusqu'au soir du {d}, une par soir et par art, de l'art le plus récent au plus ancien. "
+                 "Chaque œuvre est aussi à l'étage de son art, qui les garde toutes ; le mois fini, seuls les étages les gardent.",
+        "nouv_art": "{a} · depuis le {d} · niveau −{v} · {k} œuvre(s) ce mois-ci",
+        "nouv_dessin": "Artiste du soir : citoyen n° {id} ({r})", "nouv_sculpture": "Sculpteur du soir : citoyen n° {id} ({r})",
+        "nouv_chant": "Le chant de la place : {u} heure(s) sur {h} à l'unisson, {f} frappes", "nouv_glyphe": "Mot du soir « {m} » ({s})",
         "hall": "Hall d'accueil", "hall_txt": "Bienvenue au Musée national de Microcontrôland. Tout ce qui est exposé ici est calculé à partir des données publiées.",
         "seul": "Visiteur, vous êtes le seul à pouvoir parcourir toutes les ères. Les Waïnas ne voient jamais que la leur.",
         "compte": "{a} aile(s), {s} salle(s), {o} œuvre(s), reconstruit après l'édition n° {n} du {d}.",
@@ -160,7 +177,7 @@ T = {
         "pres_de": "Président du {a} au {b}", "pres_dep": "Président depuis le {a}",
         "niveau": {"0": "Rez-de-chaussée", "1": "Niveau −1", "2": "Niveau −2", "3": "Niveau −3", "4": "Niveau −4", "5": "Niveau −5", "6": "Niveau −6"},
         "bunker": "Le musée est creusé sous la boîte, comme un bunker : l'ascenseur ne fait que descendre, un niveau par art. "
-                  "Dans la visite 3D : rez-de-chaussée (hall, Hinton, présidents), −1 art primaire, −2 sculpture, −3 musique, −4 écriture, "
+                  "Dans la visite 3D : rez-de-chaussée (hall, Hinton, présidents, nouveautés du mois), −1 art primaire, −2 sculpture, −3 musique, −4 écriture, "
                   "−5 planétarium du cerveau, −6 sanctuaire (en chantier).",
         "hinton": "Hinton, l'ancêtre", "hinton_txt": "Au milieu du hall, Hinton 1 redessiné en fil de fer vert : le premier réseau de neurones du Créateur "
                   "monté sur un microcontrôleur (2026, pierre, feuille ou ciseaux : 99 réglages sur une seule carte). Le nom est un hommage aux travaux "
@@ -754,6 +771,58 @@ def compter(ailes):
     return {"ailes": sum(1 for a in ailes if a["etat"] != "fermee"), "salles": s, "oeuvres": o}
 
 
+ARTS = {"dessin": {"fr": "Art primaire", "en": "Primary art"}, "sculpture": {"fr": "Sculpture", "en": "Sculpture"},
+        "chant": {"fr": "Musique", "en": "Music"}, "glyphe": {"fr": "Écriture", "en": "Writing"}}
+
+
+def nouveautes(courante, ctx):
+    """1.4 : la galerie des nouveautés DU MOIS (Bran, 1/12/2026). Pour chaque art, les œuvres du mois en cours (un soir = une
+    œuvre), copiées des salles déjà construites ; les étages par thème restent tels quels et les gardent toutes. Ordre des arts :
+    du plus récemment ouvert au plus ancien (date lue dans les données publiées, jamais écrite à la main)."""
+    if courante.get("etat") == "fermee":
+        return None
+    ere, S = courante["ere"], courante["salles"]
+    un = lambda t: next((x for x in S if x["type"] == t), None)
+    tous = lambda t: [o for x in S if x["type"] == t for o in x["oeuvres"]]
+    premier = lambda jours, cle: next((j["date"] for j in jours if j.get("ere") == ere and j.get(cle)), None)
+    arts = []
+    o = tous("artistes")
+    if o:
+        arts.append({"art": "dessin", "depuis": premier((ctx["atelier"] or {}).get("jours", []), "artiste"), "niveau": 1,
+                     "oeuvres": [{"date": x["date"], "edition": x["edition"], "id": x["id"], "region": x["region"], "dessin": x["dessin"],
+                                  "cases": x.get("cases"), "critique": x.get("critique"), "source": x.get("source")} for x in o]})
+    o = tous("sculpteurs")
+    if o:
+        arts.append({"art": "sculpture", "depuis": premier((ctx.get("sculptures") or {}).get("jours", []), "sculpteur"), "niveau": 2,
+                     "oeuvres": [{"date": x["date"], "edition": x["edition"], "id": x["id"], "region": x["region"], "sculpture": x["sculpture"],
+                                  "deplaces": x.get("deplaces"), "critique": x.get("critique"), "source": x.get("source")} for x in o]})
+    ch = un("chant")
+    if ch and ch["oeuvres"]:
+        arts.append({"art": "chant", "depuis": ch["oeuvres"][0]["date"], "niveau": 3,
+                     "oeuvres": [{"date": x["date"], "edition": x["edition"], "unisson": x.get("unisson"), "heures": x.get("heures"),
+                                  "frappes": x.get("frappes"), "mot": x.get("mot"), "critique": x.get("critique"),
+                                  "partition": [[1 if r else 0 for r in h["r"]] for h in x.get("partition", [])]} for x in ch["oeuvres"]]})
+    gl = un("glyphes")
+    if gl and gl.get("frise"):
+        arts.append({"art": "glyphe", "depuis": gl.get("ouverture"), "niveau": 4,
+                     "oeuvres": [{"date": f["date"], "glyphe": f["glyphe"], "ecrit": f["ecrit"], "fr": f["fr"], "en": f["en"],
+                                  "regions": f.get("regions")} for f in gl["frise"]]})
+    arts = [a for a in arts if a["depuis"] and a["oeuvres"]]
+    if not arts:
+        return None
+    der = max(a["oeuvres"][-1]["date"] for a in arts)
+    mois = der[:7]
+    for a in arts:
+        a["titre"] = ARTS[a["art"]]
+        a["oeuvres"] = [x for x in a["oeuvres"] if x["date"][:7] == mois]
+    arts = [a for a in arts if a["oeuvres"]]
+    if not arts:
+        return None
+    arts.sort(key=lambda a: (a["depuis"], a["niveau"]), reverse=True)
+    ed = next((x["edition"] for a in arts for x in a["oeuvres"] if x["date"] == der and x.get("edition")), None)
+    return {"mois": mois, "date": der, "edition": ed, "arts": arts}
+
+
 def construire(racine):
     latest = lire(racine / "data" / "latest.json", {})
     catalogue = lire(racine / "musee-catalogue.json", {"salles": [], "annexes": []})
@@ -795,6 +864,9 @@ def construire(racine):
         "plan": ailes,
         "suivante": {"ere": ere + 1},
     }
+    N = nouveautes(courante, ctx)
+    if N:
+        M["nouveautes"] = N
     M["reclame"] = reclame_hall(M)
     M["architecte"] = ARCHITECTE
     dessins = next((x["dessins"] for x in courante["salles"] if x["type"] == "dessins"), None)
@@ -901,6 +973,26 @@ def page(M, latest, lg, G, A):
             lien = f' <a href="{e(x["lien"])}">{e(x["lien"])}</a>' if x.get("lien") else ""
             corps.append(f'<p><b>{e(x["titre"][lg])}</b> · {e(etat)} {e(x["texte"][lg])}{lien}</p>')
         corps.append('</section>')
+        N = M.get("nouveautes")
+        if N:
+            corps.append(f'<section class="m-salle" id="nouveautes"><h3>{e(X["niveau"]["0"])} · {e(X["nouv"])}</h3>'
+                         f'<p>{e(X["nouv_txt"].format(m=G.date_longue(N["mois"] + "-01", lg).split(" ", 1)[1], d=G.date_longue(N["date"], lg)))}</p>')
+            sens = lg == "en"
+            for a in N["arts"]:
+                corps.append(f'<h4>{e(X["nouv_art"].format(a=a["titre"][lg], d=G.date_longue(a["depuis"], lg), v=a["niveau"], k=len(a["oeuvres"])))}</h4><div class="m-oeuvres">')
+                for o in a["oeuvres"]:
+                    crit = "".join(f"<br>{e(t)}" for t in ((o.get("critique") or {}).get(lg) or []))
+                    if a["art"] == "dessin":
+                        fig, leg = svg_grille(o["dessin"], str(o["id"])), X["nouv_dessin"].format(id=o["id"], r=o["region"])
+                    elif a["art"] == "glyphe":
+                        fig, leg = svg_grille(o["glyphe"], o["ecrit"]), X["nouv_glyphe"].format(m=o["ecrit"], s=o["en"] if sens else o["fr"])
+                    elif a["art"] == "sculpture":
+                        fig, leg = "", X["nouv_sculpture"].format(id=o["id"], r=o["region"])
+                    else:
+                        fig, leg = "", X["nouv_chant"].format(u=o["unisson"], h=o["heures"], f=o["frappes"])
+                    corps.append(f'<figure>{fig}<figcaption>{e(G.date_longue(o["date"], lg))}<br><b>{e(leg)}</b>{crit}</figcaption></figure>')
+                corps.append('</div>')
+            corps.append('</section>')
         for a in M["plan"]:
             corps.append(f'<section class="m-aile"><h2>{e(X["aile"].format(ere=a["ere"]))}</h2>')
             if a["etat"] == "fermee":
