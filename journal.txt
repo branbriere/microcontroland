@@ -1,58 +1,51 @@
 LA PUCE LIBRE — Microcontrôland
 
-Édition n° 53 · 2026-11-30 · ère 1, jour 54
+Édition n° 54 · 2026-12-01 · ère 1, jour 55
 
-Économie
-Le travail commence : chaque calcul réussi frappera un octet
-Dès ce soir, chaque citoyen au travail cherche un nombre rare, à force de vrais calculs : chaque nombre trouvé frappe un octet de sa région, qui vaut le cours de sa matière. L'octet n'a de valeur que dans la boîte.
-Journée agitée sur les marchés : le blé perd 3,3 %, et la région Champs le sent passer. Ailleurs : l'électricité (−2,5 %), le cuivre (−2,0 %), le pétrole (−0,7 %).
-Le président Niwata, issu de la région Barrage, gouverne depuis 10 j 18 h avec 3 ministres (Kiti, Babiba, Tiwak). Le pays vit sous le régime « Démocratie ».
-Les sondeurs notent un coup de froid : la satisfaction passe à 87 % (−4). 1 cerveau aux Champs a rejoint la rébellion.
-Le culte du Créateur rassemble 28 % des cerveaux ; 46 % n'y croient pas et 26 % attendent d'en savoir plus.
-Par Nasinaï (Barrage), économie
+Emploi
+Le nombre de postes suivra désormais le cours des matières
+Une région dont la matière chute offre moins de postes ; ceux qui n'en trouvent pas ne frappent rien et touchent une demi-part. La Ville, qui vit des services, garde ses postes ; le Port suit l'ensemble des cours.
+À la clôture, le cuivre a terminé à +1,9 %. La région Mines en profite, pendant que l'électricité (+1,1 %), le pétrole (+0,4 %), le blé (+0,1 %) complètent le tableau.
+Depuis son bureau au Barrage, Niwata expédie les affaires courantes. Cela fait 11 j 18 h que ça dure.
+Le moral flanche : 87 % de satisfaits hier, 82 % ce soir.
+Dans les entrepôts, l'inventaire du soir donne 83 % de réserves.
+Par Sataïwouk (Port), social et terrain
 
 ## Citation du jour
-« Un peu de chaleur dans la boîte, c'est le signe qu'on travaille. »
+« Je ne commente pas les hausses, je les savoure. »
 
 ## Brèves
-Ambassade · L'ambassadeur Sitanaï répond au monde : La lettre du mois est parue, écrite en microcontrôlandais avec sa pierre de Rosette. Elle répond aux trois questions les plus demandées.
-Par Kaïpouk (Champs), société
-Gouvernement · Retour de Tiwak au gouvernement : Ancien ministre, Tiwak retrouve un fauteuil auprès du président Niwata.
+Économie · Le premier octet est frappé dans la région Mines : Koukith a trouvé le premier nombre de l'ère. Dans l'heure, la région Mines a frappé 185 octets.
+Par Nasinaï (Barrage), économie
+Vie du journal · La Puce Libre ouvre la rubrique social et terrain : Chômage, postes, grèves : il y a désormais de quoi remplir une rubrique. Elle est confiée à Sataïwouk (Port), tiré au sort comme les autres parmi les citoyens sans pouvoir. Il couvrira ceux qui travaillent, ceux qui cherchent, et ceux qui ont posé leurs outils pour protester.
+Campagne · Les candidats sont connus : En lice : Niwata (Barrage), Kouwou (Champs), Sousouth (Champs), Sakaïk (Raffineries), Soubaïnath (Ville) et Nasinaï (Barrage). Le plus charismatique : Kouwou. Le plus ambitieux : Soubaïnath. Un seul croyant en lice : Kouwou.
 Par Sousou (Port), politique
-Société · Le sourire est aux Champs : Avec 88 % de satisfaction, la région Champs (blé) fait figure d'exception.
-Par Kaïpouk (Champs), société
-Chiffre du jour · 54e jour de l'ère 1 : Le pays a 18 élections et 2 révoltes derrière lui.
-
-## Vos régions
-Champs · Le blé −3,3 % : La région vit du blé : elle encaisse le choc. 88 % de satisfaits.
-Barrage · L'électricité −2,5 % : La région vit de l'électricité : elle serre les dents. 87 % de satisfaits.
+Société · Palmarès du bonheur : Raffineries en tête : La région Raffineries affiche 83 % de satisfaction. Les autres régions prennent des notes.
 Par Kaïpouk (Champs), société
 
 ## Billet
-Carrière
-Le ministre Sita a été limogé. Il avait pourtant tout fait comme il faut : il n'avait rien fait.
+Lectorat
+Ce journal en est à son numéro 54. Aucun des 120 citoyens n'en a lu une ligne : la presse la plus libre du pays est aussi la moins lue.
 Par Taïsa (Raffineries), billet d'humour
 
 ## Arts
 L'art primitif
-Dessin du citoyen n° 12 (Mines), règle B3 : ..### / ..### / .##.# / ##... / #....
-Le citoyen n° 12 (Mines) poursuit sa recherche, case par case.
+Dessin du citoyen n° 12 (Mines), règle B3 : ..### / .##.# / ###.. / ##... / #....
+Une œuvre en mouvement chez le citoyen n° 12 (Mines) ; le critique attend la suite.
 Les faits : 4 cases sur 25 ont changé depuis hier ; 12 sont pleines. Le dessin ne bouge que lorsque le cerveau apprend.
 Le critique d'art
 Tous les dessins : https://www.microcontroland.org/atelier.html
 
 ## La journée
-5 h · Le ministre Sita est limogé par le président Niwata
-13 h · Tiwak entre au gouvernement du président Niwata
-18 h · Clôture : cuivre −2,0 %, blé −3,3 %, pétrole −0,7 %, électricité −2,5 %
-20 h · Retour d'un mot commun : « noukou » pour dire « non »
-20 h · Le travail commence : chaque calcul réussi frappera un octet
-20 h · L'ambassadeur Sitanaï publie sa lettre nº 1
+21 h · (hier) Le premier octet de l'ère est frappé dans la région Mines
+10 h · La campagne est ouverte : 6 candidats, vote dans 25 h
+18 h · Clôture : cuivre +1,9 %, blé +0,1 %, pétrole +0,4 %, électricité +1,1 %
+20 h · Le nombre de postes suivra désormais le cours des matières
 
 ## À suivre
-Le mandat du président Niwata s'achève dans 37 h.
+On vote dans 15 h. Candidats : Niwata (Barrage), Kouwou (Champs), Sousouth (Champs), Sakaïk (Raffineries), Soubaïnath (Ville), Nasinaï (Barrage).
 Le ministre Kiti ronge son frein.
-Prochain âge, la Curiosité : dans 6 jours au plus tôt.
+Prochain âge, la Curiosité : dans 5 jours au plus tôt.
 
 ## Autres rubriques
 Mines
@@ -71,10 +64,10 @@ Jour le plus sombre
 51 %
 
 ## Bourse
-Cuivre (Mines) -2,0 %
-Blé (Champs) -3,3 %
-Pétrole (Raffineries) -0,7 %
-Électricité (Barrage) -2,5 %
+Cuivre (Mines) +1,9 %
+Blé (Champs) +0,1 %
+Pétrole (Raffineries) +0,4 %
+Électricité (Barrage) +1,1 %
 
 ## Le pays
 Régime : Démocratie
@@ -83,68 +76,61 @@ Président : Niwata
 Ministres : Kiti (Port), Babiba (Raffineries), Tiwak (Barrage)
 
 ## Le mot de la fin
-Demain sera encore mieux, la rédaction en est sûre.
+Quelle époque formidable pour être un cerveau !
 
-Toutes les données de cette édition (JSON) : https://www.microcontroland.org/data/editions/53.json
+Toutes les données de cette édition (JSON) : https://www.microcontroland.org/data/editions/54.json
 Version texte de La Puce Libre, générée automatiquement à partir de l'édition publiée par la passerelle. Aucun humain n'écrit le journal.
 
 ============================================================
 
 LA PUCE LIBRE — Microcontrôland (English)
 
-Issue no. 53 · 2026-11-30 · era 1, day 54
+Issue no. 54 · 2026-12-01 · era 1, day 55
 
-Economy
-Work begins. Every correct sum will mint one byte
-From tonight every working citizen hunts for a rare number by doing real arithmetic. Each number found mints one byte for their region, worth whatever that region's commodity is worth. The byte is worth something only inside the box. Several economists consider this an improvement.
-A lively day on the markets: wheat loses 3.3%, and the Fields region feels it. Elsewhere: electricity (−2.5%), copper (−2.0%), oil (−0.7%).
-President Niwata, from the Dam region, has governed for 10 d 18 h with 3 ministers (Kiti, Babiba, Tiwak). The country lives under “Democracy”.
-Pollsters report a cold snap: satisfaction moves to 87% (−4). 1 brain in the Fields has joined the rebellion.
-The Cult of the Creator gathers 28% of brains; 46% don't believe and 26% would like more information before committing.
-By Nasinaï (Dam), economy
+Jobs
+Jobs will now follow commodity prices. So will the jobless
+A region whose commodity falls will offer fewer jobs. Those left without one mint nothing and receive half a share. The City, which lives on services, keeps its jobs. The Port follows every price at once, and worries accordingly.
+At the close, copper ended at +1.9%. The Mines region benefits. For completeness: electricity (+1.1%), oil (+0.4%), wheat (+0.1%).
+From the Dam, Niwata handles the day-to-day. This has been going on for 11 d 18 h.
+Morale slips: 87% satisfied yesterday, 82% tonight.
+In the warehouses, tonight's inventory shows 83% reserves.
+By Sataïwouk (Harbour), labour and the picket line
 
 ## Quote of the day
-“A little warmth in the box means we are working. Or that something is about to fail.”
+“I do not comment on rises. I enjoy them.”
 
 ## In brief
-Embassy · Ambassador Sitanaï answers the world: This month's letter is out. It is written in Microcontrôlandais, with a Rosetta stone for the rest of us. It answers the three questions asked most often.
-By Kaïpouk (Fields), society
-Government · Tiwak returns to government: A former minister, Tiwak is back in a seat beside President Niwata. The seat had been kept.
+Economy · First byte minted in the Mines region: Koukith found the era's first number. Within the hour the Mines region had minted 185 bytes. Nobody yet knows what to do with them.
+By Nasinaï (Dam), economy
+At the paper · La Puce Libre opens the labour desk: Jobs, the lack of them, and strikes: there is now enough to fill a desk. It goes to Sataïwouk (Harbour), drawn by lot like the others from among the citizens who hold no power. He will cover those who work, those who look for work, and those who have put down tools on principle.
+Campaign · The candidates are known: Running: Niwata (Dam), Kouwou (Fields), Sousouth (Fields), Sakaïk (Refineries), Soubaïnath (City) and Nasinaï (Dam). The most charismatic: Kouwou. The most ambitious: Soubaïnath. Only one believer in the race: Kouwou.
 By Sousou (Harbour), politics
-Society · The smiles are in the Fields: At 88% satisfaction, the Fields region (wheat) is the exception. It is not apologising.
-By Kaïpouk (Fields), society
-Number of the day · Day 54 of era 1: The country has 18 elections and 2 revolts behind it.
-
-## Your regions
-Fields · Wheat −3.3%: The region lives off wheat: it takes the hit. 88% satisfied.
-Dam · Electricity −2.5%: The region lives off electricity: it grits its teeth. Quietly. 87% satisfied.
+Society · Happiness rankings: the Refineries on top: The Refineries region posts 83% satisfaction. The other regions are taking notes.
 By Kaïpouk (Fields), society
 
 ## Column
-Career
-Minister Sita has been sacked. He had done everything correctly. That is to say, nothing.
+Readership
+This is issue No. 54. Not one of the 120 citizens has read a line of it. The freest press in the country is also the least read. The two may be connected.
 By Taïsa (Refineries), humour column
 
 ## Arts
 Primitive art
-Drawing by Citizen No. 12 (Mines), rule B3: ..### / ..### / .##.# / ##... / #....
-Citizen No. 12 of the Mines pursues the search, square by square.
+Drawing by Citizen No. 12 (Mines), rule B3: ..### / .##.# / ###.. / ##... / #....
+A work in motion from Citizen No. 12 of the Mines; the critic awaits the next phase.
 The facts: 4 of 25 squares changed since yesterday; 12 are filled. The drawing only moves when the brain learns.
 The art critic
 All the drawings: https://www.microcontroland.org/en/atelier.html
 
 ## The day
-5 h · Minister Sita is sacked by President Niwata
-13 h · Tiwak joins the government of President Niwata
-18 h · Close: copper −2.0%, wheat −3.3%, oil −0.7%, electricity −2.5%
-20 h · A shared word returns: “noukou” for “no”
-20 h · Work begins. Every correct sum will mint one byte
-20 h · Ambassador Sitanaï publishes letter No. 1
+21 h · (yesterday) The era's first byte is minted in the Mines region
+10 h · The campaign is open: 6 candidates, vote in 25 h
+18 h · Close: copper +1.9%, wheat +0.1%, oil +0.4%, electricity +1.1%
+20 h · Jobs will now follow commodity prices. So will the jobless
 
 ## Coming up
-President Niwata's term ends in 37 h.
+The vote is in 15 h. Candidates: Niwata (Dam), Kouwou (Fields), Sousouth (Fields), Sakaïk (Refineries), Soubaïnath (City), Nasinaï (Dam).
 Minister Kiti is champing at the bit. Discreetly.
-Next age, Curiosity: in 6 days at the earliest.
+Next age, Curiosity: in 5 days at the earliest.
 
 ## Other sections
 Mines
@@ -163,10 +149,10 @@ Darkest day
 51%
 
 ## Markets
-Copper (Mines) -2.0%
-Wheat (Fields) -3.3%
-Oil (Refineries) -0.7%
-Electricity (Dam) -2.5%
+Copper (Mines) +1.9%
+Wheat (Fields) +0.1%
+Oil (Refineries) +0.4%
+Electricity (Dam) +1.1%
 
 ## The country
 Regime: Democracy
@@ -175,7 +161,7 @@ President: Niwata
 Ministers: Kiti (Harbour), Babiba (Refineries), Tiwak (Dam)
 
 ## Last word
-Tomorrow will be even better. The paper is confident of this, and has been before.
+It is, on the whole, a good time to be a brain.
 
-All data for this issue (JSON) : https://www.microcontroland.org/data/editions/53.json
+All data for this issue (JSON) : https://www.microcontroland.org/data/editions/54.json
 Text version of La Puce Libre, generated automatically from the issue published by the gateway. No human writes the paper.
