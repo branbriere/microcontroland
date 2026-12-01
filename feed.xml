@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Jour 54 — Le nombre de postes suivra désormais le cours des matières</title>
+    <link>https://branbriere.github.io/microcontroland/#jour-54</link>
+    <description>Une région dont la matière chute offre moins de postes ; ceux qui n'en trouvent pas ne frappent rien et touchent une demi-part. La Ville, qui vit des services, garde ses postes ; le Port suit l'ensemble des cours.</description>
+    <pubDate>Tue, 01 Dec 2026 19:00:02 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-jour-54</guid>
+  </item>
+  <item>
     <title>Jour 53 — Le travail commence : chaque calcul réussi frappera un octet</title>
     <link>https://branbriere.github.io/microcontroland/#jour-53</link>
     <description>Dès ce soir, chaque citoyen au travail cherche un nombre rare, à force de vrais calculs : chaque nombre trouvé frappe un octet de sa région, qui vaut le cours de sa matière. L'octet n'a de valeur que dans la boîte.</description>
@@ -102,13 +109,6 @@
     <description>50 cerveaux rebelles, soit 500 k hab, ont fait tomber le pouvoir. Le foyer de la révolte : la région Raffineries. Une élection est organisée dans la foulée.</description>
     <pubDate>Tue, 17 Nov 2026 19:00:02 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-jour-40</guid>
-  </item>
-  <item>
-    <title>Dernière minute — Élection post-révolution : Kiti (Port) élu avec 57 %</title>
-    <link>https://branbriere.github.io/microcontroland/</link>
-    <description>Élection post-révolution : Kiti (Port) élu avec 57 %</description>
-    <pubDate>Mon, 16 Nov 2026 23:00:01 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-depeche-1-939</guid>
   </item>
 </channel>
 </rss>

@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Day 54 — Jobs will now follow commodity prices. So will the jobless</title>
+    <link>https://branbriere.github.io/microcontroland/en/#jour-54</link>
+    <description>A region whose commodity falls will offer fewer jobs. Those left without one mint nothing and receive half a share. The City, which lives on services, keeps its jobs. The Port follows every price at once, and worries accordingly.</description>
+    <pubDate>Tue, 01 Dec 2026 19:00:02 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-jour-54</guid>
+  </item>
+  <item>
     <title>Day 53 — Work begins. Every correct sum will mint one byte</title>
     <link>https://branbriere.github.io/microcontroland/en/#jour-53</link>
     <description>From tonight every working citizen hunts for a rare number by doing real arithmetic. Each number found mints one byte for their region, worth whatever that region's commodity is worth. The byte is worth something only inside the box. Several economists consider this an improvement.</description>
@@ -102,13 +109,6 @@
     <description>50 rebel brains, about 500k inhabitants, have brought down the government. The revolt began in the Refineries region. An election is being held at once, while the mood lasts.</description>
     <pubDate>Tue, 17 Nov 2026 19:00:02 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-jour-40</guid>
-  </item>
-  <item>
-    <title>Breaking — Post-revolution election: Kiti (Harbour) elected with 57%</title>
-    <link>https://branbriere.github.io/microcontroland/en/</link>
-    <description>Post-revolution election: Kiti (Harbour) elected with 57%</description>
-    <pubDate>Mon, 16 Nov 2026 23:00:01 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-depeche-1-939</guid>
   </item>
 </channel>
 </rss>
