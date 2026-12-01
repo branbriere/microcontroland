@@ -34,7 +34,7 @@
   // ================================================================ textes (les cartels de données viennent de musee.json)
   const T = {
     fr: {
-      chargement: 'Ouverture des portes du musée…', quitter: 'Sortir', ici: 'Vous êtes ici', aller: 'Aller à…', aller_pres: 'Salle des présidents', lumiere: { auto: 'Lumière : votre heure', jour: 'Lumière : jour', soir: 'Lumière : soir', nuit: 'Lumière : nuit' }, fermer: 'Fermer', vrai: 'Ce qui est vrai.', source: 'Source', voir: 'Voir la page', vers: 'Vérifier',
+      chargement: 'Ouverture des portes du musée…', quitter: 'Sortir', ici: 'Vous êtes ici', aller: 'Aller à…', aller_pres: 'Salle des présidents', aller_nouv: 'Nouveautés du mois', lumiere: { auto: 'Lumière : votre heure', jour: 'Lumière : jour', soir: 'Lumière : soir', nuit: 'Lumière : nuit' }, fermer: 'Fermer', vrai: 'Ce qui est vrai.', source: 'Source', voir: 'Voir la page', vers: 'Vérifier',
       aide: "Glisser pour regarder · flèches ou ZQSD pour marcher · toucher une œuvre pour lire son cartel · Maj ou « Marche rapide » pour aller plus vite · ↻ ou R pour se retourner · toucher les portes de l'ascenseur pour descendre",
       rapide: 'Marche rapide', demitour: 'Se retourner', avancer: 'Avancer', reculer: 'Reculer', gauche: 'Tourner à gauche', droite: 'Tourner à droite',
       asc: 'Ascenseur', asc_sous: 'Capacité : un visiteur humain. Cet ascenseur ne fait que descendre.', asc_msg: "Choisissez un niveau. Les portes s'ouvrent une fois le choix fait.",
@@ -42,7 +42,7 @@
       vis1: 'La vis bouge un peu. Encore ?', vis2: "La plaque pivote. Pour la première fois, l'ascenseur monte…",
       ere: (n) => `Ère ${n}`, attente: "En attente d'évolution de la civilisation.", chantier: 'en chantier', profondeur: (m) => m ? `${nb(m)} m sous la boîte` : 'niveau de la boîte',
       niveaux: {
-        '0': ['Hall', 'Hinton, présidents'], '1': ['Art primaire', 'dessins 5×5'], '2': ['Sculpture', 'cubes 8×8×8'], '3': ['Musique', 'le chant de la place'],
+        '0': ['Hall', 'Hinton, présidents, nouveautés du mois'], '1': ['Art primaire', 'dessins 5×5'], '2': ['Sculpture', 'cubes 8×8×8'], '3': ['Musique', 'le chant de la place'],
         '4': ['Écriture', 'glyphes'], '5': ['Planétarium', 'le cerveau'], '6': ['Sanctuaire', 'en chantier'], '-1': ['Réserve du Créateur', ''],
       },
       nom: { '0': "Hall d'accueil · rez-de-chaussée", '1': 'Niveau −1 · art primaire', '2': 'Niveau −2 · sculpture', '3': 'Niveau −3 · la musique', '4': 'Niveau −4 · écriture', '5': 'Niveau −5 · planétarium du cerveau', '-1': 'Réserve du Créateur · niveau +1' },
@@ -56,6 +56,12 @@
       pres_de: (a, b) => `Président du ${a} au ${b}`, pres_dep: (a) => `Président depuis le ${a}`,
       histoire: "Histoire de l'écriture", hist: (d, k) => `${d} : ${k} glyphe(s) commun(s)`, ouverte_le: (d) => `L'écriture s'est ouverte le ${d}, à l'âge de l'État civil.`,
       regle_g: 'Règle G1, la hampe : colonne du milieu toujours pleine ; 1re syllabe à gauche, 2e à droite ; un bit à 1 trace un trait. Chaque région écrit son propre mot.',
+      nouv: { t: 'Les nouveautés du mois', soir: (m, d) => `Les œuvres de ${m}, jusqu'au soir du ${d}`, ordre: "Une œuvre par soir et par art, de l'art le plus récent au plus ancien.",
+        baie: (a, d, v, k) => [a, `depuis le ${d} · niveau −${v} · ${k} œuvre${k > 1 ? 's' : ''} ce mois-ci`],
+        etages: 'Et ensuite ?', etages_txt: ["Chaque œuvre est aussi exposée à l'étage de son art, qui les garde toutes : −1 art primaire, −2 sculpture, −3 musique, −4 écriture.", "Le mois fini, cette galerie repart à zéro ; les étages, eux, ne décrochent jamais rien."],
+        vrai: "Ces œuvres sont copiées des salles des étages, telles que les données publiées les donnent ; l'ordre des arts suit la date d'ouverture de chacun, lue dans les données. Personne ne les a choisies : un jury des Waïnas est prévu, il n'existe pas encore.",
+        dessin: (id, r) => `Artiste du soir : citoyen n° ${id} (${r})`, sculpture: (id, r) => `Sculpteur du soir : citoyen n° ${id} (${r})`, chant: 'Le chant de la place',
+        chant_txt: (u, h, f) => `${u} heure(s) sur ${h} à l'unisson · ${f} frappes`, glyphe: (m, s) => `Mot du soir : « ${m} » (${s})`, partition: 'Une colonne par heure, une ligne par région : case noire = la région a frappé.' },
       presidents: ['Salle des présidents', "Chaque président élu a son portrait : le dessin de ses 81 poids. Son cerveau en fonction est exposé au niveau −5."],
       plan: (s, n) => ['Plan du musée', `Surface visitable : ${s}`, `Salles visitables : ${n} sur ${n + 1}`],
       plan_c: { t: 'Plan du musée', d: 'Hall · un bunker sous la boîte', m: ["Le musée est creusé sous la boîte : l'ascenseur ne fait que descendre, et chaque niveau peut être plus vaste que l'entrée. Chaque niveau est dessiné à sa vraie surface, traversé par la cage d'ascenseur.", 'Un niveau s’allume quand vous l’avez visité. Le plan garde ainsi la trace de vos visites, dans votre navigateur seulement.', 'Le compteur additionne les surfaces des niveaux ouverts. Il passera aux kilomètres carrés le jour où le musée en aura besoin.', 'Les points orange sont les autres visiteurs humains présents en ce moment dans le musée 3D. Vous les croiserez en silhouettes grises dans les niveaux (au plus 30) ; elles s’effacent quand vous approchez, pour ne jamais cacher une œuvre.'], v: 'La surface est calculée à partir des salles construites ce soir : elle ne peut que grandir. Le compte des salles est exact. Le nombre de visiteurs est réel, mais leurs places sont tirées au hasard : le musée ne montre jamais où sont les gens. Votre navigateur signale seulement « je suis là » une fois par minute, avec un numéro tiré au hasard et oublié à la sortie : ni adresse IP, ni cookie.' },
@@ -106,7 +112,7 @@
       lire: 'toucher pour lire',
     },
     en: {
-      chargement: 'Opening the museum doors…', quitter: 'Leave', ici: 'You are here', aller: 'Go to…', aller_pres: 'Hall of Presidents', lumiere: { auto: 'Light: your time', jour: 'Light: day', soir: 'Light: evening', nuit: 'Light: night' }, fermer: 'Close', vrai: 'What is true.', source: 'Source', voir: 'See the page', vers: 'Check',
+      chargement: 'Opening the museum doors…', quitter: 'Leave', ici: 'You are here', aller: 'Go to…', aller_pres: 'Hall of Presidents', aller_nouv: 'New this month', lumiere: { auto: 'Light: your time', jour: 'Light: day', soir: 'Light: evening', nuit: 'Light: night' }, fermer: 'Close', vrai: 'What is true.', source: 'Source', voir: 'See the page', vers: 'Check',
       aide: 'Drag to look · arrow keys or WASD to walk · tap a work to read its caption · Shift or “Fast walk” to go faster · ↻ or R to turn around · tap the lift doors to go down',
       rapide: 'Fast walk', demitour: 'Turn around', avancer: 'Forward', reculer: 'Back', gauche: 'Turn left', droite: 'Turn right',
       asc: 'Lift', asc_sous: 'Capacity: one human visitor. This lift only goes down.', asc_msg: 'Choose a level. The doors open once you have chosen.',
@@ -114,7 +120,7 @@
       vis1: 'The screw moves a little. Again?', vis2: 'The plate swings open. For the first time, the lift goes up…',
       ere: (n) => `Era ${n}`, attente: 'Waiting for the civilisation to evolve.', chantier: 'under construction', profondeur: (m) => m ? `${nb(m)} m below the box` : 'level of the box',
       niveaux: {
-        '0': ['Hall', 'Hinton, presidents'], '1': ['Primary art', '5×5 drawings'], '2': ['Sculpture', '8×8×8 cubes'], '3': ['Music', 'the song of the square'],
+        '0': ['Hall', 'Hinton, presidents, new this month'], '1': ['Primary art', '5×5 drawings'], '2': ['Sculpture', '8×8×8 cubes'], '3': ['Music', 'the song of the square'],
         '4': ['Writing', 'glyphs'], '5': ['Planetarium', 'the brain'], '6': ['Sanctuary', 'under construction'], '-1': ["The Creator's storeroom", ''],
       },
       nom: { '0': 'Entrance hall · ground floor', '1': 'Level −1 · primary art', '2': 'Level −2 · sculpture', '3': 'Level −3 · music', '4': 'Level −4 · writing', '5': 'Level −5 · the brain planetarium', '-1': "The Creator's storeroom · level +1" },
@@ -128,6 +134,12 @@
       pres_de: (a, b) => `President from ${a} to ${b}`, pres_dep: (a) => `President since ${a}`,
       histoire: 'History of writing', hist: (d, k) => `${d}: ${k} common glyph(s)`, ouverte_le: (d) => `Writing opened on ${d}, at the Age of the Civil Registry.`,
       regle_g: 'Rule G1, the stem: the middle column is always filled; 1st syllable on the left, 2nd on the right; a bit set to 1 draws a stroke. Each region writes its own word.',
+      nouv: { t: 'New this month', soir: (m, d) => `The works of ${m}, up to the evening of ${d}`, ordre: 'One work per evening and per art, from the newest art to the oldest.',
+        baie: (a, d, v, k) => [a, `since ${d} · level −${v} · ${k} work${k > 1 ? 's' : ''} this month`],
+        etages: 'And then?', etages_txt: ['Each work is also shown on the level of its art, which keeps them all: −1 primary art, −2 sculpture, −3 music, −4 writing.', 'When the month is over, this gallery starts again from nothing; the levels never take anything down.'],
+        vrai: 'These works are copied from the rooms on the levels, as the published data gives them; the order of the arts follows the opening date of each, read in the data. Nobody chose them: a jury of Waïnas is planned, it does not exist yet.',
+        dessin: (id, r) => `Artist of the evening: Citizen No. ${id} (${r})`, sculpture: (id, r) => `Sculptor of the evening: Citizen No. ${id} (${r})`, chant: 'The song of the square',
+        chant_txt: (u, h, f) => `${u} hour(s) out of ${h} in unison · ${f} beats`, glyphe: (m, s) => `Word of the evening: “${m}” (${s})`, partition: 'One column per hour, one row per region: a black square = the region struck.' },
       presidents: ['Hall of Presidents', 'Every elected president has a portrait: the drawing of their 81 weights. The brain of the president in office is shown on level −5.'],
       plan: (s, n) => ['Museum map', `Area open to visitors: ${s}`, `Rooms open: ${n} out of ${n + 1}`],
       plan_c: { t: 'Museum map', d: 'Hall · a bunker beneath the box', m: ['The museum is dug beneath the box: the lift only goes down, and each level can be larger than the entrance. Each level is drawn at its real area, crossed by the lift shaft.', 'A level lights up once you have visited it. The map keeps track of your visits, in your browser only.', 'The counter adds up the areas of the open levels. It will switch to square kilometres the day the museum needs it.', 'The orange dots are the other human visitors in the 3D museum right now. You will pass them as grey silhouettes on the levels (30 at most); they fade as you come closer, so they never hide a work.'], v: 'The area is computed from the rooms built tonight: it can only grow. The room count is exact. The number of visitors is real, but their places are drawn at random: the museum never shows where people are. Your browser only says “I am here” once a minute, with a random number forgotten when you leave: no IP address, no cookie.' },
@@ -307,9 +319,10 @@
     const camera = new THREE.PerspectiveCamera(68, 1, 0.05, 120);
     const H = 3.8, CASE = 10, lent = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-    const lien = (href, txt) => `<a href="${esc(BASE + href)}">${esc(txt || href)}</a>`;
+    // 1.4 : les liens des cartels s'ouvrent dans un nouvel onglet, pour ne jamais sortir de la visite 3D (Bran, 1/12/2026)
+    const lien = (href, txt) => `<a href="${esc(BASE + href)}" target="_blank" rel="noopener">${esc(txt || href)}</a>`;
     const SEP = LG === 'fr' ? ' : ' : ': ';
-    const srcDe = (f) => f ? `<p class="m3-src">${T.source}${SEP}<a href="${DONNEES}${esc(f)}">${esc(f)}</a></p>` : '';
+    const srcDe = (f) => f ? `<p class="m3-src">${T.source}${SEP}<a href="${DONNEES}${esc(f)}" target="_blank" rel="noopener">${esc(f)}</a></p>` : '';
     const verifier = (s) => [s.lien ? `<p>${T.voir}${SEP}${lien(s.lien)}</p>` : '', (s.verifier || []).length ? `<p class="m3-src">${T.vers}${SEP}${s.verifier.map((v) => lien(v)).join(', ')}</p>` : ''].join('');
     const mul = (a) => () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
 
@@ -392,7 +405,7 @@
     // plus présente le soir et la nuit (la force est réglée par le cycle de lumière, 9c-lumiere.js)
     const texHalo = new THREE.CanvasTexture(toile(128, 128, (g) => { const d = g.createRadialGradient(64, 64, 0, 64, 64, 64); d.addColorStop(0, 'rgba(255,240,210,.9)'); d.addColorStop(1, 'rgba(255,240,210,0)'); g.fillStyle = d; g.fillRect(0, 0, 128, 128); }));
     function halo(grp, l, h) {
-      const m = new THREE.Mesh(new THREE.PlaneGeometry(l * 1.9 + 0.5, h * 1.7 + 0.5), new THREE.MeshBasicMaterial({ map: texHalo, transparent: true, opacity: 0.1, blending: THREE.AdditiveBlending, depthWrite: false, toneMapped: false }));
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(l + Math.min(0.45, l * 0.45), h + Math.min(0.4, h * 0.45))   /* 1.4 : halo resserré, il ne déborde plus des murs (Bran, 1/12/2026) */, new THREE.MeshBasicMaterial({ map: texHalo, transparent: true, opacity: 0.1, blending: THREE.AdditiveBlending, depthWrite: false, toneMapped: false }));
       m.position.set(0, h * 0.08, 0.004); m.userData.halo = true; grp.add(m); return m;
     }
     function cadre(e, c, dessiner, l, h, x, y, z, ry, dore = false, res = 256) {
@@ -463,14 +476,18 @@
     }
 
     // une salle simple (hall, musique, planétarium, réserve) : sol, plafond, poutres, 4 murs, lampes
-    function salleSimple(e, X, Z1, Z2, Hs = H, lampes = true, porteEst = null) {
+    function salleSimple(e, X, Z1, Z2, Hs = H, lampes = true, porteEst = null, porteOuest = null) {
       Object.assign(e, { X, Z1, Z2 });
       const sol = new THREE.Mesh(new THREE.PlaneGeometry(2 * X, Z1 - Z2), new THREE.MeshStandardMaterial({ map: tex(cSol, 2 * X / 2.5, (Z1 - Z2) / 2.5), roughness: 0.55 }));
       sol.rotation.x = -Math.PI / 2; sol.position.set(0, 0, (Z1 + Z2) / 2); e.g.add(sol);
       const pl = new THREE.Mesh(new THREE.PlaneGeometry(2 * X, Z1 - Z2), new THREE.MeshStandardMaterial({ color: 0xd8dad6, roughness: 1 }));
       pl.rotation.x = Math.PI / 2; pl.position.set(0, Hs, (Z1 + Z2) / 2); e.g.add(pl);
       for (let z = Z1 - 1; z > Z2; z -= 2.2) boiteE(e, 2 * X, 0.22, 0.18, 0, Hs - 0.11, z, POUTRE, false);
-      boiteE(e, 0.2, Hs, Z1 - Z2, -X, Hs / 2, (Z1 + Z2) / 2, MUR);
+      if (porteOuest) {   // 1.4 : la galerie des nouveautés derrière le mur de gauche (Bran, 1/12/2026), même porte que l'aile des présidents
+        const [za, zb] = porteOuest, hp = 2.9;
+        boiteE(e, 0.2, Hs, Z1 - zb, -X, Hs / 2, (Z1 + zb) / 2, MUR); boiteE(e, 0.2, Hs, za - Z2, -X, Hs / 2, (za + Z2) / 2, MUR);
+        boiteE(e, 0.2, Hs - hp, zb - za, -X, (Hs + hp) / 2, (za + zb) / 2, MUR, false);
+      } else boiteE(e, 0.2, Hs, Z1 - Z2, -X, Hs / 2, (Z1 + Z2) / 2, MUR);
       if (porteEst) {   // une ouverture dans le mur de droite (aile des présidents, Bran 17/11/2026) : deux pans et un linteau
         const [za, zb] = porteEst, hp = 2.9;
         boiteE(e, 0.2, Hs, Z1 - zb, X, Hs / 2, (Z1 + zb) / 2, MUR); boiteE(e, 0.2, Hs, za - Z2, X, Hs / 2, (za + Z2) / 2, MUR);
@@ -526,7 +543,7 @@
     function miniPlan(e, x, z, sg) {
       const R = [];   // rectangles du niveau [x1, z1, x2, z2]
       if (e.damier) for (const [cx, cz] of e.damier) R.push([cx * CASE - CASE / 2, cz * CASE - CASE / 2, cx * CASE + CASE / 2, cz * CASE + CASE / 2]);
-      else { R.push([-e.X, e.Z2, e.X, e.Z1]); const A = e.id === '0' && DEF['0'].aile; if (A) R.push([8, A.z2, A.x2, A.z1]); }
+      else { R.push([-e.X, e.Z2, e.X, e.Z1]); const A = e.id === '0' && DEF['0'].aile; if (A) R.push([8, A.z2, A.x2, A.z1]); const N = e.id === '0' && DEF['0'].nouv; if (N) R.push([N.x2, N.z2, -8, N.z1]); }
       let x1 = Infinity, z1 = Infinity, x2 = -Infinity, z2 = -Infinity;
       for (const r of R) { x1 = Math.min(x1, r[0]); z1 = Math.min(z1, r[1]); x2 = Math.max(x2, r[2]); z2 = Math.max(z2, r[3]); }
       const W = 640, Hc = 480, m = 46, top = 64, k = Math.min((W - 2 * m) / (x2 - x1), (Hc - top - m) / (z2 - z1));
@@ -572,6 +589,7 @@
     const niveauDe = (s) => String(s.niveau != null ? s.niveau : PAR_TYPE[s.type]);
     const S = (type) => aile.salles.filter((s) => s.type === type);
     const S1 = (type) => S(type)[0];
+    const NOUV = M.nouveautes || null, BAIE = 6.4;   // une baie de 6,4 m par art   // 1.4 : la galerie des nouveautés (musee.json, bloc « nouveautes »)
     const pres = S1('portraits'), atelier = S1('dessins'), sculpt = S1('sculptures'), chant = S1('chant'), ecr = S1('glyphes');
     const statue = pres && pres.statue && pres.statue.poids ? pres.statue : null;
     const parNiveau = {}; for (const s of aile.salles) (parNiveau[niveauDe(s)] = parNiveau[niveauDe(s)] || []).push(s);
@@ -579,7 +597,8 @@
     const nSculpteurs = S('sculpteurs').reduce((t, s) => t + Math.max(1, Math.ceil(s.oeuvres.length / 16)), 0);
     const PAS_P = 3.0;   // aile des présidents : un portrait et son cartel tous les 3 m, sur les deux grands murs
     const DEF = {
-      '0': { X: 8, Z1: 6, Z2: -14, cz: -12.7, build: hall, aile: pres && pres.oeuvres.length ? { x2: 8 + Math.max(10, Math.ceil(pres.oeuvres.length / 2) * PAS_P + 4), z1: 2, z2: -6, porte: [-3.4, -0.6] } : null },
+      '0': { X: 8, Z1: 6, Z2: -14, cz: -12.7, build: hall, aile: pres && pres.oeuvres.length ? { x2: 8 + Math.max(10, Math.ceil(pres.oeuvres.length / 2) * PAS_P + 4), z1: 2, z2: -6, porte: [-3.4, -0.6] } : null,
+             nouv: NOUV && NOUV.arts.length ? { x2: -8 - (5 + NOUV.arts.length * BAIE), z1: 2, z2: -6, porte: [-3.4, -0.6] } : null },
       '1': (atelier || S('artistes').length) && { n: (atelier ? 7 : 0) + S('artistes').length, build: niveauArt },
       '2': (sculpt || S('sculpteurs').length) && { n: (sculpt ? 7 : 0) + nSculpteurs, build: niveauSculpture },
       '3': chant && { X: 8, Z1: 3, Z2: -21, cz: 1.7, build: niveauMusique },
@@ -588,7 +607,7 @@
       '-1': { X: 5, Z1: 3, Z2: -19, cz: 1.7, build: reserve },
     };
     for (const id of Object.keys(DEF)) if (!DEF[id]) delete DEF[id];
-    const surfaceDe = (d) => d.n != null ? (d.n + 1) * CASE * CASE : 2 * d.X * (d.Z1 - d.Z2) + (d.aile ? (d.aile.x2 - d.X) * (d.aile.z1 - d.aile.z2) : 0);
+    const surfaceDe = (d) => d.n != null ? (d.n + 1) * CASE * CASE : 2 * d.X * (d.Z1 - d.Z2) + (d.aile ? (d.aile.x2 - d.X) * (d.aile.z1 - d.aile.z2) : 0) + (d.nouv ? (-d.X - d.nouv.x2) * (d.nouv.z1 - d.nouv.z2) : 0);
     function obtenir(id) {
       if (ETAGES[id]) return ETAGES[id];
       const e = base(id); DEF[id].build(e); return e;   // chargement par niveau : seul un niveau visité est construit
@@ -648,7 +667,7 @@
 
     // ---------------------------------------------------------------- rez-de-chaussée : le hall
     function hall(e) {
-      salleSimple(e, 8, 6, -14, H, true, DEF['0'].aile && DEF['0'].aile.porte);
+      salleSimple(e, 8, 6, -14, H, true, DEF['0'].aile && DEF['0'].aile.porte, DEF['0'].nouv && DEF['0'].nouv.porte);
       cage(e, 0, -12.7);
       e.depart = { x: 0, z: 4.8, yaw: 0 };
       const O = -8 + 0.11, E = 8 - 0.11, N = -14 + 0.11, Sd = 6 - 0.11;
@@ -679,6 +698,7 @@
       if (FEN.sud) fenetre(e, FEN.sud, 0.95, 0.95 * FEN.sud.hauteur / FEN.sud.largeur, 3.6, 1.95, Sd, Math.PI);
       // les présidents : leur aile s'ouvre à droite de l'entrée (Bran, 17/11/2026) ; la statue est devenue le planétarium du −5
       if (pres && DEF['0'].aile) aileDesPresidents(e, DEF['0'].aile);
+      if (DEF['0'].nouv) galerieNouveautes(e, DEF['0'].nouv);
     }
 
     // ---------------------------------------------------------------- l'aile des présidents (Bran, 17/11/2026)
@@ -717,6 +737,59 @@
       });
     }
 
+    // ---------------------------------------------------------------- 1.4 : les nouveautés du mois (Bran, 1/12/2026)
+    // Derrière le mur de GAUCHE du hall, en miroir de l'aile des présidents : une baie par art, l'art le plus récent près de la
+    // porte, les œuvres du mois en cours (une par soir). Les étages par thème restent tels quels et gardent tout. Rien n'y est
+    // calculé : copie des salles des étages (bloc « nouveautes » de musee.json).
+    function galerieNouveautes(e, A) {
+      const HP = 4.6, X1 = -8, X2 = A.x2, Z1 = A.z1, Z2 = A.z2, L = X1 - X2, xm = (X1 + X2) / 2, zm = (Z1 + Z2) / 2, Nv = T.nouv;
+      const sol = new THREE.Mesh(new THREE.PlaneGeometry(L, Z1 - Z2), new THREE.MeshStandardMaterial({ map: tex(cSol, L / 2.5, (Z1 - Z2) / 2.5), roughness: 0.55 }));
+      sol.rotation.x = -Math.PI / 2; sol.position.set(xm, 0.001, zm); e.g.add(sol);
+      const pl = new THREE.Mesh(new THREE.PlaneGeometry(L, Z1 - Z2), new THREE.MeshStandardMaterial({ color: 0xd8dad6, roughness: 1 }));
+      pl.rotation.x = Math.PI / 2; pl.position.set(xm, HP, zm); e.g.add(pl);
+      for (let x = X1 - 1.2; x > X2; x -= 2.2) boiteE(e, 0.18, 0.22, Z1 - Z2, x, HP - 0.11, zm, POUTRE, false);
+      boiteE(e, L + 0.2, HP, 0.2, xm, HP / 2, Z2, MUR); boiteE(e, L + 0.2, HP, 0.2, xm, HP / 2, Z1, MUR); boiteE(e, 0.2, HP, Z1 - Z2, X2, HP / 2, zm, MUR);
+      boiteE(e, 0.2, HP - H, Z1 - Z2, X1 - 0.1, (H + HP) / 2, zm, MUR, false);
+      for (let x = X1 - 2.5; x > X2; x -= 4.5) { const l = new THREE.PointLight(0xfff3df, 0.6, 15, 1.6); l.position.set(x, HP - 0.5, zm); e.g.add(l); }
+      const nomMois = dateLongue(NOUV.mois + '-01').replace(/^1(er)? /, ''), soir = Nv.soir(nomMois, dateLongue(NOUV.date));
+      const cT = C(Nv.t, soir, [Nv.ordre, ...Nv.etages_txt], Nv.vrai, `<p class="m3-src">${lien('musee.json')}</p>`);
+      const [za, zb] = A.porte;
+      panneau(e, cT, [Nv.t], 2.8, 0.42, X1 + 0.12, 3.3, (za + zb) / 2, Math.PI / 2, { titre: 50, corps: 24, l: 2.8, h: 0.42 });
+      panneau(e, cT, [Nv.t, soir, Nv.ordre], 3.0, 1.5, X2 + 0.11, 2.3, zm + 1.7, Math.PI / 2, { titre: 46, corps: 26 });
+      panneau(e, C(Nv.etages, '', Nv.etages_txt, Nv.vrai), [Nv.etages, ...Nv.etages_txt], 2.4, 1.2, X2 + 0.11, 2.3, zm - 1.7, Math.PI / 2, { titre: 40, corps: 26, fond: '#1b2124', encre: '#f2f4f1', doux: '#c9cfcb' });
+      // une baie par art ; l'art le plus récent près de la porte. Mur de gauche en entrant (sud, z = Z1, on le regarde vers +z,
+      // sa droite est −x) ; la sculpture sur une table devant ce mur. En face (nord), le titre de la baie et ce qui est vrai.
+      const zS = Z1 - 0.11, petites = [];
+      NOUV.arts.forEach((a, i) => {
+        const x0 = X1 - 2.5 - i * BAIE, xc = x0 - (BAIE - 1) / 2, n = a.oeuvres.length, der = a.oeuvres[n - 1].date;
+        const tete = Nv.baie(a.titre[LG], dateLongue(a.depuis), a.niveau, n), cb = C(tete[0], tete[1], [], Nv.vrai);
+        panneau(e, cb, tete, 2.4, 0.5, xc, 3.35, zS, Math.PI, { titre: 44, corps: 28 });
+        panneau(e, cb, tete, 2.4, 0.5, xc, 2.2, Z2 + 0.11, 0, { titre: 44, corps: 28 });
+        a.oeuvres.forEach((o, q) => {
+          const crit = ((o.critique || {})[LG]) || [], dl = T.soir_du(dateLongue(o.date), o.edition), src = srcDe(o.source), dore = o.date === der;
+          if (a.art === 'dessin' || a.art === 'glyphe') {   // 8 colonnes, jusqu'à 4 rangs
+            const x = x0 - 0.35 - (q % 8) * 0.68, y = 2.6 - Math.floor(q / 8) * 0.62;
+            const c = a.art === 'dessin' ? C(Nv.dessin(o.id, regionDe(o.id)), dl, crit, null, src) : C(Nv.glyphe(o.ecrit, LG === 'en' ? o.en : o.fr), dateLongue(o.date), [], null, '');
+            cadre(e, c, grille(a.art === 'dessin' ? o.dessin : o.glyphe), 0.48, 0.48, x, y, zS, Math.PI, dore, 128);
+          } else if (a.art === 'chant') {   // 5 colonnes, jusqu'à 7 rangs
+            const x = x0 - 0.6 - (q % 5) * 1.12, y = 2.75 - Math.floor(q / 5) * 0.36, P = o.partition || [];
+            const c = C(Nv.chant, dl, [Nv.chant_txt(o.unisson, o.heures, o.frappes), ...crit, Nv.partition], null, `<p class="m3-src">${lien('chant.json')}</p>`);
+            cadre(e, c, (g, w, h) => {
+              g.fillStyle = '#fff'; g.fillRect(0, 0, w, h); const m = Math.max(1, P.length), cw = (w - 12) / m, ch = (h - 12) / 6;
+              g.fillStyle = '#1d2326'; P.forEach((col, k) => col.forEach((b, r) => { if (b) g.fillRect(6 + k * cw + 1, 6 + r * ch + 1, cw - 2, ch - 2); }));
+            }, 0.98, 0.26, x, y, zS, Math.PI, dore, 256);
+          } else if (a.art === 'sculpture') {   // une table de 2 rangs de 16
+            const x = x0 - 0.3 - (q % 16) * 0.36, z = Z1 - 0.75 - Math.floor(q / 16) * 0.42, ht = 0.85;
+            if (q === 0) { boiteE(e, 6.0, ht, 1.0, x0 - 3.0, ht / 2, Z1 - 0.95, SOCLE); }
+            if (dore) boiteE(e, 0.3, 0.02, 0.3, x, ht + 0.01, z, DORE, false);
+            petites.push({ s: o.sculpture, x, y: ht + 0.02, z, taille: 0.26 });
+            zone3(e, C(Nv.sculpture(o.id, regionDe(o.id)), dl, [T.deplaces(o.deplaces), ...crit], null, src), x, ht + 0.2, z, 0.34, 0.4, 0.4);
+          }
+        });
+      });
+      cubes(e, petites);
+    }
+
     // ---------------------------------------------------------------- le plan du musée en fil de fer vert (Bran, 13/11/2026)
     // un volume par niveau, ses salles découpées ; un niveau s'allume quand on l'a visité ; la réserve n'y paraît qu'après
     function planDuMusee(e, px, pz) {
@@ -734,7 +807,7 @@
         const seg = [], B = (a, b) => seg.push(...a, ...b);
         const boiteFil = (x1, z1, x2, z2) => { const c = [[x1, z1], [x2, z1], [x2, z2], [x1, z2]]; for (let q = 0; q < 4; q++) { const [ax, az] = c[q], [bx, bz] = c[(q + 1) % 4]; B([ax, y, az], [bx, y, bz]); B([ax, y + hN, az], [bx, y + hN, bz]); B([ax, y, az], [ax, y + hN, az]); } };
         if (D && D.n != null) { const h = CASE / 2 * k; for (const [cx, cz] of spirale(D.n + 1)) { const X0 = cx * CASE * k, Z0 = (cz * CASE - 1.0) * k; boiteFil(X0 - h, Z0 - h, X0 + h, Z0 + h); } }
-        else { const X = D ? D.X : 7.5, Z1 = D ? D.Z1 : 3, Z2 = D ? D.Z2 : -23, cz = D ? D.cz : 1.7; boiteFil(-X * k, (Z1 - cz) * k, X * k, (Z2 - cz) * k); if (D && D.aile) boiteFil(X * k, (D.aile.z1 - cz) * k, D.aile.x2 * k, (D.aile.z2 - cz) * k); const zc = ((Z1 + Z2) / 2 - cz) * k; B([-X * k, y, zc], [X * k, y, zc]); B([-X * k, y + hN, zc], [X * k, y + hN, zc]); }
+        else { const X = D ? D.X : 7.5, Z1 = D ? D.Z1 : 3, Z2 = D ? D.Z2 : -23, cz = D ? D.cz : 1.7; boiteFil(-X * k, (Z1 - cz) * k, X * k, (Z2 - cz) * k); if (D && D.aile) boiteFil(X * k, (D.aile.z1 - cz) * k, D.aile.x2 * k, (D.aile.z2 - cz) * k); if (D && D.nouv) boiteFil(D.nouv.x2 * k, (D.nouv.z1 - cz) * k, -X * k, (D.nouv.z2 - cz) * k); const zc = ((Z1 + Z2) / 2 - cz) * k; B([-X * k, y, zc], [X * k, y, zc]); B([-X * k, y + hN, zc], [X * k, y + hN, zc]); }
         const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(seg, 3));
         const l = new THREE.LineSegments(g, mat); l.renderOrder = 3; if (pointille) l.computeLineDistances();
         const bloc = new THREE.Group(); bloc.add(l); dec.add(bloc); blocs[id] = bloc;
@@ -1337,11 +1410,13 @@
     // jamais à la réserve secrète, qui ne s'atteint que par la vis de l'ascenseur
     const menu = $('#m3-aller'), NIV_MENU = ['0', '1', '2', '3', '4', '5', '6'].filter((id) => DEF[id]);
     menu.innerHTML = `<option value="">${esc(T.aller)}</option>` + NIV_MENU.map((id) => `<option value="${id}">${esc(AFF[id] + ' · ' + T.niveaux[id][0])}</option>`).join('')
-      + (DEF['0'].aile ? `<option value="pres">${esc('0 · ' + T.aller_pres)}</option>` : '');
+      + (DEF['0'].aile ? `<option value="pres">${esc('0 · ' + T.aller_pres)}</option>` : '')
+      + (DEF['0'].nouv ? `<option value="nouv">${esc('0 · ' + T.aller_nouv)}</option>` : '');
     menu.onchange = () => {
       const v = menu.value; menu.value = ''; menu.blur(); if (!v) return;
       if (!voile.hidden) fermerCartel(); echelle = null; $('#m3-univ').hidden = true;
-      if (v === 'pres') { aller('0'); setTimeout(() => { joueur.x = 9.6; joueur.z = -2; joueur.yaw = -Math.PI / 2; }, 420); }
+      if (v === 'nouv') { aller('0'); setTimeout(() => { joueur.x = -9.6; joueur.z = -2; joueur.yaw = Math.PI / 2; }, 420); }
+      else if (v === 'pres') { aller('0'); setTimeout(() => { joueur.x = 9.6; joueur.z = -2; joueur.yaw = -Math.PI / 2; }, 420); }
       else aller(v);
     };
     const bas = (e) => {
