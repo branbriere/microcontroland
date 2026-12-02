@@ -145,21 +145,6 @@
     if (h === '#douane' || h === '#guichet') location.replace(h.slice(1) + '.html' + location.search);
   }
 
-  // Accueil : « Nouveau ici ? » vers le pays en 5 minutes ; refermé, il ne revient plus.
-  if (PAGE === 'index.html' && nav) {
-    let vu = false;
-    try { vu = localStorage.getItem('mcl-nouveau') === '1'; } catch (_) {}
-    if (!vu) {
-      const b = document.createElement('p');
-      b.className = 'nouveau';
-      b.innerHTML = EN
-        ? '<b>New here?</b> A tiny fictional republic run by 7 microcontrollers on 6.4 watts. <a href="../decouvrir.html">The country in 5 minutes</a> · <a href="guichet.html">Ask the Ambassador</a> <button type="button" aria-label="Close">×</button>'
-        : '<b>Nouveau ici ?</b> Une petite république fictive tenue par 7 microcontrôleurs, sur 6,4 watts. <a href="decouvrir.html#fr">Le pays en 5 minutes</a> · <a href="guichet.html">Poser une question à l\'Ambassadeur</a> <button type="button" aria-label="Fermer">×</button>';
-      b.querySelector('button').addEventListener('click', () => { try { localStorage.setItem('mcl-nouveau', '1'); } catch (_) {} b.remove(); });
-      nav.after(b);
-    }
-  }
-
   // Page anglaise posée à la racine (decouvrir.html) : les liens du menu visent les pages de en/.
   if (EN && !/\/en\//.test(location.pathname)) document.querySelectorAll('nav.main a, nav.plan a').forEach((a) => {
     const h = a.getAttribute('href');
