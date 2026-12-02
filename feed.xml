@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Jour 55 — Les régions peuvent désormais commercer en octets</title>
+    <link>https://branbriere.github.io/microcontroland/#jour-55</link>
+    <description>Une partie de ce que produit chaque région s'échange désormais avec les autres, d'abord avec celles qu'elle comprend le mieux : pour commercer, il faut se parler. Chaque octet a son cours face aux autres.</description>
+    <pubDate>Wed, 02 Dec 2026 19:00:01 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-jour-55</guid>
+  </item>
+  <item>
     <title>Jour 54 — Le nombre de postes suivra désormais le cours des matières</title>
     <link>https://branbriere.github.io/microcontroland/#jour-54</link>
     <description>Une région dont la matière chute offre moins de postes ; ceux qui n'en trouvent pas ne frappent rien et touchent une demi-part. La Ville, qui vit des services, garde ses postes ; le Port suit l'ensemble des cours.</description>
@@ -102,13 +109,6 @@
     <description>La région Mines voit ses revenus fondre et le reste du pays en ressent l'onde de choc.</description>
     <pubDate>Wed, 18 Nov 2026 19:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-jour-41</guid>
-  </item>
-  <item>
-    <title>Jour 40 — La rue renverse le président Wibouth</title>
-    <link>https://branbriere.github.io/microcontroland/#jour-40</link>
-    <description>50 cerveaux rebelles, soit 500 k hab, ont fait tomber le pouvoir. Le foyer de la révolte : la région Raffineries. Une élection est organisée dans la foulée.</description>
-    <pubDate>Tue, 17 Nov 2026 19:00:02 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-jour-40</guid>
   </item>
 </channel>
 </rss>

@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Day 55 — The regions may now trade in bytes. They have been told to understand one another first</title>
+    <link>https://branbriere.github.io/microcontroland/en/#jour-55</link>
+    <description>Part of what each region produces will now be traded with the others, starting with the regions it understands best. To trade, one must first be able to talk. Each byte now has a rate against the others. The rates have opinions.</description>
+    <pubDate>Wed, 02 Dec 2026 19:00:01 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-jour-55</guid>
+  </item>
+  <item>
     <title>Day 54 — Jobs will now follow commodity prices. So will the jobless</title>
     <link>https://branbriere.github.io/microcontroland/en/#jour-54</link>
     <description>A region whose commodity falls will offer fewer jobs. Those left without one mint nothing and receive half a share. The City, which lives on services, keeps its jobs. The Port follows every price at once, and worries accordingly.</description>
@@ -102,13 +109,6 @@
     <description>The Mines region watches its income melt away. The rest of the country feels it too.</description>
     <pubDate>Wed, 18 Nov 2026 19:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-jour-41</guid>
-  </item>
-  <item>
-    <title>Day 40 — The street topples President Wibouth</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-40</link>
-    <description>50 rebel brains, about 500k inhabitants, have brought down the government. The revolt began in the Refineries region. An election is being held at once, while the mood lasts.</description>
-    <pubDate>Tue, 17 Nov 2026 19:00:02 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-40</guid>
   </item>
 </channel>
 </rss>
