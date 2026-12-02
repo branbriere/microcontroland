@@ -10,7 +10,7 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
 endobj
 4 0 obj
-<< /Length 8452 >>
+<< /Length 8350 >>
 stream
 0.960 0.970 0.950 rg 0 0 842 595 re f
 0.050 0.420 0.280 rg 561.3 0 280.7 595 re f
@@ -80,8 +80,7 @@ BT /F1 7.0 Tf 0.340 0.400 0.360 rg 306.7 78.8 Td (Dépliant fabriqué automatiquem
 BT /F1 7.0 Tf 0.340 0.400 0.360 rg 306.7 69.7 Td (2026.) Tj ET
 BT /F1 6.5 Tf 0.340 0.400 0.360 rg 306.7 57.3 Td (Microcontrôland est un pays entièrement fictif, simulé par des microcontrôleurs) Tj ET
 BT /F1 6.5 Tf 0.340 0.400 0.360 rg 306.7 48.8 Td (pour un projet de maker. Il n'a aucun lien avec un État, un parti, une personne,) Tj ET
-BT /F1 6.5 Tf 0.340 0.400 0.360 rg 306.7 40.4 Td (une religion ou un office de tourisme réels. Les Waïnas ne sont ni vivants ni) Tj ET
-BT /F1 6.5 Tf 0.340 0.400 0.360 rg 306.7 31.9 Td (conscients.) Tj ET
+BT /F1 6.5 Tf 0.340 0.400 0.360 rg 306.7 40.4 Td (une religion ou un office de tourisme réels.) Tj ET
 BT /F2 8.5 Tf 0.960 0.970 0.950 rg 587.3 548.0 Td (OFFICE NATIONAL DU TOURISME) Tj ET
 0.960 0.970 0.950 rg 587.33 381.95 225.00 150.00 re f
 0.050 0.420 0.280 rg 587.33 381.95 67.50 150.00 re f
@@ -237,14 +236,14 @@ xref
 0000000112 00000 n 
 0000000214 00000 n 
 0000000319 00000 n 
-0000008823 00000 n 
-0000008969 00000 n 
-0000017633 00000 n 
-0000017779 00000 n 
-0000017842 00000 n 
-0000017942 00000 n 
+0000008721 00000 n 
+0000008867 00000 n 
+0000017531 00000 n 
+0000017677 00000 n 
+0000017740 00000 n 
+0000017840 00000 n 
 trailer
 << /Size 11 /Root 10 0 R /Info 9 0 R >>
 startxref
-17992
+17890
 %%EOF
