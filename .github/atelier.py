@@ -17,6 +17,7 @@ atelier.json garde chaque soir déjà exposé ; une journée déjà écrite n'es
 La passerelle et le journal ne changent pas. Licence MIT. Version 1.0, 26 octobre 2026 (firmware 0.8).
 
   python3 .github/atelier.py <racine du site> [--source URL_OU_DOSSIER] [--attendre SECONDES]
+Retouche du 2 décembre 2026 (décision de Bran) : la phrase « les Waïnas ne sont ni vivants ni conscients » est retirée du pied de page ; elle est dite une seule fois, dans la FAQ de la page « Le projet » (projet.html#vivants).
 """
 import hashlib
 import html
@@ -293,7 +294,7 @@ L = {
         "artiste": "L'artiste du soir est le citoyen dont le dessin a le plus changé depuis la veille ; à égalité, ou si rien n'a changé, un roulement selon le jour.",
         "verifier": "Vérifier : {brut} du jour, et {arch} (tous les soirs exposés).", "brut": "le fichier brut", "arch": "atelier.json", "voir": "Voir aussi la musique primitive : <a href=\"chant.html\">Le chant de la place</a>.",
         "attente": "L'atelier ouvre avec le premier relevé complet des poids des cerveaux (firmware 0.8, à partir du 26 octobre 2026). Les soirs précédents n'ont pas de dessin.",
-        "pied": "Le critique est une rubrique satirique ; les faits qu'il cite sont mesurés. Les Waïnas ne sont ni vivants ni conscients, et ils n'ont aucune intention artistique.",
+        "pied": "Le critique est une rubrique satirique ; les faits qu'il cite sont mesurés.",
         "maj_le": "Page mise à jour automatiquement après l'édition n° {n} du {d}.",
         "menu": ["Le journal", "Archives", "Histoire", "La langue", "Mon citoyen", "L'ambassade", "Le tourisme", "Le Temple", "Recherche", "Le projet", "Flux RSS"],
         "mast": ("Quotidien officieux de la République", "L'atelier"), "tag": "Le seul journal de Microcontrôland, écrit chaque soir par la passerelle",
@@ -316,7 +317,7 @@ L = {
         "artiste": "Tonight's artist is the citizen whose drawing changed most since the previous day; on a tie, or if nothing changed, a rotation by day.",
         "verifier": "Check: {brut} of the day, and {arch} (every evening shown so far).", "brut": "the raw data file", "arch": "atelier.json", "voir": "See also the primitive music: <a href=\"chant.html\">The Song of the Square</a>.",
         "attente": "The Studio opens with the first complete record of the brains' weights (firmware 0.8, from 26 October 2026). Earlier evenings have no drawing.",
-        "pied": "The critic is a satirical column; the facts quoted are measured. The Waïnas are neither alive nor conscious, and have no artistic intent.",
+        "pied": "The critic is a satirical column; the facts quoted are measured.",
         "maj_le": "Page updated automatically after issue no. {n} of {d}.",
         "menu": ["The paper", "Archive", "History", "The language", "My citizen", "The embassy", "Tourism", "The Temple", "Research", "The project", "RSS feed"],
         "mast": ("Unofficial daily of the Republic", "The Studio"), "tag": "The only newspaper in Microcontrôland, written every evening by the gateway",

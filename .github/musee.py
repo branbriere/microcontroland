@@ -49,6 +49,7 @@ quels (Bran, 1/12/2026 : « on garde ce qui est déjà créé ») et gardent tou
 salles, rien de recalculé ; il ne compte pas dans le nombre d'œuvres (ce sont les mêmes).
 
   python3 .github/musee.py <racine du site>
+Retouche du 2 décembre 2026 (décision de Bran) : la phrase « les Waïnas ne sont ni vivants ni conscients » est retirée du pied de page ; elle est dite une seule fois, dans la FAQ de la page « Le projet » (projet.html#vivants).
 """
 import html
 import importlib.util
@@ -112,7 +113,7 @@ T = {
                   "Green = positive connection, amber = negative; the thicker, the stronger. The brain that governs (75 weights) is not published yet.",
         "dessins_titre": "Evening of {d} · issue no. {n}", "dessins_txt": "{k} drawings, 20 per region. Artist of the evening: Citizen No. {a} ({r}).",
         "artiste": "{d} · Citizen No. {id} ({r}) · {c} square(s) changed",
-        "pied": "The captions are a satirical convention; every date, score, weight and drawing comes from the published data. The Waïnas are neither alive nor conscious.",
+        "pied": "The captions are a satirical convention; every date, score, weight and drawing comes from the published data.",
         "maj_le": "Page updated automatically after issue no. {n} of {d}.",
         "ferme": "The museum opens when the country reaches the Age of Memory.",
         "pas_js": "The 3D tour needs JavaScript and WebGL; the text tour below shows the same works.",
@@ -163,7 +164,7 @@ T = {
                   "Vert = connexion positive, ambre = négative ; plus c'est épais, plus c'est fort. Le cerveau qui gouverne (75 poids) n'est pas encore publié.",
         "dessins_titre": "Soir du {d} · édition n° {n}", "dessins_txt": "{k} dessins, 20 par région. Artiste du soir : citoyen n° {a} ({r}).",
         "artiste": "{d} · citoyen n° {id} ({r}) · {c} case(s) changée(s)",
-        "pied": "Les cartels sont une convention satirique ; chaque date, chaque score, chaque poids et chaque dessin vient des données publiées. Les Waïnas ne sont ni vivants ni conscients.",
+        "pied": "Les cartels sont une convention satirique ; chaque date, chaque score, chaque poids et chaque dessin vient des données publiées.",
         "maj_le": "Page mise à jour automatiquement après l'édition n° {n} du {d}.",
         "ferme": "Le musée ouvre quand le pays atteint l'âge de la Mémoire.",
         "pas_js": "La visite 3D demande JavaScript et WebGL ; la visite en texte ci-dessous montre les mêmes œuvres.",
@@ -650,7 +651,7 @@ def cartel_fin(nb_cerveaux):
                           f"Les cerveaux de ses {nb_cerveaux} citoyens tiennent en {o_fr} octets. Ce qui est grand, ce n'est pas la boîte : "
                           "c'est la distance entre la boîte et tout ce qu'on y lit."],
                "vrai": f"Ce qui est vrai : 7 cartes ESP32-S3 (1 passerelle, 6 régions) ; {nb_cerveaux} cerveaux de 81 poids d'un octet = {o_fr} octets ; "
-                       "chaque œuvre de ce musée est calculée à partir des données publiées. Les Waïnas ne sont ni vivants ni conscients."},
+                       "chaque œuvre de ce musée est calculée à partir des données publiées."},
         "en": {"titre": "A whole country in a box",
                "lignes": ["In 1984 the game Elite fitted 8 galaxies of 256 planets into a 32 KB home computer. "
                           "The universe was not stored on the disk: it was recomputed, on every journey, from a handful of numbers.",
@@ -659,7 +660,7 @@ def cartel_fin(nb_cerveaux):
                           f"The brains of its {nb_cerveaux} citizens fit in {o_en} bytes. What is large is not the box: "
                           "it is the distance between the box and everything we read in it."],
                "vrai": f"What is true: 7 ESP32-S3 boards (1 gateway, 6 regions); {nb_cerveaux} brains of 81 one-byte weights = {o_en} bytes; "
-                       "every work in this museum is computed from the published data. The Waïnas are neither alive nor conscious."},
+                       "every work in this museum is computed from the published data."},
     }
 
 

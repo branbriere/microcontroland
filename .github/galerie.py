@@ -11,6 +11,7 @@ Ouverture à l'âge de la Mémoire (ages.etapes[2] de data/latest.json), ligne d
 Validé par Bran le 26 octobre 2026. Licence MIT. Version 1.0, 26 octobre 2026 (firmware 0.8).
 
   python3 .github/galerie.py <racine du site> [--source URL_OU_DOSSIER] [--attendre SECONDES]
+Retouche du 2 décembre 2026 (décision de Bran) : la phrase « les Waïnas ne sont ni vivants ni conscients » est retirée du pied de page ; elle est dite une seule fois, dans la FAQ de la page « Le projet » (projet.html#vivants).
 """
 import hashlib
 import html
@@ -359,7 +360,7 @@ L = {
         "fige_pres": "Same 75 weights in all {n} records of the term.", "fige_pres_non": "The governing brain changed between records ({m} of {n} identical): it learns from each hour in office.",
         "legende_pres": ("The brain that governs", "8 inputs (actual performance, average anger, average fear, time to the election, ego, size of the government, outside hostility, reserves) · 5 hidden neurons · 5 outputs (fairness, repression, wish to postpone, openness of the government, hostility: reserved)"),
         "verifier": "Check: {brut} of the portrait, and {arch} (every term and every weight).", "brut": "the raw data file", "arch": "galerie.json",
-        "pied": "The captions are a satirical convention; every date, score and weight comes from the published data. The Waïnas are neither alive nor conscious.",
+        "pied": "The captions are a satirical convention; every date, score and weight comes from the published data.",
         "maj_le": "Page updated automatically after issue no. {n} of {d}.",
         "menu": ["The paper", "Archive", "History", "The language", "My citizen", "The embassy", "Tourism", "The Temple", "Research", "The project", "RSS feed"],
         "mast": ("Unofficial daily of the Republic", "The Presidential Gallery"), "tag": "The only newspaper in Microcontrôland, written every evening by the gateway",
@@ -399,7 +400,7 @@ L = {
         "note": "Le premier portrait est le cerveau de citoyen du président, celui qui vote, se présente et se révolte. Pendant le mandat, il ne calcule ni n'apprend. "
                 "Le second, depuis la MAJ 1b-5, est le cerveau qui gouverne (équité, répression, report, ouverture : 75 connexions), relevé chaque matin par la région du président ; lui apprend pendant le mandat.",
         "verifier": "Vérifier : {brut} du portrait, et {arch} (tous les mandats et tous les poids).", "brut": "le fichier brut", "arch": "galerie.json",
-        "pied": "Les cartels sont une convention satirique ; chaque date, chaque score et chaque poids vient des données publiées. Les Waïnas ne sont ni vivants ni conscients.",
+        "pied": "Les cartels sont une convention satirique ; chaque date, chaque score et chaque poids vient des données publiées.",
         "maj_le": "Page mise à jour automatiquement après l'édition n° {n} du {d}.",
         "menu": ["Le journal", "Archives", "Histoire", "La langue", "Mon citoyen", "L'ambassade", "Le tourisme", "Le Temple", "Recherche", "Le projet", "Flux RSS"],
         "mast": ("Quotidien officieux de la République", "Galerie des présidents"), "tag": "Le seul journal de Microcontrôland, écrit chaque soir par la passerelle",

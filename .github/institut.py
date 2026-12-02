@@ -28,6 +28,7 @@ Règles :
 La passerelle ne change pas. Licence MIT. Version 1.0, novembre 2026 (firmware 0.10.1, format 6 de la 0.11 prévu).
 
   python3 .github/institut.py <racine du site> [--source <dépôt de données ou URL>] [--attendre <secondes>]
+Retouche du 2 décembre 2026 (décision de Bran) : la phrase « les Waïnas ne sont ni vivants ni conscients » est retirée du pied de page ; elle est dite une seule fois, dans la FAQ de la page « Le projet » (projet.html#vivants).
 """
 import hashlib
 import importlib.util
@@ -149,7 +150,7 @@ T = {
         "jours": "jour de l'ère", "pct": "% de la population",
         "regime_ce_soir": "Régime ce soir : {r}.", "regimes": "Les régimes de l'ère (relevé de l'édition)", "du_au": "jours {a} à {b}",
         "attente": "L'Institut ouvre avec l'âge de l'État civil : on ne recense pas un pays qui n'a pas encore d'état civil.",
-        "pied": "L'Institut est une institution satirique ; ses chiffres sont mesurés. Les Waïnas ne sont ni vivants ni conscients : ils n'ont ni opinions ni croyances au sens humain, seulement des nombres que le programme appelle ainsi.",
+        "pied": "L'Institut est une institution satirique ; ses chiffres sont mesurés.",
         "voir": "Voir aussi : <a href=\"chantiers.html\">La République en chantier</a> · <a href=\"histoire.html\">Histoire</a> · <a href=\"citoyen.html\">Mon citoyen</a>.",
         "g": {
             "foi": ("La foi par région", "Croyants, agnostiques et athées, au total et dans chaque région.",
@@ -214,7 +215,7 @@ T = {
         "jours": "day of the era", "pct": "% of the population",
         "regime_ce_soir": "Regime tonight: {r}.", "regimes": "The regimes of the era (count at issue time)", "du_au": "days {a} to {b}",
         "attente": "The Institute opens with the Civil Registry age: you cannot take a census of a country that has no civil registry yet.",
-        "pied": "The Institute is a satirical institution; its figures are measured. The Waïnas are neither alive nor conscious: they have no opinions or beliefs in the human sense, only numbers the program calls by those names.",
+        "pied": "The Institute is a satirical institution; its figures are measured.",
         "voir": "See also: <a href=\"chantiers.html\">Republic Under Construction</a> · <a href=\"histoire.html\">History</a> · <a href=\"citoyen.html\">My citizen</a>.",
         "g": {
             "foi": ("Faith by region", "Believers, agnostics and atheists, overall and in each region.",

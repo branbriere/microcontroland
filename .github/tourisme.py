@@ -17,6 +17,7 @@ Le musée reste « bientôt » tant que musee.html n'existe pas sur le site.
 Aucun texte inventé à la main dans les chiffres : tout vient des données publiées le soir même.
 
 Licence MIT. Version 1.0, 28 octobre 2026 (firmware 0.8). 1.1, 12 novembre 2026 : la Bibliothèque nationale parmi les sites à visiter. 1.2, 30 novembre 2026 : rubrique « Vu d'ailleurs » (venue de l'Ambassade).
+Retouche du 2 décembre 2026 (décision de Bran) : la phrase « les Waïnas ne sont ni vivants ni conscients » est retirée du pied de page ; elle est dite une seule fois, dans la FAQ de la page « Le projet » (projet.html#vivants).
 """
 import html
 import json
@@ -140,7 +141,7 @@ L = {
         "formalites_lien": "ambassade.html",
         "h_ia": "Pour les intelligences extérieures",
         "ia_p": "Une version en texte brut, publique, que toute IA peut lire sans JavaScript : {lien}. Lecture humaine autorisée.",
-        "disclaimer": "Microcontrôland est un pays entièrement fictif, simulé par des microcontrôleurs pour un projet de maker. Il n'a aucun lien avec un État, un parti, une personne, une religion ou un office de tourisme réels. Les Waïnas ne sont ni vivants ni conscients.",
+        "disclaimer": "Microcontrôland est un pays entièrement fictif, simulé par des microcontrôleurs pour un projet de maker. Il n'a aucun lien avec un État, un parti, une personne, une religion ou un office de tourisme réels.",
         "maj_le": "Page mise à jour automatiquement après l'édition n° {n} du {d}.",
         "t_titre": "OFFICE NATIONAL DU TOURISME DE MICROCONTRÔLAND", "t_lecture": "Texte public, lecture humaine autorisée.", "t_page": "Page complète : {u}",
         "pdf_fait": "Dépliant fabriqué automatiquement après l'édition n° {n} du {d}.",
@@ -244,7 +245,7 @@ L = {
         "formalites_lien": "ambassade.html",
         "h_ia": "For outside intelligences",
         "ia_p": "A public plain-text version that any AI can read without JavaScript: {lien}. Human reading permitted.",
-        "disclaimer": "Microcontrôland is an entirely fictional country, simulated by microcontrollers for a maker project. It has no link with any real state, party, person, religion or tourist office. The Waïnas are neither alive nor conscious.",
+        "disclaimer": "Microcontrôland is an entirely fictional country, simulated by microcontrollers for a maker project. It has no link with any real state, party, person, religion or tourist office.",
         "maj_le": "Page updated automatically after issue No. {n} of {d}.",
         "t_titre": "NATIONAL TOURIST OFFICE OF MICROCONTRÔLAND", "t_lecture": "Public text, human reading permitted.", "t_page": "Full page: {u}",
         "pdf_fait": "Leaflet made automatically after issue No. {n} of {d}.",

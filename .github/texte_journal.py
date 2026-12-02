@@ -15,7 +15,7 @@ intitulés de rubrique. Censure (████) et coquilles restent telles quell
   decouvrir.html       « Découvrir le pays en 5 minutes » : textes fixes + état du pays du soir
 
 Usage : python3 .github/texte_journal.py [racine du site]
-Licence MIT. Version 1.7 (1er décembre 2026) : decouvrir.html commence par l'anglais. 1.6 (firmware 0.9, MAJ 1b-4) : Binaï, le journal des rebelles, en tête de l'édition. 1.5 (après la 0.8) : sitemap.xml déclare les paires français/anglais (hreflang). 1.4, 25 octobre 2026 : noms des ministres (firmware 0.8). (1.3, 1.2, 1.1 et 1.0 : 21 et 20 octobre 2026).
+Licence MIT. Version 1.8 (2 décembre 2026) : « Ce que Microcontrôland n'est pas » renvoie à la FAQ du projet au lieu de répéter les avertissements (décision de Bran du 2/12). 1.7 (1er décembre 2026) : decouvrir.html commence par l'anglais. 1.6 (firmware 0.9, MAJ 1b-4) : Binaï, le journal des rebelles, en tête de l'édition. 1.5 (après la 0.8) : sitemap.xml déclare les paires français/anglais (hreflang). 1.4, 25 octobre 2026 : noms des ministres (firmware 0.8). (1.3, 1.2, 1.1 et 1.0 : 21 et 20 octobre 2026).
 """
 import html
 import json
@@ -467,10 +467,8 @@ CINQ = {
         "comprendre": "Comprendre", "comprendre_t": "les règles fixes du pays, le projet, et l'état de chaque fonction.",
         "verifier": "Vérifier", "verifier_t": "les données brutes de chaque jour, avec leur empreinte SHA-256, les protocoles et les études.",
         "pas": "Ce que Microcontrôland n'est pas",
-        "p": ["Les citoyens ne sont ni vivants ni conscients : « colère », « peur » ou « foi » sont des variables de leurs réseaux de neurones.",
-              "Les mots communs ne sont pas des entrées des cerveaux : ils n'influencent pas directement les décisions des citoyens. Ils pèsent seulement, par une règle fixe, sur la confiance entre régions et sur les votes.",
-              "Le journal n'est pas écrit par un grand modèle de langage : la passerelle choisit parmi des tournures préparées à l'avance et y place les vrais noms et les vrais chiffres.",
-              "Microcontrôland n'est pas un État et n'a aucun lien avec un État, un parti ou une personne réels. Personne ne le pilote, pas même son créateur."],
+        "p": ["Les mots communs ne sont pas des entrées des cerveaux : ils n'influencent pas directement les décisions des citoyens. Ils pèsent seulement, par une règle fixe, sur la confiance entre régions et sur les votes."],
+        "pas_lien": "Vivants ? Conscients ? Écrit par une IA ? Les réponses sont dans la FAQ du projet.",
         "liens": {"journal": "Le journal", "texte": "Le journal en texte", "histoire": "Histoire", "langue": "La langue",
                   "regles": "Les règles", "projet": "Le projet", "etat": "État des fonctionnalités",
                   "donnees": "Le site des données", "plan": "Toutes les données en liens directs"},
@@ -498,10 +496,8 @@ CINQ = {
         "comprendre": "Understand", "comprendre_t": "the country's fixed rules, the project, and the status of every feature.",
         "verifier": "Verify", "verifier_t": "the raw data of every day, with its SHA-256 hash, the protocols and the studies.",
         "pas": "What Microcontrôland is not",
-        "p": ["The citizens are neither alive nor conscious: \"anger\", \"fear\" or \"faith\" are variables of their neural networks.",
-              "Shared words are not inputs to the brains: they do not directly influence the citizens' decisions. They only weigh, through a fixed rule, on trust between regions and on votes.",
-              "The paper is not written by a large language model: the gateway picks among phrasings prepared in advance and fills in the real names and figures.",
-              "Microcontrôland is not a state and has no link with any real state, party or person. Nobody steers it, not even its creator."],
+        "p": ["Shared words are not inputs to the brains: they do not directly influence the citizens' decisions. They only weigh, through a fixed rule, on trust between regions and on votes."],
+        "pas_lien": "Alive? Conscious? Written by an AI? The answers are in the project FAQ.",
         "liens": {"journal": "The newspaper", "texte": "The newspaper as text", "histoire": "History", "langue": "Language",
                   "regles": "Rules", "projet": "About", "etat": "Feature status",
                   "donnees": "The data site", "plan": "All data as direct links"},
@@ -559,6 +555,7 @@ def decouvrir(latest, lang, base):
         corps.append((f"<li><b>{e(C['verifier'])}</b>" + (": " if en else " : ") + e(C["verifier_t"]) + " "
                       + " · ".join([a(D, L["donnees"]), a(D + "plan.html", L["plan"])]) + "</li></ul>"))
         corps += [f"<h2>{e(C['pas'])}</h2><ul>"] + [f"<li>{e(x)}</li>" for x in C["p"]] + ["</ul>",
+                  f'<p><a href="{pre}projet.html#vivants">{e(C["pas_lien"])}</a></p>',
                   f"<p><small>{e(C['source'])}</small></p></article><hr>"]
     # 1.7 (1/12/2026) : habillée comme le journal (style.css, en-tête, menu construit par commun.js) ;
     # tout le texte reste écrit en dur, lisible sans JavaScript par les robots et les IA.
