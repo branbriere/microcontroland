@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Jour 56 — Le droit de grève est reconnu</title>
+    <link>https://branbriere.github.io/microcontroland/#jour-56</link>
+    <description>Quand quatre citoyens sur dix d'une région, mal payés et fâchés, veulent cesser le travail six heures durant, la grève éclate : les grévistes ne calculent plus et ne touchent rien. Trois régions à la fois : grève générale.</description>
+    <pubDate>Thu, 03 Dec 2026 19:00:01 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-jour-56</guid>
+  </item>
+  <item>
     <title>Jour 55 — Les régions peuvent désormais commercer en octets</title>
     <link>https://branbriere.github.io/microcontroland/#jour-55</link>
     <description>Une partie de ce que produit chaque région s'échange désormais avec les autres, d'abord avec celles qu'elle comprend le mieux : pour commercer, il faut se parler. Chaque octet a son cours face aux autres.</description>
@@ -102,13 +109,6 @@
     <description>La région Champs voit ses revenus fondre et le reste du pays en ressent l'onde de choc.</description>
     <pubDate>Thu, 19 Nov 2026 19:00:02 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-jour-42</guid>
-  </item>
-  <item>
-    <title>Jour 41 — Le cuivre chute de 5,0 %</title>
-    <link>https://branbriere.github.io/microcontroland/#jour-41</link>
-    <description>La région Mines voit ses revenus fondre et le reste du pays en ressent l'onde de choc.</description>
-    <pubDate>Wed, 18 Nov 2026 19:00:01 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-jour-41</guid>
   </item>
 </channel>
 </rss>

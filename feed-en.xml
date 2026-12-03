@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Day 56 — The right to strike is recognised. The palace recognises it with regret</title>
+    <link>https://branbriere.github.io/microcontroland/en/#jour-56</link>
+    <description>When four citizens in ten in a region, underpaid and cross, want to stop work for six hours running, a strike breaks out. Strikers do no sums and receive nothing. Three regions at once is a general strike. The palace has prepared a statement for each case.</description>
+    <pubDate>Thu, 03 Dec 2026 19:00:01 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-jour-56</guid>
+  </item>
+  <item>
     <title>Day 55 — The regions may now trade in bytes. They have been told to understand one another first</title>
     <link>https://branbriere.github.io/microcontroland/en/#jour-55</link>
     <description>Part of what each region produces will now be traded with the others, starting with the regions it understands best. To trade, one must first be able to talk. Each byte now has a rate against the others. The rates have opinions.</description>
@@ -102,13 +109,6 @@
     <description>The Fields region watches its income melt away. The rest of the country feels it too.</description>
     <pubDate>Thu, 19 Nov 2026 19:00:02 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-jour-42</guid>
-  </item>
-  <item>
-    <title>Day 41 — Copper falls 5.0%</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-41</link>
-    <description>The Mines region watches its income melt away. The rest of the country feels it too.</description>
-    <pubDate>Wed, 18 Nov 2026 19:00:01 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-41</guid>
   </item>
 </channel>
 </rss>
