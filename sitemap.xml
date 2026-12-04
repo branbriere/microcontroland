@@ -57,11 +57,11 @@
   <url><loc>https://www.microcontroland.org/en/temple.html</loc><xhtml:link rel="alternate" hreflang="fr" href="https://www.microcontroland.org/temple.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.microcontroland.org/en/temple.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.microcontroland.org/temple.html"/></url>
   <url><loc>https://www.microcontroland.org/en/tourisme.html</loc><xhtml:link rel="alternate" hreflang="fr" href="https://www.microcontroland.org/tourisme.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.microcontroland.org/en/tourisme.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.microcontroland.org/tourisme.html"/></url>
   <url><loc>https://www.microcontroland.org/en/versions.html</loc><xhtml:link rel="alternate" hreflang="fr" href="https://www.microcontroland.org/versions.html"/><xhtml:link rel="alternate" hreflang="en" href="https://www.microcontroland.org/en/versions.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.microcontroland.org/versions.html"/></url>
-  <url><loc>https://www.microcontroland.org/journal.txt</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.microcontroland.org/journal.txt</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.microcontroland.org/llms.txt</loc></url>
-  <url><loc>https://www.microcontroland.org/texte/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://www.microcontroland.org/texte/histoire.html</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://www.microcontroland.org/texte/langue.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.microcontroland.org/texte/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.microcontroland.org/texte/histoire.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://www.microcontroland.org/texte/langue.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://www.microcontroland.org/texte/1.html</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://www.microcontroland.org/texte/2.html</loc><lastmod>2026-10-10</lastmod></url>
   <url><loc>https://www.microcontroland.org/texte/3.html</loc><lastmod>2026-10-11</lastmod></url>
@@ -118,4 +118,5 @@
   <url><loc>https://www.microcontroland.org/texte/54.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://www.microcontroland.org/texte/55.html</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://www.microcontroland.org/texte/56.html</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.microcontroland.org/texte/57.html</loc><lastmod>2026-12-04</lastmod></url>
 </urlset>
