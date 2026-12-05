@@ -38,7 +38,7 @@ jobs:
 
       - name: Déposer si quelque chose a changé
         run: |
-          git add tourisme.html en/tourisme.html tourisme.txt en/tourisme.txt
+          git add tourisme.html en/tourisme.html tourisme.txt en/tourisme.txt vu-d-ailleurs.html en/vu-d-ailleurs.html
           if [ -d tourisme ]; then git add tourisme; fi
           if git diff --cached --quiet; then
             echo "Rien de nouveau."
@@ -56,7 +56,7 @@ jobs:
             git fetch -q origin main
             git reset -q --hard origin/main
             python3 .github/tourisme.py .
-            git add tourisme.html en/tourisme.html tourisme.txt en/tourisme.txt
+            git add tourisme.html en/tourisme.html tourisme.txt en/tourisme.txt vu-d-ailleurs.html en/vu-d-ailleurs.html
             if [ -d tourisme ]; then git add tourisme; fi
             if git diff --cached --quiet; then
               echo "Rien de nouveau : une autre exécution a déjà publié ces pages."

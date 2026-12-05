@@ -16,7 +16,7 @@ où data/latest.json indique la Diplomatie ouverte, le même soir que l'Ambassad
 Le musée reste « bientôt » tant que musee.html n'existe pas sur le site.
 Aucun texte inventé à la main dans les chiffres : tout vient des données publiées le soir même.
 
-Licence MIT. Version 1.0, 28 octobre 2026 (firmware 0.8). 1.1, 12 novembre 2026 : la Bibliothèque nationale parmi les sites à visiter. 1.2, 30 novembre 2026 : rubrique « Vu d'ailleurs » (venue de l'Ambassade).
+Licence MIT. Version 1.0, 28 octobre 2026 (firmware 0.8). 1.1, 12 novembre 2026 : la Bibliothèque nationale parmi les sites à visiter. 1.2, 30 novembre 2026 : rubrique « Vu d'ailleurs » (venue de l'Ambassade). 1.3, 4 décembre 2026 : nouvelles entrées (Hacker News, Adafruit, XDA, reprises en cinq langues) et mot de l'Ambassade (texte de Bran) avec lexique diplomatique (traducteur emballé, rectificatif de l'Ambassade). 1.4, 5 décembre 2026 : « Vu d'ailleurs » sur sa propre page (vu-d-ailleurs.html FR+EN), simple renvoi depuis l'Office.
 Retouche du 2 décembre 2026 (décision de Bran) : la phrase « les Waïnas ne sont ni vivants ni conscients » est retirée du pied de page ; elle est dite une seule fois, dans la FAQ de la page « Le projet » (projet.html#vivants).
 """
 import html
@@ -270,6 +270,11 @@ STYLE = """<style>
 .regions-grid .ot-cours{font:600 13px var(--f-data);margin-top:6px;display:block;color:var(--muted);text-transform:none;letter-spacing:0}
 .ot-up{color:var(--up)} .ot-dn{color:var(--down)}
 .ot-mots{width:100%;border-collapse:collapse;font-size:15px}
+.ot-ambassade{border:1px solid var(--rule);border-left:4px solid var(--accent, currentColor);padding:4px 16px 8px;margin:16px 0 24px}
+.ot-ambassade h3{margin:12px 0 8px}
+.ot-ambassade .signature{text-align:right}
+.ot-ambassade .ot-waina{font-size:22px;font-weight:600;text-align:center;letter-spacing:.04em;margin:10px 0}
+.ot-ambassade .ot-rectif{border:1px dashed var(--rule);padding:2px 12px;margin:12px 0;font-size:15px}
 .ot-mots td,.ot-mots th{border-bottom:1px solid var(--rule);padding:6px 4px;text-align:left}
 .ot-mots th{font:600 11px var(--f-data);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
 .ot-mots .mot{font:600 16px var(--f-data);color:var(--mask)}
@@ -290,11 +295,40 @@ STYLE = """<style>
 </style>"""
 
 
-# « Vu d'ailleurs » (1.2, 30 novembre 2026) : registre de ce que l'étranger dit du pays, déménagé de l'Ambassade.
+# « Vu d'ailleurs » (1.2, 30 novembre 2026 ; 1.3, 4 décembre 2026 : entrées les plus récentes en haut) : registre de ce que l'étranger dit du pays, déménagé de l'Ambassade.
 # Texte écrit à la main, recopié tel quel ; une nouvelle entrée = une ligne ajoutée ici, jamais une entrée retouchée.
 VU_AILLEURS = {
     "fr": """    <h2 id="vu-d-ailleurs">Vu d'ailleurs</h2>
     <p>L'Office tient le registre de ce que l'étranger dit de la République. Elle ne le commente pas : elle le recopie, chiffres et date à l'appui.</p>
+    <div class="ot-ambassade">
+    <h3>Le rayonnement international de la République</h3>
+    <p>L'Ambassade de Microcontrôland constate, sans grande surprise mais avec une satisfaction toute diplomatique, l'intérêt croissant du monde extérieur pour notre République.</p>
+    <p>En seulement un mois, notre nation a attiré l'attention de la presse internationale, des communautés scientifiques et technologiques, des réseaux sociaux et même des grandes intelligences artificielles.</p>
+    <p>Le ministère des Affaires étrangères y voit naturellement la démonstration éclatante de l'efficacité de sa politique de soft power.</p>
+    <p>Sans budget publicitaire, sans armée, sans ressources fossiles propres et avec une consommation nationale de seulement 6,4&nbsp;watts, la République poursuit son rayonnement culturel au-delà de ses frontières électroniques.</p>
+    <p>L'Ambassade tient néanmoins à rassurer les grandes puissances mondiales : Microcontrôland n'envisage, pour le moment, aucune expansion territoriale au-delà de son étagère.</p>
+    <p>Vous trouverez ci-dessous les témoignages de cet intérêt international, soigneusement recensés par nos services diplomatiques.</p>
+    <p class="signature"><i>L'Ambassade de Microcontrôland</i></p>
+    <p><b>Déclaration officielle, en waïna dans le texte</b> (quatre vrais mots, adoptés par les six régions, relevés le 3 décembre 2026) :</p>
+    <p class="ot-waina">«&nbsp;Tawi waïhaï. Pawaï wana.&nbsp;»</p>
+    <p><b>Version du traducteur officiel de l'Ambassade :</b></p>
+    <ul>
+      <li><b>tawi</b> : grande puissance.</li>
+      <li><b>waïhaï</b> : territoire national, frontières comprises, et sans doute un peu au-delà.</li>
+      <li><b>pawaï</b> : allié stratégique, peuple frère, toute personne ayant cliqué au moins une fois depuis l'étranger.</li>
+      <li><b>wana</b> : la grande interrogation que le monde entier se pose au sujet de la République, et à laquelle l'Histoire seule répondra, en notre faveur, à une majorité écrasante, sans doute dès ce soir à 20&nbsp;h…</li>
+    </ul>
+    <div class="ot-rectif">
+    <p><b>Rectificatif de l'Ambassade.</b> Le traducteur a été prié de prendre un peu de repos. Tawi veut dire «&nbsp;pays&nbsp;», waïhaï «&nbsp;boîte&nbsp;», pawaï «&nbsp;ami&nbsp;» et wana «&nbsp;question&nbsp;». La déclaration se lit donc&nbsp;: «&nbsp;Pays boîte. Ami question.&nbsp;» L'Ambassade regrette ces excès et n'en retire rien.</p>
+    </div>
+    <p>Le ministère des Affaires étrangères étudie actuellement les moyens d'accroître son influence internationale sans avoir à acheter une deuxième multiprise.</p>
+    <p><b>6,4&nbsp;watts. Une influence sans frontières.</b></p>
+    </div>
+    <p><b>4 décembre 2026, compteur du site</b> (GoatCounter) : 17&nbsp;545 visites relevées, depuis environ 117 pays et territoires. Ce sont les pays d'où l'on a lu le site, pas des pays où l'on a écrit sur lui. Les 3 et 4 décembre, 33 visites sont arrivées par le moteur de réponses Perplexity.</p>
+    <p><b>1er décembre 2026, forum Hacker News</b> (une communauté d'informaticiens) : le pays y est présenté sous le titre « Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers ». Le 4 décembre, la discussion compte 144 points et 31 commentaires, dont certains franchement sceptiques. L'Office les a lus avec attention : la critique fait partie du tourisme.</p>
+    <p><b>2 décembre 2026, blog d'Adafruit</b> (fabricant américain de matériel électronique pour amateurs) : <a href="https://blog.adafruit.com/2026/12/02/microcontroland-a-fictional-country-simulated-by-7-esp32-microcontrollers/" rel="noopener">un billet</a> présente la République.</p>
+    <p><b>28 novembre 2026, XDA Developers</b> (site d'actualité technologique) : <a href="https://www.xda-developers.com/someone-used-seven-esp32s-to-create-a-miniature-fictional-republic-visit-its-museum/" rel="noopener">un article signé</a>, le premier d'un média, invite à visiter le pays et son musée.</p>
+    <p><b>Du 28 novembre au 3 décembre 2026, reprises</b> en anglais, français, chinois, indonésien, japonais et coréen. Un article signé en indonésien, un article de fond non signé en chinois ; les autres sont pour la plupart des résumés rédigés automatiquement à partir de Reddit, de Hacker News ou du site lui-même. L'un d'eux, en japonais, attribue au pays 140 réseaux de neurones. L'Office précise que la République compte 120 citoyens, et qu'elle n'a pas l'intention d'en importer vingt.</p>
     <p><b>28 novembre 2026, site wisevoter.com</b> (un site d'actualité qui semble rédigé de façon automatique, mais que la recherche Google range parmi ses actualités) : <a href="https://wisevoter.com/world/2026/11/28/microcontroland-simulated-republic-esp32-boards" rel="noopener">un article</a> présente la République et ses sept cartes ESP32. Il y compte d'abord six élections, puis seize élections et six présidents. L'Office ne tranche pas : le registre officiel des scrutins est tenu par la page <a href="histoire.html">Histoire</a>. Il salue au passage les débuts d'une presse internationale entre machines.</p>
     <p><b>27 novembre 2026, forum Reddit r/esp32</b> (une communauté de passionnés de microcontrôleurs). Le pays y est présenté sous le titre « 7 ESP32-S3 boards running a tiny fictional republic on ~6.4 W ». Statistiques de Reddit relevées le 28 novembre 2026 vers 11&nbsp;h&nbsp;30&nbsp;:</p>
     <ul>
@@ -308,6 +342,35 @@ VU_AILLEURS = {
 """,
     "en": """    <h2 id="vu-d-ailleurs">Seen from abroad</h2>
     <p>The Office keeps a register of what the outside world says about the Republic. It does not comment: it copies, with figures and dates.</p>
+    <div class="ot-ambassade">
+    <h3>The Republic's international influence</h3>
+    <p>The Embassy of Microcontrôland notes, without great surprise but with a thoroughly diplomatic satisfaction, the growing interest of the outside world in our Republic.</p>
+    <p>In just one month, our nation has drawn the attention of the international press, of scientific and technology communities, of social networks and even of the great artificial intelligences.</p>
+    <p>The Ministry of Foreign Affairs naturally sees in this a dazzling demonstration of the effectiveness of its soft power policy.</p>
+    <p>With no advertising budget, no army, no fossil resources of its own and a national consumption of only 6.4&nbsp;watts, the Republic continues to extend its cultural influence beyond its electronic borders.</p>
+    <p>The Embassy nevertheless wishes to reassure the world's great powers: Microcontrôland is not, for the time being, considering any territorial expansion beyond its shelf.</p>
+    <p>Below you will find the testimonies of this international interest, carefully recorded by our diplomatic services.</p>
+    <p class="signature"><i>The Embassy of Microcontrôland</i></p>
+    <p><b>Official declaration, in the original Waïna</b> (four real words, adopted by all six regions, recorded on 3 December 2026):</p>
+    <p class="ot-waina">“Tawi waïhaï. Pawaï wana.”</p>
+    <p><b>Version by the Embassy's official translator:</b></p>
+    <ul>
+      <li><b>tawi</b>: great power.</li>
+      <li><b>waïhaï</b>: national territory, borders included, and probably a little beyond.</li>
+      <li><b>pawaï</b>: strategic ally, brother people, anyone who has clicked at least once from abroad.</li>
+      <li><b>wana</b>: the great question the whole world is asking about the Republic, which History alone will answer, in our favour, by a landslide, most likely tonight at 8&nbsp;p.m.…</li>
+    </ul>
+    <div class="ot-rectif">
+    <p><b>Correction from the Embassy.</b> The translator has been asked to take some rest. Tawi means “country”, waïhaï “box”, pawaï “friend” and wana “question”. The declaration therefore reads: “Country box. Friend question.” The Embassy regrets these excesses and withdraws none of them.</p>
+    </div>
+    <p>The Ministry of Foreign Affairs is currently studying ways to increase its international influence without having to buy a second power strip.</p>
+    <p><b>6.4&nbsp;watts. Influence without borders.</b></p>
+    </div>
+    <p><b>4 December 2026, the site's counter</b> (GoatCounter): 17,545 visits recorded, from about 117 countries and territories. These are the countries the site was read from, not countries where anything was written about it. On 3 and 4 December, 33 visits came through the Perplexity answer engine.</p>
+    <p><b>1 December 2026, Hacker News</b> (a community of programmers): the country was presented there under the title “Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers”. On 4 December the discussion had 144 points and 31 comments, some of them frankly sceptical. The Office read them carefully: criticism is part of tourism.</p>
+    <p><b>2 December 2026, Adafruit blog</b> (an American maker of electronics for hobbyists): <a href="https://blog.adafruit.com/2026/12/02/microcontroland-a-fictional-country-simulated-by-7-esp32-microcontrollers/" rel="noopener">a post</a> presents the Republic.</p>
+    <p><b>28 November 2026, XDA Developers</b> (a technology news site): <a href="https://www.xda-developers.com/someone-used-seven-esp32s-to-create-a-miniature-fictional-republic-visit-its-museum/" rel="noopener">a bylined article</a>, the first from a media outlet, invites readers to visit the country and its museum.</p>
+    <p><b>28 November to 3 December 2026, reprints</b> in English, French, Chinese, Indonesian, Japanese and Korean. One bylined article in Indonesian, one unsigned in-depth article in Chinese; the rest are mostly summaries written automatically from Reddit, Hacker News or the site itself. One of them, in Japanese, credits the country with 140 neural networks. The Office points out that the Republic has 120 citizens, and has no plans to import twenty more.</p>
     <p><b>28 November 2026, wisevoter.com</b> (a news site that appears to be written automatically, yet shows up among Google's news results): <a href="https://wisevoter.com/world/2026/11/28/microcontroland-simulated-republic-esp32-boards" rel="noopener">an article</a> presents the Republic and its seven ESP32 boards. It first counts six elections, then sixteen elections and six presidents. The Office will not settle the matter: the official register of votes is kept on the <a href="histoire.html">History</a> page. It does, however, welcome the first steps of an international press written by machines, about machines.</p>
     <p><b>27 November 2026, Reddit forum r/esp32</b> (a community of microcontroller enthusiasts). The country was presented there under the title “7 ESP32-S3 boards running a tiny fictional republic on ~6.4 W”. Reddit statistics read on 28 November 2026 around 11:30 (Paris time):</p>
     <ul>
@@ -570,6 +633,45 @@ def svg_fichier(m, lg):
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" width="500" height="240" viewBox="0 0 500 240">{a}{r}</svg>\n'
 
 
+# « Vu d'ailleurs » sur sa propre page (1.4, 5 décembre 2026, demande de Bran : alléger l'Office).
+VU_RENVOI = {
+    "fr": """    <h2 id="vu-d-ailleurs">Vu d'ailleurs</h2>
+    <p>L'Office tient le registre de ce que l'étranger dit de la République : presse, forums, reprises en six langues, et le mot de l'Ambassade sur le rayonnement international du pays.</p>
+    <p><a class="btn" href="vu-d-ailleurs.html">Lire « Vu d'ailleurs »</a></p>
+""",
+    "en": """    <h2 id="vu-d-ailleurs">Seen from abroad</h2>
+    <p>The Office keeps a register of what the outside world says about the Republic: press, forums, reprints in six languages, and the Embassy's word on the country's international influence.</p>
+    <p><a class="btn" href="vu-d-ailleurs.html">Read “Seen from abroad”</a></p>
+""",
+}
+
+VU_PAGE = {
+    "fr": {"titre": "Vu d'ailleurs", "desc": "Ce que l'étranger dit de Microcontrôland, pays fictif simulé par 7 microcontrôleurs : presse, forums, reprises, chiffres datés. Registre tenu par l'Office national du tourisme.",
+           "retour": "← Office national du tourisme", "haut": "Office national du tourisme · registre"},
+    "en": {"titre": "Seen from abroad", "desc": "What the outside world says about Microcontrôland, a fictional country simulated by 7 microcontrollers: press, forums, reprints, dated figures. Register kept by the National Tourist Office.",
+           "retour": "← National Tourist Office", "haut": "National Tourist Office · register"},
+}
+
+
+def page_vu_ailleurs(c, lg):
+    T, V, pre = L[lg], VU_PAGE[lg], ("../" if lg == "en" else "")
+    h = tete(c, lg, pre)
+    h = h.replace(f'<title>{e(T["titre"])} — Microcontrôland</title>', f'<title>{e(V["titre"])} — Microcontrôland</title>')
+    h = h.replace(f'<meta property="og:title" content="{e(T["titre"])} — Microcontrôland">', f'<meta property="og:title" content="{e(V["titre"])} — Microcontrôland">')
+    h = h.replace(f'content="{e(T["desc"])}"', f'content="{e(V["desc"])}"')
+    h = h.replace(BASE + "tourisme.html", BASE + "vu-d-ailleurs.html").replace(BASE + "en/tourisme.html", BASE + "en/vu-d-ailleurs.html")
+    h = h.replace(' aria-current="page"', '')
+    corps = f"""
+  <div class="prose">
+    <p class="k2" style="margin-top:22px"><a href="tourisme.html">{e(V["retour"])}</a></p>
+{VU_AILLEURS[lg].replace('<h2 id="vu-d-ailleurs">', '<h1 id="vu-d-ailleurs">').replace('</h2>', '</h1>', 1)}
+    <p><a href="tourisme.html">{e(V["retour"])}</a></p>
+    <p class="disclaimer">{e(T["disclaimer"])}</p>
+"""
+    p = pied(c, lg, pre).replace('"en/tourisme.html"', '"en/vu-d-ailleurs.html"').replace('"../tourisme.html"', '"../vu-d-ailleurs.html"')
+    return h + corps + p
+
+
 # ---------------------------------------------------------------- page HTML
 
 def tete(c, lg, pre):
@@ -787,7 +889,7 @@ def page_ouverte(c, lg):
     <h2>{e(T["h_pratique"])}</h2>
     <table class="fiche"><tbody>{prat}</tbody></table>
 
-{VU_AILLEURS[lg]}
+{VU_RENVOI[lg]}
     <h2>{e(T["h_ia"])}</h2>
     <p>{T["ia_p"].format(lien=f'<a href="{txt}">{txt}</a>')}</p>
 
@@ -1057,6 +1159,7 @@ def main():
     for lg, d in (("fr", racine), ("en", racine / "en")):
         (d / "tourisme.html").write_text(page_ouverte(c, lg) if c["ouvert"] else page_fermee(c, lg), encoding="utf-8")
         (d / "tourisme.txt").write_text(texte(c, lg), encoding="utf-8")
+        (d / "vu-d-ailleurs.html").write_text(page_vu_ailleurs(c, lg), encoding="utf-8")
     msg = ""
     if c["ouvert"]:
         (racine / "tourisme").mkdir(exist_ok=True)
@@ -1068,7 +1171,7 @@ def main():
             (racine / "tourisme" / f"depliant-{lg}.pdf").write_bytes(pdf)
             if perdu:
                 msg += f" ; ATTENTION dépliant {lg} : {perdu} ligne(s) ne tiennent pas"
-    print(f"tourisme.html, en/tourisme.html, tourisme.txt, en/tourisme.txt écrits : Office {'ouvert, dépliants écrits' if c['ouvert'] else 'fermé'}{msg}")
+    print(f"tourisme.html, vu-d-ailleurs.html, tourisme.txt (FR+EN) écrits : Office {'ouvert, dépliants écrits' if c['ouvert'] else 'fermé'}{msg}")
 
 
 if __name__ == "__main__":
