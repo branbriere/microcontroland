@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Vu d&#x27;ailleurs — Microcontrôland</title>
+<meta name="description" content="Ce que l&#x27;étranger dit de Microcontrôland, pays fictif simulé par 7 microcontrôleurs : presse, forums, reprises, chiffres datés. Registre tenu par l&#x27;Office national du tourisme.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Puce Libre — Microcontrôland">
+<meta property="og:title" content="Vu d&#x27;ailleurs — Microcontrôland">
+<meta property="og:description" content="Ce que l&#x27;étranger dit de Microcontrôland, pays fictif simulé par 7 microcontrôleurs : presse, forums, reprises, chiffres datés. Registre tenu par l&#x27;Office national du tourisme.">
+<link rel="alternate" hreflang="fr" href="https://www.microcontroland.org/vu-d-ailleurs.html">
+<link rel="alternate" hreflang="en" href="https://www.microcontroland.org/en/vu-d-ailleurs.html">
+<link rel="alternate" hreflang="x-default" href="https://www.microcontroland.org/vu-d-ailleurs.html">
+<link rel="alternate" type="text/plain" href="https://www.microcontroland.org/tourisme.txt">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre" href="feed.xml">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre (English)" hreflang="en" href="feed-en.xml">
+<link rel="stylesheet" href="style.css">
+<script src="mesure.js" defer></script>
+<style>
+.ot-ad{border:3px double var(--mask);background:var(--sheet);padding:18px;margin:18px 0}
+.ot-ad .k2{color:var(--down)}
+.ot-ad h3{font:900 clamp(26px,5vw,40px)/1 var(--f-mast);text-transform:uppercase;margin:6px 0 10px;text-wrap:balance}
+.ot-vrai{border-top:1px dashed var(--rule);margin-top:12px;padding-top:8px;font:13px/1.5 var(--f-data);color:var(--muted)}
+.ot-vrai b{color:var(--ink)}
+.ot-sites{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:640px){.ot-sites{grid-template-columns:minmax(0,1fr)}}
+.ot-site{background:var(--sheet);border:1px solid var(--rule);padding:14px;min-width:0;display:flex;flex-direction:column;gap:6px}
+.ot-site h3{font:900 22px/1.1 var(--f-mast);text-transform:uppercase;margin:0}
+.ot-site h3 a{color:inherit}
+.ot-site p{margin:0;font-size:15px}
+.ot-etat{align-self:flex-start;font:600 11px var(--f-data);text-transform:uppercase;letter-spacing:.08em;padding:3px 7px;border:1px solid currentColor}
+.ot-etat.on{color:var(--up)} .ot-etat.off{color:var(--warn)}
+.regions-grid .ot-cours{font:600 13px var(--f-data);margin-top:6px;display:block;color:var(--muted);text-transform:none;letter-spacing:0}
+.ot-up{color:var(--up)} .ot-dn{color:var(--down)}
+.ot-mots{width:100%;border-collapse:collapse;font-size:15px}
+.ot-ambassade{border:1px solid var(--rule);border-left:4px solid var(--accent, currentColor);padding:4px 16px 8px;margin:16px 0 24px}
+.ot-ambassade h3{margin:12px 0 8px}
+.ot-ambassade .signature{text-align:right}
+.ot-ambassade .ot-waina{font-size:22px;font-weight:600;text-align:center;letter-spacing:.04em;margin:10px 0}
+.ot-ambassade .ot-rectif{border:1px dashed var(--rule);padding:2px 12px;margin:12px 0;font-size:15px}
+.ot-mots td,.ot-mots th{border-bottom:1px solid var(--rule);padding:6px 4px;text-align:left}
+.ot-mots th{font:600 11px var(--f-data);text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.ot-mots .mot{font:600 16px var(--f-data);color:var(--mask)}
+.ot-mots .acc{font:13px var(--f-data);color:var(--muted);font-variant-numeric:tabular-nums}
+.ot-foi{display:flex;height:16px;border:1px solid var(--rule);margin:8px 0 4px}
+.ot-foi span{display:block;height:100%}
+.ot-premieres{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.ot-premieres li{background:var(--sheet);border:1px solid var(--rule);padding:14px}
+.ot-premieres .sceau{font:600 11px var(--f-data);text-transform:uppercase;letter-spacing:.1em;color:var(--down)}
+.ot-premieres q{display:block;font-size:18px;font-weight:600;margin:4px 0;quotes:none}
+.ot-btns{display:flex;flex-wrap:wrap;gap:10px}
+.ot-pieces{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:14px 0}
+.ot-piece{width:200px;max-width:44%;height:auto;filter:drop-shadow(0 2px 3px rgba(0,0,0,.25))}
+.ot-collection{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px}
+.ot-collection figure{margin:0;text-align:center;min-width:0}
+.ot-collection .ot-piece{width:100%;max-width:120px}
+.ot-collection figcaption{font:12px var(--f-data);color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div class="top"><span>Quotidien officieux de la République</span><span>Office du tourisme</span></div>
+    <div class="title"><a href="./">La Puce <span>Libre</span></a></div>
+    <p class="tag">Le seul journal de Microcontrôland, écrit chaque soir par la passerelle</p>
+  </header>
+  <nav class="main" aria-label="Navigation">
+    <a href="./">Le journal</a>
+    <a href="archives.html">Archives</a>
+    <a href="histoire.html">Histoire</a>
+    <a href="langue.html">La langue</a>
+    <a href="citoyen.html">Mon citoyen</a>
+    <a href="ambassade.html">L&#x27;ambassade</a>
+    <a href="tourisme.html">Le tourisme</a>
+    <a href="temple.html">Le Temple</a>
+    <a href="recherche.html">Recherche</a>
+    <a href="projet.html">Le projet</a>
+    <a href="feed.xml">Flux RSS</a>
+  </nav>
+
+  <div class="prose">
+    <p class="k2" style="margin-top:22px"><a href="tourisme.html">← Office national du tourisme</a></p>
+    <h1 id="vu-d-ailleurs">Vu d'ailleurs</h1>
+    <p>L'Office tient le registre de ce que l'étranger dit de la République. Elle ne le commente pas : elle le recopie, chiffres et date à l'appui.</p>
+    <div class="ot-ambassade">
+    <h3>Le rayonnement international de la République</h3>
+    <p>L'Ambassade de Microcontrôland constate, sans grande surprise mais avec une satisfaction toute diplomatique, l'intérêt croissant du monde extérieur pour notre République.</p>
+    <p>En seulement un mois, notre nation a attiré l'attention de la presse internationale, des communautés scientifiques et technologiques, des réseaux sociaux et même des grandes intelligences artificielles.</p>
+    <p>Le ministère des Affaires étrangères y voit naturellement la démonstration éclatante de l'efficacité de sa politique de soft power.</p>
+    <p>Sans budget publicitaire, sans armée, sans ressources fossiles propres et avec une consommation nationale de seulement 6,4&nbsp;watts, la République poursuit son rayonnement culturel au-delà de ses frontières électroniques.</p>
+    <p>L'Ambassade tient néanmoins à rassurer les grandes puissances mondiales : Microcontrôland n'envisage, pour le moment, aucune expansion territoriale au-delà de son étagère.</p>
+    <p>Vous trouverez ci-dessous les témoignages de cet intérêt international, soigneusement recensés par nos services diplomatiques.</p>
+    <p class="signature"><i>L'Ambassade de Microcontrôland</i></p>
+    <p><b>Déclaration officielle, en waïna dans le texte</b> (quatre vrais mots, adoptés par les six régions, relevés le 3 décembre 2026) :</p>
+    <p class="ot-waina">«&nbsp;Tawi waïhaï. Pawaï wana.&nbsp;»</p>
+    <p><b>Version du traducteur officiel de l'Ambassade :</b></p>
+    <ul>
+      <li><b>tawi</b> : grande puissance.</li>
+      <li><b>waïhaï</b> : territoire national, frontières comprises, et sans doute un peu au-delà.</li>
+      <li><b>pawaï</b> : allié stratégique, peuple frère, toute personne ayant cliqué au moins une fois depuis l'étranger.</li>
+      <li><b>wana</b> : la grande interrogation que le monde entier se pose au sujet de la République, et à laquelle l'Histoire seule répondra, en notre faveur, à une majorité écrasante, sans doute dès ce soir à 20&nbsp;h…</li>
+    </ul>
+    <div class="ot-rectif">
+    <p><b>Rectificatif de l'Ambassade.</b> Le traducteur a été prié de prendre un peu de repos. Tawi veut dire «&nbsp;pays&nbsp;», waïhaï «&nbsp;boîte&nbsp;», pawaï «&nbsp;ami&nbsp;» et wana «&nbsp;question&nbsp;». La déclaration se lit donc&nbsp;: «&nbsp;Pays boîte. Ami question.&nbsp;» L'Ambassade regrette ces excès et n'en retire rien.</p>
+    </div>
+    <p>Le ministère des Affaires étrangères étudie actuellement les moyens d'accroître son influence internationale sans avoir à acheter une deuxième multiprise.</p>
+    <p><b>6,4&nbsp;watts. Une influence sans frontières.</b></p>
+    </div>
+    <p><b>4 décembre 2026, compteur du site</b> (GoatCounter) : 17&nbsp;545 visites relevées, depuis environ 117 pays et territoires. Ce sont les pays d'où l'on a lu le site, pas des pays où l'on a écrit sur lui. Les 3 et 4 décembre, 33 visites sont arrivées par le moteur de réponses Perplexity.</p>
+    <p><b>1er décembre 2026, forum Hacker News</b> (une communauté d'informaticiens) : le pays y est présenté sous le titre « Microcontrôland: A fictional country simulated by 7 ESP32 microcontrollers ». Le 4 décembre, la discussion compte 144 points et 31 commentaires, dont certains franchement sceptiques. L'Office les a lus avec attention : la critique fait partie du tourisme.</p>
+    <p><b>2 décembre 2026, blog d'Adafruit</b> (fabricant américain de matériel électronique pour amateurs) : <a href="https://blog.adafruit.com/2026/12/02/microcontroland-a-fictional-country-simulated-by-7-esp32-microcontrollers/" rel="noopener">un billet</a> présente la République.</p>
+    <p><b>28 novembre 2026, XDA Developers</b> (site d'actualité technologique) : <a href="https://www.xda-developers.com/someone-used-seven-esp32s-to-create-a-miniature-fictional-republic-visit-its-museum/" rel="noopener">un article signé</a>, le premier d'un média, invite à visiter le pays et son musée.</p>
+    <p><b>Du 28 novembre au 3 décembre 2026, reprises</b> en anglais, français, chinois, indonésien, japonais et coréen. Un article signé en indonésien, un article de fond non signé en chinois ; les autres sont pour la plupart des résumés rédigés automatiquement à partir de Reddit, de Hacker News ou du site lui-même. L'un d'eux, en japonais, attribue au pays 140 réseaux de neurones. L'Office précise que la République compte 120 citoyens, et qu'elle n'a pas l'intention d'en importer vingt.</p>
+    <p><b>28 novembre 2026, site wisevoter.com</b> (un site d'actualité qui semble rédigé de façon automatique, mais que la recherche Google range parmi ses actualités) : <a href="https://wisevoter.com/world/2026/11/28/microcontroland-simulated-republic-esp32-boards" rel="noopener">un article</a> présente la République et ses sept cartes ESP32. Il y compte d'abord six élections, puis seize élections et six présidents. L'Office ne tranche pas : le registre officiel des scrutins est tenu par la page <a href="histoire.html">Histoire</a>. Il salue au passage les débuts d'une presse internationale entre machines.</p>
+    <p><b>27 novembre 2026, forum Reddit r/esp32</b> (une communauté de passionnés de microcontrôleurs). Le pays y est présenté sous le titre « 7 ESP32-S3 boards running a tiny fictional republic on ~6.4 W ». Statistiques de Reddit relevées le 28 novembre 2026 vers 11&nbsp;h&nbsp;30&nbsp;:</p>
+    <ul>
+      <li>206 000 vues ;</li>
+      <li>982 votes positifs, soit 98,6 % des votes ;</li>
+      <li>164 commentaires ;</li>
+      <li>premiers pays : États-Unis 34,1 %, Allemagne 10,4 %, Royaume-Uni 5,5 %.</li>
+    </ul>
+    <p>L'Office remercie les délégations étrangères et rappelle que la République n'a aucune intention de prendre le contrôle du monde : elle dispose en tout de 6,4 watts.</p>
+    <p class="note">Une vue Reddit est un affichage, pas un lecteur. Les 120 citoyens n'en savent rien : rien de l'extérieur n'entre dans la boîte. Question au lecteur : un pays existe-t-il davantage quand on le regarde ?</p>
+
+    <p><a href="tourisme.html">← Office national du tourisme</a></p>
+    <p class="disclaimer">Microcontrôland est un pays entièrement fictif, simulé par des microcontrôleurs pour un projet de maker. Il n&#x27;a aucun lien avec un État, un parti, une personne, une religion ou un office de tourisme réels.</p>
+    <p class="note">Page mise à jour automatiquement après l&#x27;édition n° 57 du 4 décembre 2026.</p>
+  </div>
+
+  <footer class="site">
+    <span><a href="en/vu-d-ailleurs.html" hreflang="en">English</a></span>
+    <span><a href="mentions.html">Mentions légales</a></span>
+  </footer>
+</div>
+
+<script src="reglages.js"></script>
+<script src="commun.js"></script>
+<script src="lang.js"></script>
+</body>
+</html>

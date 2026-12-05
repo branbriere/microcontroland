@@ -53,7 +53,7 @@
     paysL: [['archives.html', 'Archive'], ['histoire.html', 'History'], ['langue.html', 'The language'], ['citoyen.html', 'My citizen'], ['contre-enquete.html', 'Counter-investigations'], ['organigramme.html', 'Who does what']],
     instG: [
       ['Diplomacy', [['ambassade.html', 'The Embassy', 'Denials, letters, visa'], ['guichet.html', 'The Ambassador\'s counter', 'Put your question'], ['douane.html', 'Digital customs', 'Today\'s visa refusals']]],
-      ['Knowledge and culture', [['tourisme.html', 'Tourist Office', 'And the country seen from abroad'], ['bibliotheque.html', 'National Library', 'The country\'s books'], ['institut.html', 'Polling Institute', 'The country in charts'], ['temple.html', 'The Temple', 'Opens with religion'], ['recherche.html', 'Research Centre', 'Extraterritorial, for researchers']]],
+      ['Knowledge and culture', [['tourisme.html', 'Tourist Office', 'Sights, words, leaflet'], ['vu-d-ailleurs.html', 'Seen from abroad', 'What the world says about us'], ['bibliotheque.html', 'National Library', 'The country\'s books'], ['institut.html', 'Polling Institute', 'The country in charts'], ['temple.html', 'The Temple', 'Opens with religion'], ['recherche.html', 'Research Centre', 'Extraterritorial, for researchers']]],
       ['National treasures', [['relique.html', 'Hall of the Relic', 'The national game'], ['oeil.html', 'The quantum generator', 'The Eye, a national treasure'], [null, 'The Creator\'s Book', 'Soon at the museum, level −6']]],
     ],
     all: 'All institutions', allS: 'the Republic Under Construction', cta: 'Ask the Ambassador a question', ctaS: 'Answers in diplomatic cant, based on tonight\'s paper', also: 'Also', rss: 'RSS feed', soon: 'coming',
@@ -63,7 +63,7 @@
     paysL: [['archives.html', 'Archives'], ['histoire.html', 'Histoire'], ['langue.html', 'La langue'], ['citoyen.html', 'Mon citoyen'], ['contre-enquete.html', 'Contre-enquêtes'], ['organigramme.html', 'Qui fait quoi']],
     instG: [
       ['Diplomatie', [['ambassade.html', 'L\'Ambassade', 'Démentis, courrier, visa'], ['guichet.html', 'Le guichet de l\'Ambassadeur', 'Posez votre question'], ['douane.html', 'La douane numérique', 'Les refus de visa du jour']]],
-      ['Savoir et culture', [['tourisme.html', 'Office du tourisme', 'Et le pays vu d\'ailleurs'], ['bibliotheque.html', 'Bibliothèque nationale', 'Les livres du pays'], ['institut.html', 'Institut de sondage', 'Le pays en graphiques'], ['temple.html', 'Le Temple', 'Ouvre avec la religion'], ['recherche.html', 'Centre de recherche', 'Extraterritorial, pour les chercheurs']]],
+      ['Savoir et culture', [['tourisme.html', 'Office du tourisme', 'Sites, mots utiles, dépliant'], ['vu-d-ailleurs.html', 'Vu d\'ailleurs', 'Ce que le monde dit de nous'], ['bibliotheque.html', 'Bibliothèque nationale', 'Les livres du pays'], ['institut.html', 'Institut de sondage', 'Le pays en graphiques'], ['temple.html', 'Le Temple', 'Ouvre avec la religion'], ['recherche.html', 'Centre de recherche', 'Extraterritorial, pour les chercheurs']]],
       ['Trésors nationaux', [['relique.html', 'La Salle de la Relique', 'Le jeu national'], ['oeil.html', 'Le générateur quantique', 'L\'Œil, trésor national'], [null, 'Le Livre du Créateur', 'Bientôt au musée, niveau −6']]],
     ],
     all: 'Toutes les institutions', allS: 'la République en chantier', cta: 'Poser une question à l\'Ambassadeur', ctaS: 'Réponse en langue de bois, d\'après le journal du soir', also: 'Et aussi', rss: 'Flux RSS', soon: 'à venir',
