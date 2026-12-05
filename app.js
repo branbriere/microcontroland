@@ -34,6 +34,10 @@
       ministers: (n) => `${n} ministre${n > 1 ? 's' : ''}`, goal: 'Objectif atteint', res: 'Ressources',
       sat: 'Satisfaction', fear: 'Peur', anger: 'Colère', satN: (n) => `Satisfaction, ${n} dernières éditions.`,
       eco: 'L\'octet', ecoOct: 'Octets', ecoVal: 'Valeur', ecoJob: 'Chômeurs', ecoStrike: 'en grève', ecoGeneral: 'Grève générale en cours.',
+      trade: 'Marchés entre régions', tradeBal: 'Solde du jour', tradeYest: 'Hier', tradeRate: (r) => `Pour 1 octet ${r}`,
+      tradeSur: 'excédent', tradeDef: 'déficit', tradeEven: 'équilibre',
+      tradeTop: (a, b) => `Plus fort excédent : <b>${a}</b>. Plus fort déficit : <b>${b}</b>.`,
+      tradeNote: 'Un quart de ce que produit chaque région se vend d\'abord aux régions qu\'elle comprend le mieux. Solde = ventes moins achats de la journée, en parts du revenu national (pas en octets). L\'octet n\'a de valeur que dans la boîte.',
       ecoNote: 'Octets frappés aujourd\'hui par le calcul de chaque région ; valeur d\'un octet au cours de sa matière. L\'octet n\'a de valeur que dans la boîte.',
       market: 'Cours du jour', closed: 'Bourse mondiale fermée aujourd\'hui.', commodity: 'Matière', region: 'Région', close: 'Clôture',
       real: 'Cours réels.', sim: 'Cours simulés.', regions: 'Les régions', mood: 'Humeur', rebels: 'Rebelles',
@@ -62,6 +66,10 @@
       ministers: (n) => `${n} minister${n > 1 ? 's' : ''}`, goal: 'Target reached', res: 'Resources',
       sat: 'Satisfaction', fear: 'Fear', anger: 'Anger', satN: (n) => `Satisfaction, last ${n} issues.`,
       eco: 'The byte', ecoOct: 'Bytes', ecoVal: 'Value', ecoJob: 'Jobless', ecoStrike: 'on strike', ecoGeneral: 'A general strike is under way.',
+      trade: 'Trade between regions', tradeBal: 'Today\'s balance', tradeYest: 'Yesterday', tradeRate: (r) => `Per 1 ${r} byte`,
+      tradeSur: 'surplus', tradeDef: 'deficit', tradeEven: 'balanced',
+      tradeTop: (a, b) => `Largest surplus: <b>${a}</b>. Largest deficit: <b>${b}</b>.`,
+      tradeNote: 'A quarter of what each region produces is sold first to the regions it understands best. Balance = the day\'s sales minus purchases, in shares of national income (not in bytes). The byte is worth something only inside the box.',
       ecoNote: 'Bytes minted today by each region\'s arithmetic; value of one byte at the price of its commodity. The byte is worth something only inside the box.',
       market: 'Today\'s markets', closed: 'World markets were closed today.', commodity: 'Commodity', region: 'Region', close: 'Close',
       real: 'Real prices.', sim: 'Simulated prices.', regions: 'The regions', mood: 'Mood', rebels: 'Rebels',
@@ -137,6 +145,42 @@
       <table><thead><tr><th>${L.region}</th><th class="num">${L.ecoOct}</th><th class="num">${L.ecoVal}</th>${x.chomage ? `<th class="num">${L.ecoJob}</th>` : ''}</tr></thead><tbody>
       ${x.regions.map((r) => `<tr><td>${esc(rn(r.region))}${r.enGreve ? ` <small class="down">${L.ecoStrike}</small>` : ''}</td><td class="num">${num(r.octets)}</td><td class="num">${Number(r.valeurOctet).toLocaleString(LANG === 'en' ? 'en-GB' : 'fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td>${x.chomage ? `<td class="num">${num(r.chomeursMoyen)}</td>` : ''}</tr>`).join('')}
       </tbody></table>${x.greveGenerale ? `<p class="note down">${L.ecoGeneral}</p>` : ''}<p class="note">${L.ecoNote}</p></section>`;
+  }
+
+  // Marchés entre régions (0.11, commerce ouvert) : solde de chaque région et taux de change face à l'octet le plus fort.
+  // Lu dans l'édition seule ; la colonne « Hier » se remplit avec l'édition de la veille, si elle existe.
+  function tradeHtml(e) {
+    const x = e.economie;
+    if (!x || !x.commerce) return '';
+    const rs = (x.regions || []).filter((r) => r.soldeCommercial != null);
+    if (!rs.length) return '';
+    const loc = LANG === 'en' ? 'en-GB' : 'fr-FR';
+    const f1 = (v) => Number(v).toLocaleString(loc, { minimumFractionDigits: 1, maximumFractionDigits: 1, signDisplay: 'exceptZero' });
+    const ref = rs.reduce((a, b) => (b.valeurOctet > a.valeurOctet ? b : a));
+    const word = (v) => v > 0.5 ? L.tradeSur : v < -0.5 ? L.tradeDef : L.tradeEven;
+    const hi = rs.reduce((a, b) => (b.soldeCommercial > a.soldeCommercial ? b : a)), lo = rs.reduce((a, b) => (b.soldeCommercial < a.soldeCommercial ? b : a));
+    const DE = { Mines: 'des Mines', Champs: 'des Champs', Raffineries: 'des Raffineries', Barrage: 'de Barrage', Port: 'de Port', Ville: 'de la Ville' };
+    const refName = LANG === 'en' ? esc(rn(ref.region)) : esc(DE[ref.region] || 'de ' + ref.region);
+    return `<section class="box eco trade"><h2>${L.trade}</h2>
+      <table><thead><tr><th>${L.region}</th><th class="num">${L.tradeBal}</th><th class="num">${L.tradeYest}</th><th class="num">${L.tradeRate(refName)}</th></tr></thead><tbody>
+      ${rs.map((r) => `<tr><td>${esc(rn(r.region))}${r.enGreve ? ` <small class="down">${L.ecoStrike}</small>` : ''}</td>` +
+        `<td class="num ${r.soldeCommercial > 0.5 ? 'up' : r.soldeCommercial < -0.5 ? 'down' : ''}" title="${word(r.soldeCommercial)}">${f1(r.soldeCommercial)}</td>` +
+        `<td class="num tr-hier" data-region="${esc(r.region)}">–</td>` +
+        `<td class="num">${(ref.valeurOctet / r.valeurOctet).toLocaleString(loc, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td></tr>`).join('')}
+      </tbody></table>
+      <p class="note">${hi.soldeCommercial > 0.5 && lo.soldeCommercial < -0.5 ? L.tradeTop(esc(rn(hi.region)) + ' (' + f1(hi.soldeCommercial) + ')', esc(rn(lo.region)) + ' (' + f1(lo.soldeCommercial) + ')') + ' ' : ''}${L.tradeNote}</p></section>`;
+  }
+
+  async function tradePrev(e) {
+    if (!document.querySelector('.tr-hier') || !(e.day > 1)) return;
+    let p; try { p = await getJSON(`data/editions/${e.day - 1}.json`); } catch (_) { return; }
+    const loc = LANG === 'en' ? 'en-GB' : 'fr-FR';
+    const prev = {}; ((p.economie && p.economie.regions) || []).forEach((r) => { if (r.soldeCommercial != null) prev[r.region] = r.soldeCommercial; });
+    document.querySelectorAll('.tr-hier').forEach((td) => {
+      const v = prev[td.dataset.region]; if (v == null) return;
+      td.textContent = Number(v).toLocaleString(loc, { minimumFractionDigits: 1, maximumFractionDigits: 1, signDisplay: 'exceptZero' });
+      td.className = 'num tr-hier ' + (v > 0.5 ? 'up' : v < -0.5 ? 'down' : '');
+    });
   }
 
   function regionsHtml(e) {
@@ -258,6 +302,7 @@
         </section>
         ${e.ages && window.MCL ? `<section class="box"><h2>${L.agesT}</h2>${window.MCL.frise(e)}</section>` : ''}
         ${ecoHtml(e)}
+        ${tradeHtml(e)}
         <section class="box">
           <h2>${L.market}</h2>
           ${b.fermee ? `<p class="note" style="margin:0">${L.closed}</p>` : `
@@ -363,6 +408,7 @@
       return;
     }
     render(e, !m);
+    tradePrev(e);
     if (m) window.scrollTo({ top: 0 });
   }
 
