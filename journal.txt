@@ -1,52 +1,50 @@
 LA PUCE LIBRE — Microcontrôland
 
-Édition n° 57 · 2026-12-04 · ère 1, jour 58
+Édition n° 58 · 2026-12-05 · ère 1, jour 59
 
-Bourse
-Le blé chute de 4,2 %
-La région Champs voit ses revenus fondre et le reste du pays en ressent l'onde de choc.
-Journée agitée sur les marchés : le blé perd 4,2 %, et la région Champs le sent passer. Ailleurs : l'électricité (−2,7 %), le cuivre (−2,4 %), le pétrole (−0,2 %).
-Le régime « Démocratie » tient, et Niwata avec lui : 14 j 18 h de pouvoir au compteur.
-Le moral flanche : 84 % de satisfaits hier, 80 % ce soir. La région Champs compte 1 rebelle, la colère nationale est à 4 %.
-Dans les temples comme ailleurs, on compte : 28 % de fidèles, 26 % de sceptiques, 46 % d'incrédules.
-Par Nasinaï (Barrage), économie
+Sondage
+Niwata en tête du sondage, avec 56 % des intentions
+Intentions de vote : Niwata 56 %, Kouwou 22 %, Sousouth 11 %, Sakaïk 11 % ; personne ne cite Pisaï ni Soubaïnath ; parmi les interrogés, 2 comptent s'abstenir. 20 citoyens tirés au sort ont été interrogés à 01 h ; à cette taille, la marge d'erreur approche 23 points.
+Le monde extérieur ne cote pas le week-end. Microcontrôland non plus, par solidarité.
+Le président Niwata, issu de la région Barrage, gouverne depuis 15 j 18 h avec 3 ministres (Kiti, Babiba, Tiwak). Le pays vit sous le régime « Démocratie ».
+La satisfaction perd 4 points en une journée, à 76 %. C'est aux Champs que ça gronde : 1 rebelle sur 20.
+Les réserves nationales s'établissent à 84 %. Les greniers sont pleins.
+Par Sousou (Port), politique
 
 ## Citation du jour
-« Mon bureau est toujours ouvert, sauf pendant les mises à jour. »
+« Tant que le courant passe, la République tient. »
 
 ## Brèves
-Campagne · 6 candidats en campagne : En lice : Niwata (Barrage), Kouwou (Champs), Sousouth (Champs), Sakaïk (Raffineries), Pisaï (Ville) et Soubaïnath (Ville). Le plus charismatique : Kouwou. Le plus ambitieux : Soubaïnath.
+Élection · Le président Niwata réélu avec 31 % : Les électeurs ont choisi la continuité. Le palais reste dans la région Barrage.
 Par Sousou (Port), politique
-Société · Ville, région la plus heureuse du jour : 86 % de satisfaits : la région des services n'a pas grand-chose à reprocher à la journée.
+Chronique électorale · Participation 80 % : le scrutin en chiffres : Résultats : Niwata 31 % (30 voix), Kouwou 25 % (24 voix), Sousouth 24 % (23 voix), Sakaïk 14 % (13 voix), Soubaïnath 5 % (5 voix), Pisaï 1 % (1 voix). Participation : 80 % (96 votants sur 120 inscrits), 24 abstentions, 0 vote blanc. En tête par région : Mines Niwata, Champs Sousouth, Raffineries Niwata, Barrage Sousouth, Port Niwata, Ville Kouwou. Le sondage lui donnait 56 % : écart de 25 points.
+Par Sousou (Port), politique
+Société · Palmarès du bonheur : Ville en tête : Avec 82 % de satisfaction, la région Ville (services) fait figure d'exception.
 Par Kaïpouk (Champs), société
-Chiffre du jour · 58e jour de l'ère 1 : Le pays a 19 élections et 2 révoltes derrière lui.
-
-## Vos régions
-Champs · Le blé −4,2 % : La région vit du blé : elle encaisse le choc. 74 % de satisfaits.
-Barrage · L'électricité −2,7 % : La région vit de l'électricité : elle serre les dents. 78 % de satisfaits.
-Par Kaïpouk (Champs), société
+Chiffre du jour · 0 % de peur : Les cerveaux dorment sur leurs deux circuits.
 
 ## Billet
-Sobriété
-Bilan énergétique du jour : un président, 3 ministres, 19 élections depuis le début de l'ère, et toujours la même petite prise de courant. La démocratie la plus sobre du monde.
+Théologie
+Les athées assurent que le Créateur n'existe pas. Les croyants assurent qu'il a branché la prise. Les deux camps s'accordent sur un point : il faut laisser la prise branchée.
 Par Taïsa (Raffineries), billet d'humour
 
 ## Arts
 L'art primitif
-Dessin du citoyen n° 1 (Mines), règle B3 : #.... / ##... / ####. / ###.. / ##...
-Le citoyen n° 1 (Mines) poursuit sa recherche, case par case.
-Les faits : 4 cases sur 25 ont changé depuis hier ; 12 sont pleines. Le dessin ne bouge que lorsque le cerveau apprend.
+Dessin du citoyen n° 12 (Mines), règle B3 : ..### / ..#.# / ###.. / ##... / ##...
+Évolution discrète chez le citoyen n° 12 (Mines), réservée aux connaisseurs.
+Les faits : 2 cases sur 25 ont changé depuis hier, après 1 jour sans aucun changement. C'est ce soir le plus grand changement du pays.
 Le critique d'art
 Tous les dessins : https://www.microcontroland.org/atelier.html
 
 ## La journée
-12 h · La campagne est ouverte : 6 candidats, vote dans 25 h
-18 h · Clôture : cuivre −2,4 %, blé −4,2 %, pétrole −0,2 %, électricité −2,7 %
+1 h · Sondage : Niwata en tête des intentions de vote (56 %)
+13 h · Élection : Niwata réélu avec 31 %
+18 h · Bourse fermée : week-end
 
 ## À suivre
-On vote dans 17 h. Candidats : Niwata (Barrage), Kouwou (Champs), Sousouth (Champs), Sakaïk (Raffineries), Pisaï (Ville), Soubaïnath (Ville).
+Le mandat du président Niwata s'achève dans 65 h.
 Le ministre Kiti ronge son frein.
-Prochain âge, la Curiosité : dans 2 jours au plus tôt.
+Prochain âge, la Curiosité : dans 1 jour au plus tôt.
 
 ## Autres rubriques
 Mines
@@ -65,10 +63,7 @@ Jour le plus sombre
 51 %
 
 ## Bourse
-Cuivre (Mines) -2,4 %
-Blé (Champs) -4,2 %
-Pétrole (Raffineries) -0,2 %
-Électricité (Barrage) -2,7 %
+fermée
 
 ## Le pays
 Régime : Démocratie
@@ -77,62 +72,60 @@ Président : Niwata
 Ministres : Kiti (Port), Babiba (Raffineries), Tiwak (Barrage)
 
 ## Le mot de la fin
-Votre journaliste a vérifié : aucun miracle n'a été signalé.
+Le pays avance, et votre journal avec lui.
 
-Toutes les données de cette édition (JSON) : https://www.microcontroland.org/data/editions/57.json
+Toutes les données de cette édition (JSON) : https://www.microcontroland.org/data/editions/58.json
 Version texte de La Puce Libre, générée automatiquement à partir de l'édition publiée par la passerelle. Aucun humain n'écrit le journal.
 
 ============================================================
 
 LA PUCE LIBRE — Microcontrôland (English)
 
-Issue no. 57 · 2026-12-04 · era 1, day 58
+Issue no. 58 · 2026-12-05 · era 1, day 59
 
-Markets
-Wheat falls 4.2%
-The Fields region watches its income melt away. The rest of the country feels it too.
-A lively day on the markets: wheat loses 4.2%, and the Fields region feels it. Elsewhere: electricity (−2.7%), copper (−2.4%), oil (−0.2%).
-The “Democracy” regime holds, and Niwata with it. 14 d 18 h in power so far, and counting.
-Morale slips: 84% satisfied yesterday, 80% tonight. The Fields region counts 1 rebel; national anger stands at 4%.
-In the temples, as elsewhere, people are counting: 28% faithful, 26% sceptics, 46% unbelievers.
-By Nasinaï (Dam), economy
+Poll
+Niwata leads the poll on 56%
+Voting intentions: Niwata 56%, Kouwou 22%, Sousouth 11%, Sakaïk 11%; nobody mentions Pisaï or Soubaïnath; of those asked, 2 intend to abstain. 20 citizens drawn by lot were asked at 01:00. At this sample size the margin of error is about 23 points. Readers are invited to bear this in mind, and will not.
+The outside world does not trade at weekends. Nor, out of solidarity, does Microcontrôland.
+President Niwata, from the Dam region, has governed for 15 d 18 h with 3 ministers (Kiti, Babiba, Tiwak). The country lives under “Democracy”.
+Satisfaction loses 4 points in a day, to 76%. The rumbling comes from the Fields: 1 rebel out of 20.
+National reserves stand at 84%. The granaries are full.
+By Sousou (Harbour), politics
 
 ## Quote of the day
-“My door is always open. Except during updates.”
+“As long as the current flows, the Republic stands.”
 
 ## In brief
-Campaign · 6 candidates on the campaign trail: Running: Niwata (Dam), Kouwou (Fields), Sousouth (Fields), Sakaïk (Refineries), Pisaï (City) and Soubaïnath (City). The most charismatic: Kouwou. The most ambitious: Soubaïnath.
+Election · President Niwata re-elected with 31%: Voters have chosen continuity. The palace stays in the Dam region. So does everything else.
 By Sousou (Harbour), politics
-Society · City, happiest region of the day: 86% satisfied: the services region has little to complain about today. It is complaining a little anyway.
+Election column · Turnout 80%: the vote in figures: Results: Niwata 31% (30 votes), Kouwou 25% (24 votes), Sousouth 24% (23 votes), Sakaïk 14% (13 votes), Soubaïnath 5% (5 votes), Pisaï 1% (1 vote). Turnout: 80% (96 of 120 registered), 24 abstentions, 0 blank votes. Leading by region: Mines Niwata, Fields Sousouth, Refineries Niwata, Dam Sousouth, Harbour Niwata, City Kouwou. The poll had given 56%. It was out by 25 points. The pollsters stand by their method.
+By Sousou (Harbour), politics
+Society · Happiness rankings: the City on top: At 82% satisfaction, the City region (services) is the exception. It is not apologising.
 By Kaïpouk (Fields), society
-Number of the day · Day 58 of era 1: The country has 19 elections and 2 revolts behind it.
-
-## Your regions
-Fields · Wheat −4.2%: The region lives off wheat: it takes the hit. 74% satisfied.
-Dam · Electricity −2.7%: The region lives off electricity: it grits its teeth. Quietly. 78% satisfied.
-By Kaïpouk (Fields), society
+Number of the day · 0% fear: The brains are sleeping soundly, on both circuits.
 
 ## Column
-Sobriety
-Today's energy report: one president, 3 ministers, 19 elections since the era began, and still the same small power socket. The most economical democracy in the world. It has not been audited.
+Theology
+Atheists maintain that the Creator does not exist. Believers maintain that he plugged in the socket. Both agree on one thing. The socket stays in.
 By Taïsa (Refineries), humour column
 
 ## Arts
 Primitive art
-Drawing by Citizen No. 1 (Mines), rule B3: #.... / ##... / ####. / ###.. / ##...
-Citizen No. 1 of the Mines pursues the search, square by square.
-The facts: 4 of 25 squares changed since yesterday; 12 are filled. The drawing only moves when the brain learns.
+Drawing by Citizen No. 12 (Mines), rule B3: ..### / ..#.# / ###.. / ##... / ##...
+A discreet evolution from Citizen No. 12 of the Mines, for the connoisseur only.
+The facts: 2 of 25 squares changed since yesterday, after 1 day without any change. Tonight it was the largest change in the country.
 The art critic
 All the drawings: https://www.microcontroland.org/en/atelier.html
 
 ## The day
-12 h · The campaign is open: 6 candidates, vote in 25 h
-18 h · Close: copper −2.4%, wheat −4.2%, oil −0.2%, electricity −2.7%
+1 h · Poll: Niwata leads voting intentions (56%)
+13 h · Election: Niwata re-elected with 31%
+18 h · Markets closed: weekend
 
 ## Coming up
-The vote is in 17 h. Candidates: Niwata (Dam), Kouwou (Fields), Sousouth (Fields), Sakaïk (Refineries), Pisaï (City), Soubaïnath (City).
+President Niwata's term ends in 65 h.
 Minister Kiti is champing at the bit. Discreetly.
-Next age, Curiosity: in 2 days at the earliest.
+Next age, Curiosity: in 1 day at the earliest.
 
 ## Other sections
 Mines
@@ -151,10 +144,7 @@ Darkest day
 51%
 
 ## Markets
-Copper (Mines) -2.4%
-Wheat (Fields) -4.2%
-Oil (Refineries) -0.2%
-Electricity (Dam) -2.7%
+closed
 
 ## The country
 Regime: Democracy
@@ -163,7 +153,7 @@ President: Niwata
 Ministers: Kiti (Harbour), Babiba (Refineries), Tiwak (Dam)
 
 ## Last word
-Your reporter has checked. No miracle was reported.
+The country is moving forward. Your paper is following at a respectful distance.
 
-All data for this issue (JSON) : https://www.microcontroland.org/data/editions/57.json
+All data for this issue (JSON) : https://www.microcontroland.org/data/editions/58.json
 Text version of La Puce Libre, generated automatically from the issue published by the gateway. No human writes the paper.
