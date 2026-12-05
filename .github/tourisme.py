@@ -16,7 +16,7 @@ où data/latest.json indique la Diplomatie ouverte, le même soir que l'Ambassad
 Le musée reste « bientôt » tant que musee.html n'existe pas sur le site.
 Aucun texte inventé à la main dans les chiffres : tout vient des données publiées le soir même.
 
-Licence MIT. Version 1.0, 28 octobre 2026 (firmware 0.8). 1.1, 12 novembre 2026 : la Bibliothèque nationale parmi les sites à visiter. 1.2, 30 novembre 2026 : rubrique « Vu d'ailleurs » (venue de l'Ambassade). 1.3, 4 décembre 2026 : nouvelles entrées (Hacker News, Adafruit, XDA, reprises en cinq langues) et mot de l'Ambassade (texte de Bran) avec lexique diplomatique (traducteur emballé, rectificatif de l'Ambassade). 1.4, 5 décembre 2026 : « Vu d'ailleurs » sur sa propre page (vu-d-ailleurs.html FR+EN), simple renvoi depuis l'Office.
+Licence MIT. Version 1.0, 28 octobre 2026 (firmware 0.8). 1.1, 12 novembre 2026 : la Bibliothèque nationale parmi les sites à visiter. 1.2, 30 novembre 2026 : rubrique « Vu d'ailleurs » (venue de l'Ambassade). 1.3, 4 décembre 2026 : nouvelles entrées (Hacker News, Adafruit, XDA, reprises en cinq langues) et mot de l'Ambassade (texte de Bran) avec lexique diplomatique (traducteur emballé, rectificatif de l'Ambassade). 1.4, 5 décembre 2026 : « Vu d'ailleurs » sur sa propre page (vu-d-ailleurs.html FR+EN), simple renvoi depuis l'Office. 1.4.1 : nouvelle chute de l'entrée Reddit (Bran, pour ne pas répéter le mot de l'Ambassade).
 Retouche du 2 décembre 2026 (décision de Bran) : la phrase « les Waïnas ne sont ni vivants ni conscients » est retirée du pied de page ; elle est dite une seule fois, dans la FAQ de la page « Le projet » (projet.html#vivants).
 """
 import html
@@ -337,7 +337,7 @@ VU_AILLEURS = {
       <li>164 commentaires ;</li>
       <li>premiers pays : États-Unis 34,1 %, Allemagne 10,4 %, Royaume-Uni 5,5 %.</li>
     </ul>
-    <p>L'Office remercie les délégations étrangères et rappelle que la République n'a aucune intention de prendre le contrôle du monde : elle dispose en tout de 6,4 watts.</p>
+    <p>L'Office remercie les délégations étrangères. Il a relevé la façon dont le nom du pays s'écrit désormais à l'étranger : Microcontrolland, Микроконтроланд, マイクロコントロランド. Le ministère de la Culture salue cette diversité. L'accent circonflexe, lui, a été retenu à la douane.</p>
     <p class="note">Une vue Reddit est un affichage, pas un lecteur. Les 120 citoyens n'en savent rien : rien de l'extérieur n'entre dans la boîte. Question au lecteur : un pays existe-t-il davantage quand on le regarde ?</p>
 """,
     "en": """    <h2 id="vu-d-ailleurs">Seen from abroad</h2>
@@ -379,7 +379,7 @@ VU_AILLEURS = {
       <li>164 comments;</li>
       <li>top countries: United States 34.1%, Germany 10.4%, United Kingdom 5.5%.</li>
     </ul>
-    <p>The Office thanks the foreign delegations and wishes to reassure them that the Republic has no intention of taking over the world: it has 6.4 watts in total.</p>
+    <p>The Office thanks the foreign delegations. It has recorded how the country's name is now spelt abroad: Microcontrolland, Микроконтроланд, マイクロコントロランド. The Ministry of Culture welcomes this diversity. The circumflex accent, for its part, was held at customs.</p>
     <p class="note">A Reddit view is a display, not a reader. The 120 citizens know nothing of it: nothing from outside enters the box. A question for the reader: does a country exist any more when it is being watched?</p>
 """,
 }
