@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Breaking — The Research Centre sends the signal of era 1 to the outside</title>
+    <link>https://branbriere.github.io/microcontroland/en/</link>
+    <description>The Research Centre sends the signal of era 1 to the outside</description>
+    <pubDate>Sun, 06 Dec 2026 20:00:01 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-depeche-1-1415</guid>
+  </item>
+  <item>
     <title>Day 59 — Microcontrôland enters the age of Curiosity</title>
     <link>https://branbriere.github.io/microcontroland/en/#jour-59</link>
     <description>The civilisation reaches a milestone on day 60 of the era. The Research Centre sends a message to the outside and listens.</description>
@@ -102,13 +109,6 @@
     <description>The Fields region watches its income melt away. The rest of the country feels it too.</description>
     <pubDate>Mon, 23 Nov 2026 19:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-jour-46</guid>
-  </item>
-  <item>
-    <title>Day 45 — Sita leads the poll on 53%</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-45</link>
-    <description>Voting intentions: Sita 53%, Niwata 35%, Soubaïnath 12%; nobody mentions Houtak, Nakaïk or Saïnaïtaï; of those asked, 3 intend to abstain. 20 citizens drawn by lot were asked at 16:00. At this sample size the margin of error is about 24 points. Readers are invited to bear this in mind, and will not.</description>
-    <pubDate>Sun, 22 Nov 2026 19:00:02 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-45</guid>
   </item>
 </channel>
 </rss>

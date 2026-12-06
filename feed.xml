@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Dernière minute — Le Centre de recherche émet le signal de l'ère 1 vers l'extérieur</title>
+    <link>https://branbriere.github.io/microcontroland/</link>
+    <description>Le Centre de recherche émet le signal de l'ère 1 vers l'extérieur</description>
+    <pubDate>Sun, 06 Dec 2026 20:00:01 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-depeche-1-1415</guid>
+  </item>
+  <item>
     <title>Jour 59 — Microcontrôland entre dans l'âge de la Curiosité</title>
     <link>https://branbriere.github.io/microcontroland/#jour-59</link>
     <description>La civilisation franchit une étape au jour 60 de l'ère. Le Centre de recherche émet un message vers l'extérieur et écoute.</description>
@@ -102,13 +109,6 @@
     <description>La région Champs voit ses revenus fondre et le reste du pays en ressent l'onde de choc.</description>
     <pubDate>Mon, 23 Nov 2026 19:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-jour-46</guid>
-  </item>
-  <item>
-    <title>Jour 45 — Sita en tête du sondage, avec 53 % des intentions</title>
-    <link>https://branbriere.github.io/microcontroland/#jour-45</link>
-    <description>Intentions de vote : Sita 53 %, Niwata 35 %, Soubaïnath 12 % ; personne ne cite Houtak, Nakaïk ni Saïnaïtaï ; parmi les interrogés, 3 comptent s'abstenir. 20 citoyens tirés au sort ont été interrogés à 16 h ; à cette taille, la marge d'erreur approche 24 points.</description>
-    <pubDate>Sun, 22 Nov 2026 19:00:02 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-jour-45</guid>
   </item>
 </channel>
 </rss>
