@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Day 59 — Microcontrôland enters the age of Curiosity</title>
+    <link>https://branbriere.github.io/microcontroland/en/#jour-59</link>
+    <description>The civilisation reaches a milestone on day 60 of the era. The Research Centre sends a message to the outside and listens.</description>
+    <pubDate>Sun, 06 Dec 2026 19:00:02 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-jour-59</guid>
+  </item>
+  <item>
     <title>Day 58 — Niwata leads the poll on 56%</title>
     <link>https://branbriere.github.io/microcontroland/en/#jour-58</link>
     <description>Voting intentions: Niwata 56%, Kouwou 22%, Sousouth 11%, Sakaïk 11%; nobody mentions Pisaï or Soubaïnath; of those asked, 2 intend to abstain. 20 citizens drawn by lot were asked at 01:00. At this sample size the margin of error is about 23 points. Readers are invited to bear this in mind, and will not.</description>
@@ -102,13 +109,6 @@
     <description>Voting intentions: Sita 53%, Niwata 35%, Soubaïnath 12%; nobody mentions Houtak, Nakaïk or Saïnaïtaï; of those asked, 3 intend to abstain. 20 citizens drawn by lot were asked at 16:00. At this sample size the margin of error is about 24 points. Readers are invited to bear this in mind, and will not.</description>
     <pubDate>Sun, 22 Nov 2026 19:00:02 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-jour-45</guid>
-  </item>
-  <item>
-    <title>Day 44 — Storm over the City region</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-44</link>
-    <description>Local output is cut to a third for twelve hours. The weather has not apologised.</description>
-    <pubDate>Sat, 21 Nov 2026 19:00:02 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-44</guid>
   </item>
 </channel>
 </rss>

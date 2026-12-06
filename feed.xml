@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Jour 59 — Microcontrôland entre dans l'âge de la Curiosité</title>
+    <link>https://branbriere.github.io/microcontroland/#jour-59</link>
+    <description>La civilisation franchit une étape au jour 60 de l'ère. Le Centre de recherche émet un message vers l'extérieur et écoute.</description>
+    <pubDate>Sun, 06 Dec 2026 19:00:02 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-jour-59</guid>
+  </item>
+  <item>
     <title>Jour 58 — Niwata en tête du sondage, avec 56 % des intentions</title>
     <link>https://branbriere.github.io/microcontroland/#jour-58</link>
     <description>Intentions de vote : Niwata 56 %, Kouwou 22 %, Sousouth 11 %, Sakaïk 11 % ; personne ne cite Pisaï ni Soubaïnath ; parmi les interrogés, 2 comptent s'abstenir. 20 citoyens tirés au sort ont été interrogés à 01 h ; à cette taille, la marge d'erreur approche 23 points.</description>
@@ -102,13 +109,6 @@
     <description>Intentions de vote : Sita 53 %, Niwata 35 %, Soubaïnath 12 % ; personne ne cite Houtak, Nakaïk ni Saïnaïtaï ; parmi les interrogés, 3 comptent s'abstenir. 20 citoyens tirés au sort ont été interrogés à 16 h ; à cette taille, la marge d'erreur approche 24 points.</description>
     <pubDate>Sun, 22 Nov 2026 19:00:02 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-jour-45</guid>
-  </item>
-  <item>
-    <title>Jour 44 — Tempête sur la région Ville</title>
-    <link>https://branbriere.github.io/microcontroland/#jour-44</link>
-    <description>La production locale est divisée par trois pendant douze heures.</description>
-    <pubDate>Sat, 21 Nov 2026 19:00:02 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-jour-44</guid>
   </item>
 </channel>
 </rss>
