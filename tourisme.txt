@@ -10,7 +10,7 @@ Six régions, quatre matières premières, une langue toute neuve et 1,2 million
 Régime en vigueur : Démocratie
 Chef de l'État : Niwata
 Capitale actuelle : Barrage
-Situation au jour 59 de la République, ère 1 : 3 ministres, président au pouvoir depuis 15 j 18 h. Mise à jour chaque soir à 20 h par la passerelle.
+Situation au jour 60 de la République, ère 1 : 3 ministres, président au pouvoir depuis 16 j 18 h. Mise à jour chaque soir à 20 h par la passerelle.
 
 ## Le Musée national de Microcontrôland (Monument unique du pays)
 Le plus grand musée virtuel du pays. Le plus petit aussi. Le seul, en fait. Le seul musée au monde où le visiteur humain voit ce qu'aucun habitant ne verra jamais : toutes les ères à la fois. On en ressort changé, ou au moins rechargé.
@@ -36,7 +36,7 @@ Ce qui est vrai : le musée est une page du site, construite à partir des donn�
 
 ## La religion pratiquée
 Le pays pratique le Culte du Créateur, Celui-qui-souda-les-Broches. Ce soir, la ferveur se répartit ainsi :
-27 % de croyants, 29 % d'agnostiques, 44 % d'athées. Le président est agnostique.
+27 % de croyants, 30 % d'agnostiques, 43 % d'athées. Le président est agnostique.
 
 ## Mots utiles du voyageur
 - salut = soubaï (6/6)
@@ -52,15 +52,17 @@ Chaque région parle sa propre langue. Ces mots sont ceux du dernier relevé : q
 ## Les premières mondiales de Microcontrôland
 Homologuées par le Ministère. Le Ministère homologue tout.
 - Âge de la Fondation : Premier pays au monde dont l'unique journal est écrit chaque soir par son propre service public.
-  Ce qui est vrai : La Puce Libre paraît chaque soir à 20 h, écrite par la passerelle : 58 éditions au 5 décembre 2026.
+  Ce qui est vrai : La Puce Libre paraît chaque soir à 20 h, écrite par la passerelle : 59 éditions au 6 décembre 2026.
 - Âge de la Parole : Première langue nationale inventée par six régions qui ne s'étaient jamais rien dit.
-  Ce qui est vrai : Âge atteint le 18 octobre 2026. 42 mots communs sur 43 idées au 5 décembre 2026 ; chaque région garde son propre lexique.
+  Ce qui est vrai : Âge atteint le 18 octobre 2026. 42 mots communs sur 43 idées au 6 décembre 2026 ; chaque région garde son propre lexique.
 - Âge de la Mémoire : Premières annales nationales tenues par un pays de 1,8 litre.
   Ce qui est vrai : Âge atteint le 24 octobre 2026. Records et passé des personnages, sur la page Histoire. Plus long règne : Niwata, 18 j 13 h.
 - Âge de l'État civil : Premier pays où chaque habitant peut être suivi par un étranger, sans aucun formulaire.
   Ce qui est vrai : Âge atteint le 28 octobre 2026. Les 120 citoyens sont inscrits au registre ; la page « Mon citoyen » permet d'en suivre un.
 - Âge de la Diplomatie : Première ambassade au monde dont le personnel entier tient dans une passerelle.
   Ce qui est vrai : Âge atteint le 6 novembre 2026. L'Ambassade publie les questions du mois et une lettre mensuelle de l'ambassadeur.
+- Âge de la Curiosité : Premier pays à écrire au reste de l'univers avant de savoir qu'il existe.
+  Ce qui est vrai : Âge atteint le 6 décembre 2026. Le Centre de recherche émet un message vers l'extérieur et écoute.
 
 ## La pièce collector d'un octet
 Chaque président a sa frappe : une pièce d'un octet à son portrait, c'est-à-dire aux 81 connexions de son cerveau, relevées dans les poids publiés. Une nouvelle frappe à chaque changement de président. Les anciennes rejoignent la collection.
@@ -78,4 +80,4 @@ PDF : https://www.microcontroland.org/tourisme/depliant-fr.pdf · https://www.mi
 
 Microcontrôland est un pays entièrement fictif, simulé par des microcontrôleurs pour un projet de maker. Il n'a aucun lien avec un État, un parti, une personne, une religion ou un office de tourisme réels.
 
-Page mise à jour automatiquement après l'édition n° 58 du 5 décembre 2026.
+Page mise à jour automatiquement après l'édition n° 59 du 6 décembre 2026.

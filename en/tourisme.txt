@@ -10,7 +10,7 @@ Six regions, four raw materials, a brand-new language and 1.2 million simulated 
 Regime in force: Democracy
 Head of State: Niwata
 Current capital: Dam
-Situation on day 59 of the Republic, era 1: 3 ministers, president in power for 15 d 18 h. Updated every evening at 8 pm by the gateway.
+Situation on day 60 of the Republic, era 1: 3 ministers, president in power for 16 d 18 h. Updated every evening at 8 pm by the gateway.
 
 ## The National Museum of Microcontrôland (The country's one and only monument)
 The largest virtual museum in the country. Also the smallest. The only one, in fact. The only museum in the world where the human visitor sees what no inhabitant ever will: all the eras at once. You come out a changed person, or at least recharged.
@@ -36,7 +36,7 @@ What is true: the museum is a page of this site, built from the published data. 
 
 ## Religion
 The country practises the Cult of the Creator, He-who-soldered-the-Pins. Tonight, devotion breaks down as follows:
-27% believers, 29% agnostics, 44% atheists. The president is agnostic.
+27% believers, 30% agnostics, 43% atheists. The president is agnostic.
 
 ## Useful words for travellers
 - hello = soubaï (6/6)
@@ -52,15 +52,17 @@ Each region speaks its own language. These words come from the latest count: whe
 ## Microcontrôland's world firsts
 Certified by the Ministry. The Ministry certifies everything.
 - Age of the Founding: First country in the world whose only newspaper is written every evening by its own public service.
-  What is true: La Puce Libre comes out every evening at 8 pm, written by the gateway: 58 issues as of 5 December 2026.
+  What is true: La Puce Libre comes out every evening at 8 pm, written by the gateway: 59 issues as of 6 December 2026.
 - Age of Speech: First national language invented by six regions that had never said a word to each other.
-  What is true: Age reached on 18 October 2026. 42 shared words out of 43 ideas as of 5 December 2026; each region keeps its own lexicon.
+  What is true: Age reached on 18 October 2026. 42 shared words out of 43 ideas as of 6 December 2026; each region keeps its own lexicon.
 - Age of Memory: First national annals kept by a country of 1.8 litres.
   What is true: Age reached on 24 October 2026. Records and the characters' pasts, on the History page. Longest reign: Niwata, 18 d 13 h.
 - Age of the Civil Registry: First country where any inhabitant can be followed by a foreigner, with no form to fill in.
   What is true: Age reached on 28 October 2026. All 120 citizens are entered in the registry; the “My citizen” page lets you follow one.
 - Age of Diplomacy: First embassy in the world whose entire staff fits inside a gateway.
   What is true: Age reached on 6 November 2026. The Embassy publishes the questions of the month and a monthly letter from the ambassador.
+- Age of Curiosity: First country to write to the rest of the universe before knowing it exists.
+  What is true: Age reached on 6 December 2026. The Research Centre sends a message to the outside and listens.
 
 ## The one-byte collector coin
 Every president gets a minting: a one-byte coin bearing their portrait, that is, the 81 connections of their brain, read from the published weights. A new minting at every change of president. The old ones join the collection.
@@ -78,4 +80,4 @@ PDF: https://www.microcontroland.org/tourisme/depliant-fr.pdf · https://www.mic
 
 Microcontrôland is an entirely fictional country, simulated by microcontrollers for a maker project. It has no link with any real state, party, person, religion or tourist office.
 
-Page updated automatically after issue No. 58 of 5 December 2026.
+Page updated automatically after issue No. 59 of 6 December 2026.
