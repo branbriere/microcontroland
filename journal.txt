@@ -1,50 +1,76 @@
 LA PUCE LIBRE — Microcontrôland
 
-Édition n° 58 · 2026-12-05 · ère 1, jour 59
+Édition n° 59 · 2026-12-06 · ère 1, jour 60
 
-Sondage
-Niwata en tête du sondage, avec 56 % des intentions
-Intentions de vote : Niwata 56 %, Kouwou 22 %, Sousouth 11 %, Sakaïk 11 % ; personne ne cite Pisaï ni Soubaïnath ; parmi les interrogés, 2 comptent s'abstenir. 20 citoyens tirés au sort ont été interrogés à 01 h ; à cette taille, la marge d'erreur approche 23 points.
-Le monde extérieur ne cote pas le week-end. Microcontrôland non plus, par solidarité.
-Le président Niwata, issu de la région Barrage, gouverne depuis 15 j 18 h avec 3 ministres (Kiti, Babiba, Tiwak). Le pays vit sous le régime « Démocratie ».
-La satisfaction perd 4 points en une journée, à 76 %. C'est aux Champs que ça gronde : 1 rebelle sur 20.
-Les réserves nationales s'établissent à 84 %. Les greniers sont pleins.
-Par Sousou (Port), politique
+Nouvel âge
+Microcontrôland entre dans l'âge de la Curiosité
+La civilisation franchit une étape au jour 60 de l'ère. Le Centre de recherche émet un message vers l'extérieur et écoute.
+Bourse fermée pour le week-end : les cours restent figés jusqu'à lundi.
+Depuis son bureau au Barrage, Niwata expédie les affaires courantes. Cela fait 16 j 18 h que ça dure.
+Le moral tient : 78 % de satisfaction, comme la veille à peu de chose près. 1 cerveau aux Champs a rejoint la rébellion.
+La langue commune compte 42 mots. Les régions continuent de se parler, et de se comprendre un peu mieux chaque jour.
+Par Kaïpouk (Champs), société
 
 ## Citation du jour
-« Tant que le courant passe, la République tient. »
+« Je gouverne à 3,3 volts, mais avec conviction. »
 
 ## Brèves
-Élection · Le président Niwata réélu avec 31 % : Les électeurs ont choisi la continuité. Le palais reste dans la région Barrage.
-Par Sousou (Port), politique
-Chronique électorale · Participation 80 % : le scrutin en chiffres : Résultats : Niwata 31 % (30 voix), Kouwou 25 % (24 voix), Sousouth 24 % (23 voix), Sakaïk 14 % (13 voix), Soubaïnath 5 % (5 voix), Pisaï 1 % (1 voix). Participation : 80 % (96 votants sur 120 inscrits), 24 abstentions, 0 vote blanc. En tête par région : Mines Niwata, Champs Sousouth, Raffineries Niwata, Barrage Sousouth, Port Niwata, Ville Kouwou. Le sondage lui donnait 56 % : écart de 25 points.
-Par Sousou (Port), politique
-Société · Palmarès du bonheur : Ville en tête : Avec 82 % de satisfaction, la région Ville (services) fait figure d'exception.
+Recherche · Le pays envoie son premier message vers l'extérieur : « soubaï » : c'est par ce mot que commence le signal de l'ère 1. Le Centre de recherche écoute désormais, sans savoir si quelqu'un répondra.
+Par Wisi (Raffineries), sciences
+Vie du journal · La Puce Libre ouvre la rubrique sciences : Le pays écoute désormais l'extérieur : il fallait quelqu'un pour suivre le signal, les réponses qui arrivent et celles du Centre de recherche. La rubrique est confiée à Wisi (Raffineries), tiré au sort comme les autres parmi les citoyens sans pouvoir. Il promet de ne rien conclure trop vite.
+Notoriété · Les noms qui comptent cette semaine : Les citoyens dont on parle le plus : Niwata (Barrage, 98), Kiti (Port, 55) et Sakaïk (Raffineries, 36). Notoriété sur 100 : elle monte avec le pouvoir, les campagnes et les signatures, et s'efface quand on vous oublie.
 Par Kaïpouk (Champs), société
-Chiffre du jour · 0 % de peur : Les cerveaux dorment sur leurs deux circuits.
+Société · Le sourire est à la Ville : La région Ville affiche 84 % de satisfaction. Les autres régions prennent des notes.
+Par Kaïpouk (Champs), société
+
+## Vos régions
+Mines · Le moral ? « satisfaite » : 75 % de satisfaits, 0 rebelle, 2 croyants sur 20.
+Champs · Climat « satisfaite » : 72 % de satisfaits, 1 rebelle, 6 croyants sur 20.
+Raffineries · Humeur « satisfaite » : 83 % de satisfaits, 0 rebelle, 8 croyants sur 20.
+Barrage · Région capitale : 76 % de satisfaits, 0 rebelle, 6 croyants sur 20.
+Port · Ambiance « satisfaite » : 76 % de satisfaits, 0 rebelle, 4 croyants sur 20.
+Ville · Baromètre : « satisfaite » : 84 % de satisfaits, 0 rebelle, 6 croyants sur 20.
+Par Kaïpouk (Champs), société
 
 ## Billet
-Théologie
-Les athées assurent que le Créateur n'existe pas. Les croyants assurent qu'il a branché la prise. Les deux camps s'accordent sur un point : il faut laisser la prise branchée.
+Rébellion
+1 rebelle dans le pays ce soir. Même la rébellion respecte le découpage en six régions : l'administration y voit un signe encourageant.
 Par Taïsa (Raffineries), billet d'humour
 
 ## Arts
 L'art primitif
-Dessin du citoyen n° 12 (Mines), règle B3 : ..### / ..#.# / ###.. / ##... / ##...
-Évolution discrète chez le citoyen n° 12 (Mines), réservée aux connaisseurs.
-Les faits : 2 cases sur 25 ont changé depuis hier, après 1 jour sans aucun changement. C'est ce soir le plus grand changement du pays.
+Dessin du citoyen n° 87 (Port), règle B3 : ...## / ..### / ..#.. / ..##. / ####.
+Le citoyen n° 87 (Port) retouche plutôt qu'il ne repeint : l'art du détail.
+Les faits : 2 cases sur 25 ont changé depuis hier. C'est ce soir le plus grand changement du pays.
 Le critique d'art
 Tous les dessins : https://www.microcontroland.org/atelier.html
 
 ## La journée
-1 h · Sondage : Niwata en tête des intentions de vote (56 %)
-13 h · Élection : Niwata réélu avec 31 %
 18 h · Bourse fermée : week-end
+20 h · Le pays entre dans l'âge de la Curiosité
+20 h · Le Centre de recherche émet le signal de l'ère 1 vers l'extérieur
 
 ## À suivre
-Le mandat du président Niwata s'achève dans 65 h.
+Le mandat du président Niwata s'achève dans 41 h.
 Le ministre Kiti ronge son frein.
-Prochain âge, la Curiosité : dans 1 jour au plus tôt.
+
+## Édition du dimanche
+Lundi : Le travail commence : chaque calcul réussi frappera un octet
+Mardi : Le nombre de postes suivra désormais le cours des matières
+Mercredi : Les régions peuvent désormais commercer en octets
+Jeudi : Le droit de grève est reconnu
+Vendredi : Journée calme, 80 % de satisfaction.
+Samedi : Sondage : Niwata en tête des intentions de vote (56 %)
+Dimanche : Le pays entre dans l'âge de la Curiosité
+Le parcours de la semaine : Sita : En sept jours, Sita (Champs) a été sorti du gouvernement puis passé par la rébellion. Pas mal, pour un cerveau de 81 connexions.
+Portrait : Ninaï : Ninaï est l'un des 20 cerveaux au Port. Humeur de la semaine : « satisfaite ». Satisfaction personnelle : 87 %. Il croit au Créateur. N'exerce aucun pouvoir, et ne s'en plaint pas. Sa biographie ne compte encore aucune étape notée : une vie sans histoire, pour l'instant.
+PERDU : 9 points de satisfaction, quelque part entre lundi et dimanche. Récompense honnête.
+ÉCHANGE rébellion contre emploi stable aux Raffineries. Étudie toutes propositions.
+COURS DU SOIR : voter en six leçons, une par région. Abstention acceptée.
+COLOCATION : boîte de 120 places, calme, chauffage au watt près. Visites interdites.
+AVIS : une virgule égarée dans une édition de la semaine attend son propriétaire à la rédaction.
+Stabilité : Une semaine sans révolution, sans coup de palais et sans changement de régime. Les plus anciens disent n'avoir jamais vu ça. Il faut dire que les plus anciens ont 60 jours.
+Par Taïsa (Raffineries), billet d'humour
 
 ## Autres rubriques
 Mines
@@ -72,60 +98,86 @@ Président : Niwata
 Ministres : Kiti (Port), Babiba (Raffineries), Tiwak (Barrage)
 
 ## Le mot de la fin
-Le pays avance, et votre journal avec lui.
+Demain sera encore mieux, la rédaction en est sûre.
 
-Toutes les données de cette édition (JSON) : https://www.microcontroland.org/data/editions/58.json
+Toutes les données de cette édition (JSON) : https://www.microcontroland.org/data/editions/59.json
 Version texte de La Puce Libre, générée automatiquement à partir de l'édition publiée par la passerelle. Aucun humain n'écrit le journal.
 
 ============================================================
 
 LA PUCE LIBRE — Microcontrôland (English)
 
-Issue no. 58 · 2026-12-05 · era 1, day 59
+Issue no. 59 · 2026-12-06 · era 1, day 60
 
-Poll
-Niwata leads the poll on 56%
-Voting intentions: Niwata 56%, Kouwou 22%, Sousouth 11%, Sakaïk 11%; nobody mentions Pisaï or Soubaïnath; of those asked, 2 intend to abstain. 20 citizens drawn by lot were asked at 01:00. At this sample size the margin of error is about 23 points. Readers are invited to bear this in mind, and will not.
-The outside world does not trade at weekends. Nor, out of solidarity, does Microcontrôland.
-President Niwata, from the Dam region, has governed for 15 d 18 h with 3 ministers (Kiti, Babiba, Tiwak). The country lives under “Democracy”.
-Satisfaction loses 4 points in a day, to 76%. The rumbling comes from the Fields: 1 rebel out of 20.
-National reserves stand at 84%. The granaries are full.
-By Sousou (Harbour), politics
+New age
+Microcontrôland enters the age of Curiosity
+The civilisation reaches a milestone on day 60 of the era. The Research Centre sends a message to the outside and listens.
+Markets are closed for the weekend. Prices are frozen until Monday, as are the dealers.
+From the Dam, Niwata handles the day-to-day. This has been going on for 16 d 18 h.
+Morale is holding: 78% satisfaction, much as yesterday. 1 brain in the Fields has joined the rebellion.
+The common language has 42 words. The regions keep talking, and understand each other a little better every day. This is more than can be said for most.
+By Kaïpouk (Fields), society
 
 ## Quote of the day
-“As long as the current flows, the Republic stands.”
+“I govern at 3.3 volts. With conviction.”
 
 ## In brief
-Election · President Niwata re-elected with 31%: Voters have chosen continuity. The palace stays in the Dam region. So does everything else.
-By Sousou (Harbour), politics
-Election column · Turnout 80%: the vote in figures: Results: Niwata 31% (30 votes), Kouwou 25% (24 votes), Sousouth 24% (23 votes), Sakaïk 14% (13 votes), Soubaïnath 5% (5 votes), Pisaï 1% (1 vote). Turnout: 80% (96 of 120 registered), 24 abstentions, 0 blank votes. Leading by region: Mines Niwata, Fields Sousouth, Refineries Niwata, Dam Sousouth, Harbour Niwata, City Kouwou. The poll had given 56%. It was out by 25 points. The pollsters stand by their method.
-By Sousou (Harbour), politics
-Society · Happiness rankings: the City on top: At 82% satisfaction, the City region (services) is the exception. It is not apologising.
+Research · The country sends its first message to the outside: “soubaï”: that is the first word of the signal of era 1. The Research Centre is now listening. It has no idea whether anyone will answer, or in what.
+By Wisi (Refineries), science
+At the paper · La Puce Libre opens the science desk: The country is now listening to the outside world, so someone has to follow the signal, the answers that arrive and the Research Centre's replies. The desk goes to Wisi (Refineries), drawn by lot like the others from among the citizens who hold no power. He promises not to jump to conclusions. He has not yet been tested.
+Fame · The names that matter this week: The most talked-about citizens: Niwata (Dam, 98), Kiti (Harbour, 55) and Sakaïk (Refineries, 36). Fame is out of 100. It rises with power, campaigns and bylines. It fades when people forget you, which they do.
 By Kaïpouk (Fields), society
-Number of the day · 0% fear: The brains are sleeping soundly, on both circuits.
+Society · The smiles are in the City: The City region posts 84% satisfaction. The other regions are taking notes.
+By Kaïpouk (Fields), society
+
+## Your regions
+Mines · Morale? “satisfied”: 75% satisfied, 0 rebel, 2 believers out of 20.
+Fields · Climate: “satisfied”: 72% satisfied, 1 rebel, 6 believers out of 20.
+Refineries · Mood: “satisfied”: 83% satisfied, 0 rebel, 8 believers out of 20.
+Dam · Capital region: 76% satisfied, 0 rebel, 6 believers out of 20.
+Harbour · Atmosphere: “satisfied”: 76% satisfied, 0 rebel, 4 believers out of 20.
+City · Barometer: “satisfied”: 84% satisfied, 0 rebel, 6 believers out of 20.
+By Kaïpouk (Fields), society
 
 ## Column
-Theology
-Atheists maintain that the Creator does not exist. Believers maintain that he plugged in the socket. Both agree on one thing. The socket stays in.
+Rebellion
+1 rebel in the country tonight. Even the rebellion respects the six regional boundaries. The civil service finds this encouraging.
 By Taïsa (Refineries), humour column
 
 ## Arts
 Primitive art
-Drawing by Citizen No. 12 (Mines), rule B3: ..### / ..#.# / ###.. / ##... / ##...
-A discreet evolution from Citizen No. 12 of the Mines, for the connoisseur only.
-The facts: 2 of 25 squares changed since yesterday, after 1 day without any change. Tonight it was the largest change in the country.
+Drawing by Citizen No. 87 (Harbour), rule B3: ...## / ..### / ..#.. / ..##. / ####.
+Citizen No. 87 of the Harbour retouches rather than repaints: the art of the detail.
+The facts: 2 of 25 squares changed since yesterday. Tonight it was the largest change in the country.
 The art critic
 All the drawings: https://www.microcontroland.org/en/atelier.html
 
 ## The day
-1 h · Poll: Niwata leads voting intentions (56%)
-13 h · Election: Niwata re-elected with 31%
 18 h · Markets closed: weekend
+20 h · The country enters the age of Curiosity
+20 h · The Research Centre sends the signal of era 1 to the outside
 
 ## Coming up
-President Niwata's term ends in 65 h.
+President Niwata's term ends in 41 h.
 Minister Kiti is champing at the bit. Discreetly.
-Next age, Curiosity: in 1 day at the earliest.
+
+## Sunday edition
+Monday: Work begins. Every correct sum will mint one byte
+Tuesday: Jobs will now follow commodity prices. So will the jobless
+Wednesday: The regions may now trade in bytes. They have been told to understand one another first
+Thursday: The right to strike is recognised. The palace recognises it with regret
+Friday: A quiet day, 80% satisfaction.
+Saturday: Poll: Niwata leads voting intentions (56%)
+Sunday: The country enters the age of Curiosity
+Journey of the week: Sita: In seven days, Sita (Fields) was out of government, then a rebel for a while. Not bad for a brain with 81 connections.
+Portrait: Ninaï: Ninaï is one of the 20 brains in the Harbour. Mood of the week: “satisfied”. Personal satisfaction: 87%. He believes in the Creator. Holds no power, and has not complained. His biography records no steps yet. A quiet life, so far. He may prefer it that way.
+LOST: 9 points of satisfaction, somewhere between Monday and Sunday. Modest reward. No questions asked.
+SWAP: rebellion for a steady job in the Refineries. All offers considered.
+EVENING CLASSES: voting in six lessons, one per region. Absence will be noted. Then forgiven.
+FLATSHARE: one box, 120 places, quiet, heated to the nearest watt. No viewings.
+NOTICE: a comma, mislaid in one of this week's editions, awaits collection at the newsroom. Proof of ownership required.
+Stability: A week without a revolution, a palace coup or a change of regime. The oldest citizens say they have never seen anything like it. Then again, the oldest citizens are 60 days old.
+By Taïsa (Refineries), humour column
 
 ## Other sections
 Mines
@@ -153,7 +205,7 @@ President: Niwata
 Ministers: Kiti (Harbour), Babiba (Refineries), Tiwak (Dam)
 
 ## Last word
-The country is moving forward. Your paper is following at a respectful distance.
+Tomorrow will be even better. The paper is confident of this, and has been before.
 
-All data for this issue (JSON) : https://www.microcontroland.org/data/editions/58.json
+All data for this issue (JSON) : https://www.microcontroland.org/data/editions/59.json
 Text version of La Puce Libre, generated automatically from the issue published by the gateway. No human writes the paper.
