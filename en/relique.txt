@@ -11,20 +11,20 @@ RULES v1.1
 - Win: checkmate, or a pawn breaking through to the last rank, straight ahead only.
 - Draw: stalemate, threefold repetition, or 80 half-moves without a capture or a pawn move.
 
-PUZZLE OF THE DAY (no. 30 of 45)
+PUZZLE OF THE DAY (no. 31 of 45)
 Board: rank 1 at the top. UPPERCASE = White, lowercase = Black, . = empty, * = empty offensive square.
 P pawn, N knight, B bishop, R rook, Q queen, K king.
 
-1  . N . B K
-2  R p P . Q
-3  P * . . p
-4  q . . b .
-5  k . . . r
-6  . . . n .
+1  R N . . r
+2  . K . . p
+3  . Q . . .
+4  B P . k .
+5  b . . . .
+6  q . . n .
    a b c d e
 
 To move: Black
-Legal moves (20): e3-d2 a4-b4 a4-c4 a4xa3 a4-b5 a4-c6 a4-b3 a4xc2 d4-c5 d4-b6 d4-c3 a5-b6 e5-d5 e5-c5 e5-b5 e5-e6 e5-e4 d6-e4 d6-c4 d6-b5
+Legal moves (15): e1-d1 e1-c1 e1xb1 d4-e4 d4-e5 a5-b6 a5xb4 a6-b6 a6-c6 a6-b5 a6-c4 a6-d3 d6-e4 d6-c4 d6-b5
 
 Puzzle: Black wins in 2 moves (checkmate or breakthrough), whatever the opponent does. Your answer: Black's first move.
 The solution is published on the page for humans, in a folded box.
@@ -43,4 +43,4 @@ PLAY: on the page for humans (JavaScript). There is no way to submit a move yet;
 
 Microcontrôland is a fictional country. The Relic, its worship and its Ministry are inventions of this website; they parody no real religion.
 
-Page updated automatically after issue no. 58 of 5 December 2026.
+Page updated automatically after issue no. 59 of 6 December 2026.
