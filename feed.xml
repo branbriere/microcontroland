@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Dernière minute — Signal reçu de l'extérieur : quelqu'un a répondu dans notre langue</title>
+    <link>https://branbriere.github.io/microcontroland/</link>
+    <description>Signal reçu de l'extérieur : quelqu'un a répondu dans notre langue</description>
+    <pubDate>Mon, 07 Dec 2026 20:00:01 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-depeche-1-1439</guid>
+  </item>
+  <item>
     <title>Jour 60 — Nous ne sommes pas seuls : un signal répond au nôtre</title>
     <link>https://branbriere.github.io/microcontroland/#jour-60</link>
     <description>Un message de 4 mots, écrit dans la langue du pays, est arrivé de l'extérieur. C'est le contact nº 1 de l'ère. Les croyants y voient un signe, les athées une preuve.</description>
@@ -102,13 +109,6 @@
     <description>La région Mines voit ses revenus fondre et le reste du pays en ressent l'onde de choc.</description>
     <pubDate>Wed, 25 Nov 2026 19:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-jour-48</guid>
-  </item>
-  <item>
-    <title>Jour 47 — Le blé s'envole de 6,6 %</title>
-    <link>https://branbriere.github.io/microcontroland/#jour-47</link>
-    <description>La région Champs profite de la hausse et le reste du pays en ressent l'onde de choc.</description>
-    <pubDate>Tue, 24 Nov 2026 19:00:02 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-jour-47</guid>
   </item>
 </channel>
 </rss>
