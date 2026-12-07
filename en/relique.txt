@@ -11,22 +11,22 @@ RULES v1.1
 - Win: checkmate, or a pawn breaking through to the last rank, straight ahead only.
 - Draw: stalemate, threefold repetition, or 80 half-moves without a capture or a pawn move.
 
-PUZZLE OF THE DAY (no. 31 of 45)
+PUZZLE OF THE DAY (no. 32 of 45)
 Board: rank 1 at the top. UPPERCASE = White, lowercase = Black, . = empty, * = empty offensive square.
 P pawn, N knight, B bishop, R rook, Q queen, K king.
 
-1  R N . . r
-2  . K . . p
+1  . . . . .
+2  . K . p .
 3  . Q . . .
-4  B P . k .
-5  b . . . .
-6  q . . n .
+4  . . R * p
+5  . P . . k
+6  . q . . .
    a b c d e
 
-To move: Black
-Legal moves (15): e1-d1 e1-c1 e1xb1 d4-e4 d4-e5 a5-b6 a5xb4 a6-b6 a6-c6 a6-b5 a6-c4 a6-d3 d6-e4 d6-c4 d6-b5
+To move: White
+Legal moves (24): b2-c2 b2-a2 b2-b1 b2-c3 b2-a3 b2-a1 b3-c3 b3-d3 b3-e3 b3-a3 b3-b4 b3-c2 b3-d1 b3-a4 b3-a2 c4-d4 c4xe4 c4-b4 c4-a4 c4-c5 c4-c6 c4-c3 c4-c2 c4-c1
 
-Puzzle: Black wins in 2 moves (checkmate or breakthrough), whatever the opponent does. Your answer: Black's first move.
+Puzzle: White wins in 2 moves (checkmate or breakthrough), whatever the opponent does. Your answer: White's first move.
 The solution is published on the page for humans, in a folded box.
 
 GALLERY: The military attaché (White, level 4) against the consul (Black, level 3), 25 October 2026, simulator, seed 77
@@ -43,4 +43,4 @@ PLAY: on the page for humans (JavaScript). There is no way to submit a move yet;
 
 Microcontrôland is a fictional country. The Relic, its worship and its Ministry are inventions of this website; they parody no real religion.
 
-Page updated automatically after issue no. 59 of 6 December 2026.
+Page updated automatically after issue no. 60 of 7 December 2026.
