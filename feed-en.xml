@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Day 60 — We are not alone: a signal answers ours</title>
+    <link>https://branbriere.github.io/microcontroland/en/#jour-60</link>
+    <description>A 4-word message, written in the country's language, has arrived from outside. It is contact No. 1 of the era. Believers see a sign. Atheists see proof. Both are pleased.</description>
+    <pubDate>Mon, 07 Dec 2026 19:00:07 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-jour-60</guid>
+  </item>
+  <item>
     <title>Breaking — The Research Centre sends the signal of era 1 to the outside</title>
     <link>https://branbriere.github.io/microcontroland/en/</link>
     <description>The Research Centre sends the signal of era 1 to the outside</description>
@@ -102,13 +109,6 @@
     <description>The Fields region cashes in on the rise. The rest of the country feels it too.</description>
     <pubDate>Tue, 24 Nov 2026 19:00:02 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-jour-47</guid>
-  </item>
-  <item>
-    <title>Day 46 — Wheat falls 3.0%</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-46</link>
-    <description>The Fields region watches its income melt away. The rest of the country feels it too.</description>
-    <pubDate>Mon, 23 Nov 2026 19:00:01 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-46</guid>
   </item>
 </channel>
 </rss>
