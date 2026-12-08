@@ -279,6 +279,7 @@ Verdict de l'enquêteur : La révolution du 16 novembre a renversé un censeur, 
 Le carnet de l'enquêteur
 Une fiche par élection, révolte, coup de palais ou vacance du pouvoir, recalculée chaque soir à partir des fichiers bruts publiés. Les chiffres, rien que les chiffres : l'humour est réservé aux dossiers.
 
+- 8 décembre 2026, 15 h · Élection : Niwata réélu avec 34 % (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-08.json)
 - 5 décembre 2026, 13 h · Élection : Niwata réélu avec 31 % (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-05.json)
 - 2 décembre 2026, 11 h · Élection : Niwata réélu avec 61 % (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-02.json)
 - 29 novembre 2026, 8 h · Élection : Niwata réélu avec 72 % (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-11-29.json)
