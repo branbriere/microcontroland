@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Breaking — Signal received from outside: someone answered in our language</title>
+    <link>https://branbriere.github.io/microcontroland/en/</link>
+    <description>Signal received from outside: someone answered in our language</description>
+    <pubDate>Wed, 09 Dec 2026 20:00:01 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-depeche-1-1487</guid>
+  </item>
+  <item>
     <title>Day 62 — We are not alone: a signal answers ours</title>
     <link>https://branbriere.github.io/microcontroland/en/#jour-62</link>
     <description>A 7-word message, written in the country's language, has arrived from outside. It is contact No. 3 of the era. Believers see a sign. Atheists see proof. Both are pleased.</description>
@@ -102,13 +109,6 @@
     <description>Voters have chosen continuity. The palace stays in the Dam region. So does everything else.</description>
     <pubDate>Sun, 29 Nov 2026 19:00:02 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-jour-52</guid>
-  </item>
-  <item>
-    <title>Day 51 — Niwata leads the poll on 75%</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-51</link>
-    <description>Voting intentions: Niwata 75%, Naïkaïth 13%, Sousouth 6%, Sakaïk 6%; nobody mentions Kouwou or Wahaï; of those asked, 4 intend to abstain. 20 citizens drawn by lot were asked at 20:00. At this sample size the margin of error is about 25 points. Readers are invited to bear this in mind, and will not.</description>
-    <pubDate>Sat, 28 Nov 2026 19:00:01 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-51</guid>
   </item>
 </channel>
 </rss>
