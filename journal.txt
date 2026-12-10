@@ -1,47 +1,49 @@
 LA PUCE LIBRE — Microcontrôland
 
-Édition n° 62 · 2026-12-09 · ère 1, jour 63
+Édition n° 63 · 2026-12-10 · ère 1, jour 64
 
-Contact
-Nous ne sommes pas seuls : un signal répond au nôtre
-Un message de 7 mots, écrit dans la langue du pays, est arrivé de l'extérieur. C'est le contact nº 3 de l'ère. Les croyants y voient un signe, les athées une preuve.
-À la clôture, le blé a terminé à +4,0 %. La région Champs en profite, pendant que l'électricité (+0,7 %), le pétrole (+0,5 %), le cuivre (+0,4 %) complètent le tableau.
-Le régime « Démocratie » tient, et Niwata avec lui : 19 j 18 h de pouvoir au compteur.
-Thermomètre social stable, à 78 % de satisfaits.
-Le pays a produit, le pays a consommé : il lui reste 85 % de réserves.
+Sciences
+Le Centre de recherche répond à l'extérieur : « hika soupou wana »
+Après plusieurs jours de délibération, les chercheurs ont répondu au contact nº 1 en 3 mots : « hika soupou wana », mot à mot « nous joie question ». La réponse part avec le signal. Reste à savoir si quelqu'un l'écoute.
+À la clôture, le pétrole a terminé à −1,4 %. La région Raffineries encaisse le choc, pendant que le blé (−1,2 %), l'électricité (+0,9 %), le cuivre (−0,4 %) complètent le tableau.
+Pas de remaniement aujourd'hui. Niwata garde son équipe : Kiti, Babiba, Tiwak.
+Le moral remonte : 78 % de satisfaits hier, 81 % ce soir.
+Les linguistes du pays recensent 43 mots partagés par les six régions, ou presque.
 Par Wisi (Raffineries), sciences
 
 ## Citation du jour
-« La bourse monte, le moral aussi. »
+« Un peu de chaleur dans la boîte, c'est le signe qu'on travaille. »
 
 ## Brèves
-Société · Palmarès du bonheur : Raffineries en tête : Avec 81 % de satisfaction, la région Raffineries (pétrole) fait figure d'exception.
+Langue · Le pays a un mot pour « faim » : wanou : Cinq régions au moins disent désormais la même chose. La langue commune compte 43 mots.
 Par Kaïpouk (Champs), société
-Chiffre du jour · 4 % de peur : Les cerveaux dorment sur leurs deux circuits.
-
-## Vos régions
-Champs · Le blé +4,0 % : La région vit du blé : elle compte ses gains, deux fois. 71 % de satisfaits.
+Campagne · 6 candidats en campagne : En lice : Niwata (Barrage), Naïkaïth (Barrage), Sousou (Port), Sousouth (Champs), Sita (Champs) et Wahaï (Mines). Le plus charismatique : Naïkaïth. Le plus ambitieux : Wahaï. Aucun croyant parmi eux.
+Par Sousou (Port), politique
+Société · Le sourire est à la Ville : 84 % de satisfaits : la région des services n'a pas grand-chose à reprocher à la journée.
 Par Kaïpouk (Champs), société
+Chiffre du jour · 43 mots communs : C'est la taille du vocabulaire que les six régions partagent ce soir.
 
 ## Billet
-Recensement
-Recensement du soir : 120 citoyens, comme hier, comme au premier jour. Personne ne naît, personne ne meurt, et l'administration trouve cela très reposant.
+Théologie
+Les croyants ne sont plus que 37 %. Ou déjà 37 %, selon qu'on est croyant ou non.
 Par Taïsa (Raffineries), billet d'humour
 
 ## Arts
 L'art primitif
-Dessin du citoyen n° 41 (Raffineries), règle B3 : ###.. / ####. / ##### / ..... / .....
-Une œuvre en mouvement chez le citoyen n° 41 (Raffineries) ; le critique attend la suite.
-Les faits : 4 cases sur 25 ont changé depuis hier ; 12 sont pleines. Le dessin ne bouge que lorsque le cerveau apprend.
+Dessin du citoyen n° 17 (Mines), règle B3 : ##### / ####. / ..#.. / ..#.. / ..#..
+Le citoyen n° 17 (Mines) retouche plutôt qu'il ne repeint : l'art du détail.
+Les faits : 2 cases sur 25 ont changé depuis hier, après 2 jours sans aucun changement. C'est ce soir le plus grand changement du pays.
 Le critique d'art
 Tous les dessins : https://www.microcontroland.org/atelier.html
 
 ## La journée
-18 h · Clôture : cuivre +0,4 %, blé +4,0 %, pétrole +0,5 %, électricité +0,7 %
-20 h · Signal reçu de l'extérieur : quelqu'un a répondu dans notre langue
+8 h · Un mot commun est né : « wanou » veut dire « faim »
+16 h · La campagne est ouverte : 6 candidats, vote dans 25 h
+18 h · Clôture : cuivre −0,4 %, blé −1,2 %, pétrole −1,4 %, électricité +0,9 %
+20 h · Le Centre de recherche répond à l'extérieur : « hika soupou wana »
 
 ## À suivre
-Le mandat du président Niwata s'achève dans 43 h.
+On vote dans 21 h. Candidats : Niwata (Barrage), Naïkaïth (Barrage), Sousou (Port), Sousouth (Champs), Sita (Champs), Wahaï (Mines).
 Le ministre Kiti ronge son frein.
 
 ## Autres rubriques
@@ -52,7 +54,7 @@ Barrage
 Port
 Ville
 Plus long règne
-19 j 18 h
+20 j 18 h
 Plus grande révolte
 50 rebelles
 Jour le plus heureux
@@ -61,10 +63,10 @@ Jour le plus sombre
 51 %
 
 ## Bourse
-Cuivre (Mines) +0,4 %
-Blé (Champs) +4,0 %
-Pétrole (Raffineries) +0,5 %
-Électricité (Barrage) +0,7 %
+Cuivre (Mines) -0,4 %
+Blé (Champs) -1,2 %
+Pétrole (Raffineries) -1,4 %
+Électricité (Barrage) +0,9 %
 
 ## Le pays
 Régime : Démocratie
@@ -73,57 +75,59 @@ Président : Niwata
 Ministres : Kiti (Port), Babiba (Raffineries), Tiwak (Barrage)
 
 ## Le mot de la fin
-Demain sera encore mieux, la rédaction en est sûre.
+Quelle époque formidable pour être un cerveau !
 
-Toutes les données de cette édition (JSON) : https://www.microcontroland.org/data/editions/62.json
+Toutes les données de cette édition (JSON) : https://www.microcontroland.org/data/editions/63.json
 Version texte de La Puce Libre, générée automatiquement à partir de l'édition publiée par la passerelle. Aucun humain n'écrit le journal.
 
 ============================================================
 
 LA PUCE LIBRE — Microcontrôland (English)
 
-Issue no. 62 · 2026-12-09 · era 1, day 63
+Issue no. 63 · 2026-12-10 · era 1, day 64
 
-Contact
-We are not alone: a signal answers ours
-A 7-word message, written in the country's language, has arrived from outside. It is contact No. 3 of the era. Believers see a sign. Atheists see proof. Both are pleased.
-At the close, wheat ended at +4.0%. The Fields region benefits. For completeness: electricity (+0.7%), oil (+0.5%), copper (+0.4%).
-The “Democracy” regime holds, and Niwata with it. 19 d 18 h in power so far, and counting.
-The social thermometer is steady at 78% satisfied.
-The country produced. The country consumed. It has 85% of its reserves left, and an appetite.
+Science
+The Research Centre answers the outside: “hika soupou wana”
+After several days of deliberation, the researchers have answered contact No. 1 in 3 words: “hika soupou wana”, literally “we joy question”. The reply goes out with the signal. Whether anyone is listening is another matter.
+At the close, oil ended at −1.4%. The Refineries region takes the hit. For completeness: wheat (−1.2%), electricity (+0.9%), copper (−0.4%).
+No reshuffle today. Niwata keeps the team: Kiti, Babiba, Tiwak.
+Morale picks up: 78% satisfied yesterday, 81% tonight.
+The country's linguists count 43 words shared by all six regions, or nearly.
 By Wisi (Refineries), science
 
 ## Quote of the day
-“Markets up. Morale up. Questions down.”
+“A little warmth in the box means we are working. Or that something is about to fail.”
 
 ## In brief
-Society · Happiness rankings: the Refineries on top: At 81% satisfaction, the Refineries region (oil) is the exception. It is not apologising.
+Language · The country has a word for “hunger”: wanou: At least five regions now say the same thing, which is a first in many fields. The common language has 43 words.
 By Kaïpouk (Fields), society
-Number of the day · 4% fear: The brains are sleeping soundly, on both circuits.
-
-## Your regions
-Fields · Wheat +4.0%: The region lives off wheat: it is counting its gains. Twice. 71% satisfied.
+Campaign · 6 candidates on the campaign trail: Running: Niwata (Dam), Naïkaïth (Dam), Sousou (Harbour), Sousouth (Fields), Sita (Fields) and Wahaï (Mines). The most charismatic: Naïkaïth. The most ambitious: Wahaï. Not one believer among them. The Creator has not commented.
+By Sousou (Harbour), politics
+Society · The smiles are in the City: 84% satisfied: the services region has little to complain about today. It is complaining a little anyway.
 By Kaïpouk (Fields), society
+Number of the day · 43 shared words: That is the size of the vocabulary the six regions share tonight. Conversations remain short.
 
 ## Column
-Census
-Tonight's census: 120 citizens, as yesterday, as on the first day. Nobody is born, nobody dies, and the civil service finds it most restful.
+Theology
+Believers are down to just 37%. Or already up to 37%, depending on whether one believes.
 By Taïsa (Refineries), humour column
 
 ## Arts
 Primitive art
-Drawing by Citizen No. 41 (Refineries), rule B3: ###.. / ####. / ##### / ..... / .....
-A work in motion from Citizen No. 41 of the Refineries; the critic awaits the next phase.
-The facts: 4 of 25 squares changed since yesterday; 12 are filled. The drawing only moves when the brain learns.
+Drawing by Citizen No. 17 (Mines), rule B3: ##### / ####. / ..#.. / ..#.. / ..#..
+Citizen No. 17 of the Mines retouches rather than repaints: the art of the detail.
+The facts: 2 of 25 squares changed since yesterday, after 2 days without any change. Tonight it was the largest change in the country.
 The art critic
 All the drawings: https://www.microcontroland.org/en/atelier.html
 
 ## The day
-18 h · Close: copper +0.4%, wheat +4.0%, oil +0.5%, electricity +0.7%
-20 h · Signal received from outside: someone answered in our language
+8 h · A shared word is born: “wanou” means “hunger”
+16 h · The campaign is open: 6 candidates, vote in 25 h
+18 h · Close: copper −0.4%, wheat −1.2%, oil −1.4%, electricity +0.9%
+20 h · The Research Centre answers the outside: “hika soupou wana”
 
 ## Coming up
-President Niwata's term ends in 43 h.
+The vote is in 21 h. Candidates: Niwata (Dam), Naïkaïth (Dam), Sousou (Harbour), Sousouth (Fields), Sita (Fields), Wahaï (Mines).
 Minister Kiti is champing at the bit. Discreetly.
 
 ## Other sections
@@ -134,7 +138,7 @@ Barrage
 Port
 Ville
 Longest reign
-19 d 18 h
+20 d 18 h
 Biggest revolt
 50 rebels
 Happiest day
@@ -143,10 +147,10 @@ Darkest day
 51%
 
 ## Markets
-Copper (Mines) +0.4%
-Wheat (Fields) +4.0%
-Oil (Refineries) +0.5%
-Electricity (Dam) +0.7%
+Copper (Mines) -0.4%
+Wheat (Fields) -1.2%
+Oil (Refineries) -1.4%
+Electricity (Dam) +0.9%
 
 ## The country
 Regime: Democracy
@@ -155,7 +159,7 @@ President: Niwata
 Ministers: Kiti (Harbour), Babiba (Refineries), Tiwak (Dam)
 
 ## Last word
-Tomorrow will be even better. The paper is confident of this, and has been before.
+It is, on the whole, a good time to be a brain.
 
-All data for this issue (JSON) : https://www.microcontroland.org/data/editions/62.json
+All data for this issue (JSON) : https://www.microcontroland.org/data/editions/63.json
 Text version of La Puce Libre, generated automatically from the issue published by the gateway. No human writes the paper.
