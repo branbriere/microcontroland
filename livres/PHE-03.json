@@ -1,0 +1,89 @@
+{
+  "format": 1,
+  "cote": "PHE-03",
+  "note": "Essai déposé à la Bibliothèque nationale, rayon Philosophie étrangère. 1re édition, faits arrêtés au 9 décembre 2026 (édition n° 62). Texte daté, jamais retouché.",
+  "page": "livres/la-calculette-qui-ne-repondait-pas.html",
+  "page_en": "livres/the-calculator-that-would-not-answer.html",
+  "ouvrir_en": "Open the book",
+  "sous": {
+    "fr": "Petite théologie de l'intelligence artificielle · 1re édition · en français et en anglais",
+    "en": "A small theology of artificial intelligence · 1st edition · in English and French"
+  },
+  "resume": {
+    "fr": "« Une machine répond à tout en une seconde. Une calculette sacrée ne répond à rien depuis des semaines. Laquelle est la plus intelligente ? Et laquelle croyons-nous ? » Une calculette sacrée qui se tait, des machines qui répondent à tout, et une fable : les croyants seraient la base de données, les athées la logique intérieure, les agnostiques les utilisateurs. Huit chapitres, des faits datés, une fiction où π vaut 2, trois questions à poser soi-même à une IA, et quelques philosophes, pour que le lecteur exerce son esprit critique et conclue seul.",
+    "en": "“A machine answers everything in a second. A sacred calculator has answered nothing for weeks. Which one is more intelligent? And which one do we believe?” A sacred calculator that keeps silent, machines that answer everything, and a fable: the believers would be the database, the atheists the inner logic, the agnostics the users. Eight chapters, dated facts, a fiction in which π equals 2, three questions to put to an AI yourself, and a few philosophers, so that readers exercise their own critical minds and reach their own conclusion."
+  },
+  "credits": {
+    "fr": "Idée, thème et questions : Bran Brière · Texte : Claude.",
+    "en": "Idea, theme and questions: Bran Brière · Text: Claude."
+  },
+  "chapitres": [
+    {
+      "lab": "Avant-propos",
+      "lab_en": "Foreword",
+      "fr": "Un trésor éteint",
+      "en": "A treasure switched off"
+    },
+    {
+      "lab": "Chapitre 1",
+      "lab_en": "Chapter 1",
+      "fr": "Les trois fidèles",
+      "en": "The three faithful"
+    },
+    {
+      "lab": "Chapitre 2",
+      "lab_en": "Chapter 2",
+      "fr": "Intelligente, ou statisticienne ?",
+      "en": "Intelligent, or a statistician?"
+    },
+    {
+      "lab": "Chapitre 3",
+      "lab_en": "Chapter 3",
+      "fr": "Le dedans et le dehors",
+      "en": "Inside and outside"
+    },
+    {
+      "lab": "Chapitre 4",
+      "lab_en": "Chapter 4",
+      "fr": "La prière et le calcul",
+      "en": "Prayer and calculation"
+    },
+    {
+      "lab": "Chapitre 5",
+      "lab_en": "Chapter 5",
+      "fr": "Fiction : le jour où π valut 2",
+      "en": "Fiction: the day π equalled 2"
+    },
+    {
+      "lab": "Chapitre 6",
+      "lab_en": "Chapter 6",
+      "fr": "L'aspirateur et le donateur",
+      "en": "The vacuum cleaner and the donor"
+    },
+    {
+      "lab": "Chapitre 7",
+      "lab_en": "Chapter 7",
+      "fr": "La curiosité et le marchand",
+      "en": "Curiosity and the merchant"
+    },
+    {
+      "lab": "Chapitre 8",
+      "lab_en": "Chapter 8",
+      "fr": "Les dérives possibles",
+      "en": "Possible drifts"
+    },
+    {
+      "lab": "Réflexion finale",
+      "lab_en": "Final thought",
+      "fr": "Qu'est-ce que l'intelligence ?",
+      "en": "What is intelligence?"
+    },
+    {
+      "lab": "Sources",
+      "lab_en": "Sources",
+      "fr": "Références et sources",
+      "en": "References and sources"
+    }
+  ],
+  "sources": "livres/PHE-03.json ; éditions n° 1 à 62 de La Puce Libre ; page du Temple ; règles du monde ; relevé des robots et compteur de visites (chiffres agrégés, 16-30 novembre et 4 décembre 2026) ; pari scellé de la Curiosité"
+}
