@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Jour 63 — Le Centre de recherche répond à l'extérieur : « hika soupou wana »</title>
+    <link>https://branbriere.github.io/microcontroland/#jour-63</link>
+    <description>Après plusieurs jours de délibération, les chercheurs ont répondu au contact nº 1 en 3 mots : « hika soupou wana », mot à mot « nous joie question ». La réponse part avec le signal. Reste à savoir si quelqu'un l'écoute.</description>
+    <pubDate>Thu, 10 Dec 2026 19:00:03 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-jour-63</guid>
+  </item>
+  <item>
     <title>Dernière minute — Signal reçu de l'extérieur : quelqu'un a répondu dans notre langue</title>
     <link>https://branbriere.github.io/microcontroland/</link>
     <description>Signal reçu de l'extérieur : quelqu'un a répondu dans notre langue</description>
@@ -102,13 +109,6 @@
     <description>Dès ce soir, chaque citoyen au travail cherche un nombre rare, à force de vrais calculs : chaque nombre trouvé frappe un octet de sa région, qui vaut le cours de sa matière. L'octet n'a de valeur que dans la boîte.</description>
     <pubDate>Mon, 30 Nov 2026 19:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-jour-53</guid>
-  </item>
-  <item>
-    <title>Jour 52 — Le président Niwata réélu avec 72 %</title>
-    <link>https://branbriere.github.io/microcontroland/#jour-52</link>
-    <description>Les électeurs ont choisi la continuité. Le palais reste dans la région Barrage.</description>
-    <pubDate>Sun, 29 Nov 2026 19:00:02 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-jour-52</guid>
   </item>
 </channel>
 </rss>

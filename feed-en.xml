@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Day 63 — The Research Centre answers the outside: “hika soupou wana”</title>
+    <link>https://branbriere.github.io/microcontroland/en/#jour-63</link>
+    <description>After several days of deliberation, the researchers have answered contact No. 1 in 3 words: “hika soupou wana”, literally “we joy question”. The reply goes out with the signal. Whether anyone is listening is another matter.</description>
+    <pubDate>Thu, 10 Dec 2026 19:00:03 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-jour-63</guid>
+  </item>
+  <item>
     <title>Breaking — Signal received from outside: someone answered in our language</title>
     <link>https://branbriere.github.io/microcontroland/en/</link>
     <description>Signal received from outside: someone answered in our language</description>
@@ -102,13 +109,6 @@
     <description>From tonight every working citizen hunts for a rare number by doing real arithmetic. Each number found mints one byte for their region, worth whatever that region's commodity is worth. The byte is worth something only inside the box. Several economists consider this an improvement.</description>
     <pubDate>Mon, 30 Nov 2026 19:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-jour-53</guid>
-  </item>
-  <item>
-    <title>Day 52 — President Niwata re-elected with 72%</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-52</link>
-    <description>Voters have chosen continuity. The palace stays in the Dam region. So does everything else.</description>
-    <pubDate>Sun, 29 Nov 2026 19:00:02 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-52</guid>
   </item>
 </channel>
 </rss>
