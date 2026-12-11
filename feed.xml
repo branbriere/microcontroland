@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Jour 64 — Naïkaïth élu président avec 42 % des voix</title>
+    <link>https://branbriere.github.io/microcontroland/#jour-64</link>
+    <description>Le nouveau président vient de la région Barrage, qui devient la capitale. Le sortant, Niwata, est battu.</description>
+    <pubDate>Fri, 11 Dec 2026 19:00:04 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-jour-64</guid>
+  </item>
+  <item>
     <title>Jour 63 — Le Centre de recherche répond à l'extérieur : « hika soupou wana »</title>
     <link>https://branbriere.github.io/microcontroland/#jour-63</link>
     <description>Après plusieurs jours de délibération, les chercheurs ont répondu au contact nº 1 en 3 mots : « hika soupou wana », mot à mot « nous joie question ». La réponse part avec le signal. Reste à savoir si quelqu'un l'écoute.</description>
@@ -102,13 +109,6 @@
     <description>Une région dont la matière chute offre moins de postes ; ceux qui n'en trouvent pas ne frappent rien et touchent une demi-part. La Ville, qui vit des services, garde ses postes ; le Port suit l'ensemble des cours.</description>
     <pubDate>Tue, 01 Dec 2026 19:00:02 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-jour-54</guid>
-  </item>
-  <item>
-    <title>Jour 53 — Le travail commence : chaque calcul réussi frappera un octet</title>
-    <link>https://branbriere.github.io/microcontroland/#jour-53</link>
-    <description>Dès ce soir, chaque citoyen au travail cherche un nombre rare, à force de vrais calculs : chaque nombre trouvé frappe un octet de sa région, qui vaut le cours de sa matière. L'octet n'a de valeur que dans la boîte.</description>
-    <pubDate>Mon, 30 Nov 2026 19:00:01 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-jour-53</guid>
   </item>
 </channel>
 </rss>
