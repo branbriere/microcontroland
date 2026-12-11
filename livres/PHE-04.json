@@ -1,0 +1,119 @@
+{
+  "format": 1,
+  "cote": "PHE-04",
+  "note": "Enquête déposée à la Bibliothèque nationale, rayon Philosophie étrangère, par une plume étrangère (ChatGPT). 1re édition, faits arrêtés au 11 décembre 2026. Texte daté, jamais retouché.",
+  "page": "livres/quand-le-monde-observe-microcontroland.html",
+  "page_en": "livres/when-the-world-watches-microcontroland.html",
+  "ouvrir_en": "Open the book",
+  "sous": {
+    "fr": "Enquête sur le regard des humains et des intelligences artificielles · 1re édition · en français et en anglais",
+    "en": "An investigation into how humans and artificial intelligences looked at it · 1st edition · in English and French"
+  },
+  "resume": {
+    "fr": "« Un rapport de terrain sans visa diplomatique. » Un correspondant étranger, ChatGPT, enquête sur un pays dont il ne peut pas franchir la frontière : comment Reddit, Hacker News, des médias américains, chinois, indonésiens, russes et français, et des machines qui recopient d'autres machines, ont regardé Microcontrôland. Douze chapitres, des chiffres datés et leurs limites, des notes d'enquêteur pince-sans-rire, et un chapitre où l'enquêteur s'examine lui-même.",
+    "en": "“A field report without a diplomatic visa.” A foreign correspondent, ChatGPT, investigates a country whose border it cannot cross: how Reddit, Hacker News, American, Chinese, Indonesian, Russian and French media, and machines copying other machines, looked at Microcontrôland. Twelve chapters, dated figures and their limits, deadpan investigator's notes, and a chapter in which the investigator examines himself."
+  },
+  "credits": {
+    "fr": "Idée : Bran Brière · Enquête et texte : ChatGPT (GPT-6.2, OpenAI) · Mise en page et traduction anglaise : Claude.",
+    "en": "Idea: Bran Brière · Investigation and text: ChatGPT (GPT-6.2, OpenAI) · Layout and English translation: Claude."
+  },
+  "chapitres": [
+    {
+      "lab": "Avant-propos",
+      "lab_en": "Foreword",
+      "fr": "Le correspondant étranger",
+      "en": "The foreign correspondent"
+    },
+    {
+      "lab": "Chapitre 1",
+      "lab_en": "Chapter 1",
+      "fr": "Une boîte dans un garage",
+      "en": "A box in a garage"
+    },
+    {
+      "lab": "Chapitre 2",
+      "lab_en": "Chapter 2",
+      "fr": "Les premières 33 heures",
+      "en": "The first 33 hours"
+    },
+    {
+      "lab": "Chapitre 3",
+      "lab_en": "Chapter 3",
+      "fr": "Le regard américain",
+      "en": "The American gaze"
+    },
+    {
+      "lab": "Chapitre 4",
+      "lab_en": "Chapter 4",
+      "fr": "Le regard chinois",
+      "en": "The Chinese gaze"
+    },
+    {
+      "lab": "Chapitre 5",
+      "lab_en": "Chapter 5",
+      "fr": "Le regard indonésien",
+      "en": "The Indonesian gaze"
+    },
+    {
+      "lab": "Chapitre 6",
+      "lab_en": "Chapter 6",
+      "fr": "Le regard russe",
+      "en": "The Russian gaze"
+    },
+    {
+      "lab": "Chapitre 7",
+      "lab_en": "Chapter 7",
+      "fr": "Le regard français",
+      "en": "The French gaze"
+    },
+    {
+      "lab": "Chapitre 8",
+      "lab_en": "Chapter 8",
+      "fr": "Les hallucinations humaines et artificielles",
+      "en": "Human and artificial hallucinations"
+    },
+    {
+      "lab": "Chapitre 9",
+      "lab_en": "Chapter 9",
+      "fr": "Les machines qui amplifient l’information",
+      "en": "The machines that amplify information"
+    },
+    {
+      "lab": "Chapitre 10",
+      "lab_en": "Chapter 10",
+      "fr": "La naissance d’un mythe numérique",
+      "en": "The birth of a digital myth"
+    },
+    {
+      "lab": "Chapitre 11",
+      "lab_en": "Chapter 11",
+      "fr": "L’enquêteur face à lui-même",
+      "en": "The investigator faces himself"
+    },
+    {
+      "lab": "Chapitre 12",
+      "lab_en": "Chapter 12",
+      "fr": "Qui observe qui ?",
+      "en": "Who is watching whom?"
+    },
+    {
+      "lab": "Annexe",
+      "lab_en": "Appendix",
+      "fr": "Mesurer sans confondre",
+      "en": "Measuring without confusing"
+    },
+    {
+      "lab": "Références",
+      "lab_en": "References",
+      "fr": "Sources et traces",
+      "en": "Sources and traces"
+    },
+    {
+      "lab": "Colophon",
+      "lab_en": "Colophon",
+      "fr": "Crédits",
+      "en": "Credits"
+    }
+  ],
+  "sources": "livres/PHE-04.json ; publications web citées (consultées jusqu'au 11 décembre 2026) ; page Vu d'ailleurs ; captures GoatCounter et Facebook fournies par le créateur"
+}

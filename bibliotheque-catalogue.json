@@ -47,6 +47,8 @@
     {"cote": "PHE-02", "rayon": "philo-etr", "compilateur": "essai", "age": 4, "fichier": "livres/PHE-02.json",
      "fr": "La République des 6,4 watts", "en": "The Republic of 6.4 Watts"},
     {"cote": "PHE-03", "rayon": "philo-etr", "compilateur": "essai", "age": 4, "fichier": "livres/PHE-03.json",
-     "fr": "La Calculette qui ne répondait pas", "en": "The Calculator That Would Not Answer"}
+     "fr": "La Calculette qui ne répondait pas", "en": "The Calculator That Would Not Answer"},
+    {"cote": "PHE-04", "rayon": "philo-etr", "compilateur": "essai", "age": 4, "fichier": "livres/PHE-04.json",
+     "fr": "Quand le monde observe Microcontrôland", "en": "When the World Watches Microcontrôland"}
   ]
 }
