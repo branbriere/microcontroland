@@ -330,6 +330,7 @@ The investigator's verdict : Microcontrôland's first contact made the front pag
 The investigator's notebook
 One card per election, revolt, palace coup or power vacuum, recomputed every evening from the published raw files. Figures, nothing but figures: the jokes are kept for the files.
 
+- 11 December 2026, 5 pm · Election: Naïkaïth (Dam) elected with 42%, Niwata defeated (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-11.json)
 - 8 December 2026, 3 pm · Election: Niwata re-elected with 34% (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-08.json)
 - 5 December 2026, 1 pm · Election: Niwata re-elected with 31% (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-05.json)
 - 2 December 2026, 11 am · Election: Niwata re-elected with 61% (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-02.json)

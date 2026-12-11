@@ -330,6 +330,7 @@ Verdict de l'enquêteur : Le premier contact de Microcontrôland a fait trois fo
 Le carnet de l'enquêteur
 Une fiche par élection, révolte, coup de palais ou vacance du pouvoir, recalculée chaque soir à partir des fichiers bruts publiés. Les chiffres, rien que les chiffres : l'humour est réservé aux dossiers.
 
+- 11 décembre 2026, 17 h · Élection : Naïkaïth (Barrage) élu avec 42 %, Niwata battu (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-11.json)
 - 8 décembre 2026, 15 h · Élection : Niwata réélu avec 34 % (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-08.json)
 - 5 décembre 2026, 13 h · Élection : Niwata réélu avec 31 % (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-05.json)
 - 2 décembre 2026, 11 h · Élection : Niwata réélu avec 61 % (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-02.json)
