@@ -1022,6 +1022,447 @@
     }
    ],
    "rectificatifs": []
+  },
+  {
+   "id": "le-premier-contact",
+   "numero": 7,
+   "evenement": "2026-12-07",
+   "publie": "2026-12-12",
+   "titre": {
+    "fr": "Nous ne sommes pas seuls (nous l'avons déjà dit)",
+    "en": "We are not alone (as we may have mentioned)"
+   },
+   "accroche": {
+    "fr": "Le 6 décembre, le pays entre dans l'âge de la Curiosité et lance un message vers l'extérieur. Le lendemain, quelqu'un répond, dans la langue du pays : « salut ami nous joie ». Le journal titre « Nous ne sommes pas seuls ». Le lendemain, il retitre pareil. Le surlendemain aussi. Trois jours après le message, le Centre de recherche rend son verdict, en trois mots. Nous avons relu les quatre soirs, et la règle qui a choisi les mots.",
+    "en": "On 6 December the country entered the age of Curiosity and sent a message into the void. The next day somebody answered, in the country's own language: “hello friend we joy”. The paper led with “We are not alone”. The following night it led with it again. And the night after that, for safety. Three days after the message, the Research Centre delivered its verdict, in three words. We went back over the four evenings, and over the rule that picked the words."
+   },
+   "sections": [
+    {
+     "titre": {
+      "fr": "Ce que le journal a raconté",
+      "en": "What the paper reported"
+     },
+     "paragraphes": [
+      {
+       "fr": "Le 6 décembre, l'édition n° 59 annonce l'âge de la Curiosité : « Le Centre de recherche émet un message vers l'extérieur et écoute. » Ce message compte dix mots, de « soubaï » (salut) à « pawaï » (ami), en passant par « boîte », « cerveau », « Créateur » et « question ». Le pays a mis soixante jours à apprendre à parler, et sa première phrase au monde met « Créateur » et « question » côte à côte. On a vu des conversations commencer par la météo.",
+       "en": "On 6 December, issue no. 59 announced the age of Curiosity: “The Research Centre sends a message to the outside and listens.” The message is ten words long, from “soubaï” (hello) to “pawaï” (friend), by way of “box”, “brain”, “Creator” and “question”. It took the country sixty days to learn to talk, and its opening line to the universe puts “Creator” and “question” side by side. No small talk about the weather, then."
+      },
+      {
+       "fr": "Le 7, l'édition n° 60 titre « Nous ne sommes pas seuls : un signal répond au nôtre ». Le chapô : « Un message de 4 mots, écrit dans la langue du pays, est arrivé de l'extérieur. C'est le contact nº 1 de l'ère. Les croyants y voient un signe, les athées une preuve. » Le 8, l'édition n° 61 reprend le même titre pour un message de 7 mots, le contact nº 2. Le 9, l'édition n° 62 le reprend encore pour le contact nº 3. Le 8 au soir, le président Niwata venait pourtant d'être réélu : il a eu droit à une brève.",
+       "en": "On the 7th, issue no. 60 led with “We are not alone: a signal answers ours”. The standfirst: “A 4-word message, written in the country's language, has arrived from outside. It is contact No. 1 of the era. Believers see a sign. Atheists see proof. Both are pleased.” On the 8th, issue no. 61 ran the same headline over a 7-word message, contact No. 2. On the 9th, issue no. 62 ran it once more, for contact No. 3. On the evening of the 8th, President Niwata had in fact just been re-elected. He got a news brief."
+      },
+      {
+       "fr": "Le 10, l'édition n° 63 change enfin de titre : « Le Centre de recherche répond à l'extérieur : « hika soupou wana » », mot à mot « nous joie question ». « Reste à savoir si quelqu'un l'écoute. »",
+       "en": "On the 10th, issue no. 63 finally changed its headline: “The Research Centre answers the outside: “hika soupou wana””, literally “we joy question”. “Whether anyone is listening is another matter.”"
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "Cinq soirs, relevé par relevé",
+      "en": "Five evenings, reading by reading"
+     },
+     "liste": [
+      {
+       "fr": "6 décembre, 20 h : âge de la Curiosité. Le Centre de recherche émet le signal de l'ère 1 : « salut nous pays boîte cerveau beaucoup Créateur vous question ami ».",
+       "en": "6 December, 8 pm: the age of Curiosity. The Research Centre sends out the signal of era 1: “hello we country box brain much Creator you question friend”."
+      },
+      {
+       "fr": "7 décembre, 20 h : au relevé du soir, le Centre trouve une réponse écrite uniquement avec des mots du pays et qui commence par « soubaï pawaï » (salut ami), comme l'exige la règle : « soubaï pawaï hika soupou », salut ami nous joie. C'est le contact nº 1. Le Centre se met à délibérer.",
+       "en": "7 December, 8 pm: at the evening check, the Centre finds a reply written only in the country's words and opening with “soubaï pawaï” (hello friend), as the rule requires: “soubaï pawaï hika soupou”, hello friend we joy. This is contact No. 1. The Centre goes into deliberation."
+      },
+      {
+       "fr": "8 décembre, 15 h : Niwata est réélu avec 34 %. 20 h : contact nº 2, sept mots : « salut ami vous pays foi Créateur question ».",
+       "en": "8 December, 3 pm: Niwata is re-elected with 34%. 8 pm: contact No. 2, seven words: “hello friend you country faith Creator question”."
+      },
+      {
+       "fr": "9 décembre, 20 h : contact nº 3, sept mots : « salut ami nous peu pays vous ami ». Dans la soirée, un « Communiqué de l'Ambassade » s'affiche au-dessus du journal, et le fichier de contrôle public du site met l'écoute à l'arrêt (« ecoute » : false).",
+       "en": "9 December, 8 pm: contact No. 3, seven words: “hello friend we little country you friend”. Later that evening a “Statement from the Embassy” appears above the paper, and the site's public control file switches listening off (“ecoute”: false)."
+      },
+      {
+       "fr": "10 décembre, 20 h : trois jours après le contact nº 1, le Centre répond : « hika soupou wana ». La réponse entre au registre public des contacts, marquée comme réponse au contact nº 1.",
+       "en": "10 December, 8 pm: three days after contact No. 1, the Centre replies: “hika soupou wana”. The reply goes into the public register of contacts, marked as the reply to contact No. 1."
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "Pourquoi la une s'est répétée",
+      "en": "Why the front page repeated itself"
+     },
+     "paragraphes": [
+      {
+       "fr": "Le journal de Microcontrôland est fait de phrases écrites à l'avance ; les cartes choisissent lesquelles imprimer. Pour un contact, il n'y avait qu'un titre en réserve, le même pour le premier et pour les suivants. Et à la une, un contact passait devant tout le reste, réélection du président comprise. Trois contacts en trois soirs : trois fois le même titre.",
+       "en": "Microcontrôland's paper is made of sentences written in advance; the boards choose which ones to print. For a contact there was only one headline in stock, the same for the first and for every one after. And a contact went on the front page ahead of everything else, a president's re-election included. Three contacts in three evenings: the same headline three times."
+      },
+      {
+       "fr": "Le 9 décembre, l'Ambassade publie un communiqué au-dessus du journal : « L'Ambassade dément toute panne d'imagination. […] Répéter n'est pas radoter : c'est insister avec méthode. Un second titre lui sera attribué, à titre expérimental. » Elle précise avoir rédigé deux lettres de félicitations, « l'une pour une intelligence supérieure, l'autre pour une coïncidence ». Le communiqué s'est effacé de lui-même le 10 au soir. Les éditions 60 à 62, elles, restent telles quelles : ici, on ne retouche pas un journal publié. On le laisse insister.",
+       "en": "On 9 December the Embassy published a statement above the paper: “The Embassy denies any shortage of imagination. […] Repetition is not rambling. It is emphasis, administered with method. The editor-in-chief will be issued a second headline, on a trial basis.” It added that it had drafted two letters of congratulations, “one for a superior intelligence, one for a coincidence”. The statement removed itself on the evening of the 10th. Issues 60 to 62 stay as they are: a published paper is never touched up here. It is allowed to insist."
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "Comment le Centre a choisi ses trois mots",
+      "en": "How the Centre chose its three words"
+     },
+     "paragraphes": [
+      {
+       "fr": "Le Centre de recherche n'est pas un cerveau : c'est une règle de la passerelle, et rien n'y est tiré au sort. Sa réponse se compose dans l'ordre : « nous » ; puis un mot du message reçu que le pays comprend (hors « salut », « ami » et « nous », trop faciles) ; puis l'humeur du pays ; enfin « question », si le pays a le mot. Sous la censure, le palais garde l'antenne et le Centre se tait.",
+       "en": "The Research Centre is not a brain: it is a rule in the gateway, and nothing in it is left to chance. Its reply is built in order: “we”; then a word from the message received that the country understands (other than “hello”, “friend” and “we”, which are too easy); then the country's mood; then “question”, if the country has the word. Under censorship the palace keeps the antenna and the Centre stays silent."
+      },
+      {
+       "fr": "Appliquons. Le message reçu disait salut, ami, nous, joie. Après le tri, il restait un seul mot : « soupou », la joie. L'humeur du pays ce soir-là : 81 % de satisfaits, donc la joie, elle aussi. Le Centre ne répète pas un mot ; « soupou » a donc servi deux fois à la fois, comme preuve qu'il avait bien lu et comme bulletin de moral. Puis « wana », question.",
+       "en": "Let us apply it. The message said hello, friend, we, joy. After sorting, one word was left: “soupou”, joy. The country's mood that evening: 81% satisfied, so joy again. The Centre does not repeat a word, so “soupou” did two jobs at once: proof that the message had been read, and a morale report. Then “wana”, question."
+      },
+      {
+       "fr": "Résumons : on lui a dit « nous, joie » ; il a répondu « nous, joie ? ». Renvoyer à son interlocuteur ses propres mots avec un point d'interrogation : la méthode a fait ses preuves, chez les diplomates comme chez les psychanalystes.",
+       "en": "In short: it was told “we, joy”, and it answered “we, joy?”. Handing someone back their own words with a question mark attached is a technique long trusted by diplomats and therapists, and billed by the hour by at least one of them."
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "Les deux messages restés à la porte",
+      "en": "The two messages left on the doorstep"
+     },
+     "paragraphes": [
+      {
+       "fr": "Les règles publiques du Centre le disent : il étudie un message à la fois, et « ceux qui arrivent pendant ses travaux sont reçus et annoncés, mais jamais débattus ». Les contacts nº 2 et nº 3 sont arrivés pendant qu'il délibérait sur le nº 1. Ils ont eu la une ; ils n'auront pas de réponse.",
+       "en": "The Centre's public rules say so: it studies one message at a time, and those that arrive while it is in session “are received and announced, but never debated”. Contacts No. 2 and No. 3 arrived while it was deliberating on No. 1. They got the front page; they will not get an answer."
+      },
+      {
+       "fr": "Le nº 2 demandait pourtant : « salut ami vous pays foi Créateur question ». La question la plus vertigineuse de l'ère est arrivée un soir où le Centre était en réunion. Elle a fait la une, puis elle a été classée.",
+       "en": "And yet No. 2 asked: “hello friend you country faith Creator question”. The most dizzying question of the era arrived on an evening when the Centre was in a meeting. It made the front page, and was then filed."
+      },
+      {
+       "fr": "Depuis le 9 décembre au soir, le fichier de contrôle public du site indique que l'écoute est suspendue : les messages envoyés depuis n'ont pas été lus. Le soir de la réponse, aucun nouveau contact ne pouvait donc lui prendre la une. Le Centre a posé sa question ; pour entendre la suite, il faudra rallumer l'antenne.",
+       "en": "Since the evening of 9 December, the site's public control file has listening switched off: messages sent since then have not been read. On the evening of the reply, then, no new contact could take its front page. The Centre has asked its question; to hear what comes next, someone will have to switch the antenna back on."
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "Ce que l'on ne sait pas",
+      "en": "What we do not know"
+     },
+     "paragraphes": [
+      {
+       "fr": "Nous ne savons pas qui a écrit. Le pays garde les mots, pas les signatures, et nous ne citons personne. Nous ne savons pas si les trois messages viennent d'une seule plume ou de trois.",
+       "en": "We do not know who wrote. The country keeps the words, not the signatures, and we name nobody. We do not know whether the three messages come from one pen or three."
+      },
+      {
+       "fr": "Nous ne savons pas non plus de qui parle le « nous » du premier message : de son auteur, du pays, ou des deux. Le Centre a répondu « nous » à son tour. L'ambiguïté est désormais partagée, ce qui est un début de diplomatie.",
+       "en": "Nor do we know who the “we” of the first message refers to: its author, the country, or both. The Centre answered “we” in turn. The ambiguity is now shared, which is how diplomacy usually starts."
+      },
+      {
+       "fr": "Enfin, « hika soupou wana » se termine par une question. Laquelle ? La règle ne le dit pas : elle ajoute « question » dès que le pays a le mot. Le Centre ne sait pas ce qu'il demande, et il le demande quand même. Comme beaucoup de comités.",
+       "en": "Finally, “hika soupou wana” ends with a question. Which one? The rule does not say: it adds “question” whenever the country has the word. The Centre does not know what it is asking, and asks anyway. Like many committees."
+      }
+     ]
+    }
+   ],
+   "verdict": {
+    "fr": "Le premier contact de Microcontrôland a fait trois fois la une, faute d'un second titre, et n'a été étudié qu'une fois, faute d'un second Centre. Sa réponse, « nous, joie, question », n'est pas une pensée : c'est une règle qui a recopié le seul mot utilisable du message, constaté que le pays allait bien et ajouté un point d'interrogation. Elle est exacte, polie et un peu vague. L'Ambassade peut garder ses deux lettres de félicitations : le verdict ne tranche pas.",
+    "en": "Microcontrôland's first contact made the front page three times, for want of a second headline, and was studied once, for want of a second Centre. Its reply, “we, joy, question”, is not a thought: it is a rule that copied the one usable word in the message, noted that the country was in good spirits, and added a question mark. It is accurate, polite and slightly vague. The Embassy may keep both its letters of congratulations: the verdict does not decide between them."
+   },
+   "sources": [
+    {
+     "fr": "Édition n° 59 (6 décembre 2026) : âge de la Curiosité, signal émis",
+     "en": "Issue no. 59 (6 December 2026): age of Curiosity, signal sent",
+     "url": "https://www.microcontroland.org/texte/59.html"
+    },
+    {
+     "fr": "Édition n° 60 (7 décembre) : « Nous ne sommes pas seuls », contact nº 1",
+     "en": "Issue no. 60 (7 December): “We are not alone”, contact No. 1",
+     "url": "https://www.microcontroland.org/texte/60.html"
+    },
+    {
+     "fr": "Édition n° 61 (8 décembre) : même titre, contact nº 2 ; Niwata réélu en brève",
+     "en": "Issue no. 61 (8 December): same headline, contact No. 2; Niwata re-elected in a brief",
+     "url": "https://www.microcontroland.org/texte/61.html"
+    },
+    {
+     "fr": "Édition n° 62 (9 décembre) : même titre, contact nº 3",
+     "en": "Issue no. 62 (9 December): same headline, contact No. 3",
+     "url": "https://www.microcontroland.org/texte/62.html"
+    },
+    {
+     "fr": "Édition n° 63 (10 décembre) : la réponse du Centre de recherche",
+     "en": "Issue no. 63 (10 December): the Research Centre's reply",
+     "url": "https://www.microcontroland.org/texte/63.html"
+    },
+    {
+     "fr": "Registre public des contacts (messages reçus et réponse)",
+     "en": "Public register of contacts (messages received and reply)",
+     "url": "https://www.microcontroland.org/data/contacts.json"
+    },
+    {
+     "fr": "Le signal de l'ère 1 et sa clé",
+     "en": "The signal of era 1 and its key",
+     "url": "https://www.microcontroland.org/data/signal.json"
+    },
+    {
+     "fr": "Fichier de contrôle du site (écoute suspendue)",
+     "en": "Site control file (listening switched off)",
+     "url": "https://www.microcontroland.org/data/controle.json"
+    },
+    {
+     "fr": "Le Centre de recherche et ses règles (délibération, un message à la fois)",
+     "en": "The Research Centre and its rules (deliberation, one message at a time)",
+     "url": "https://www.microcontroland.org/recherche.html"
+    },
+    {
+     "fr": "Fichiers bruts du 6 au 10 décembre (signal, contacts nº 1 à 3, réponse)",
+     "en": "Raw files for 6 to 10 December (signal, contacts No. 1 to 3, reply)",
+     "url": "https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-10.json"
+    }
+   ],
+   "rectificatifs": []
+  },
+  {
+   "id": "le-dernier-mot-faim",
+   "numero": 8,
+   "evenement": "2026-12-10",
+   "publie": "2026-12-14",
+   "titre": {
+    "fr": "La faim, ou le mot qui arriva après le repas",
+    "en": "Hunger, or the word that turned up after dinner"
+   },
+   "accroche": {
+    "fr": "Le 10 décembre à 8 h, le pays trouve enfin un mot pour « faim » : « wanou ». C'est la dernière des 43 idées connues du pays à recevoir un mot commun, vingt-sept jours après son entrée dans la langue. Pourquoi si tard ? Nous avons suivi le mot dans les six régions, tirage après tirage. Ce n'est pas l'histoire d'un pays qui hésite. C'est celle d'une idée qu'on lui demandait rarement, et de régions qui oubliaient leurs propres trouvailles.",
+    "en": "At 8 am on 10 December, the country finally found a word for “hunger”: “wanou”. It was the last of the country's 43 known ideas to get a common word, twenty-seven days after entering the language. Why so late? We followed the word through the six regions, draw by draw. This is not the story of a country making up its mind. It is the story of an idea it was rarely asked about, and of regions that kept forgetting their own inventions."
+   },
+   "sections": [
+    {
+     "titre": {
+      "fr": "Ce que le journal a raconté",
+      "en": "What the paper reported"
+     },
+     "paragraphes": [
+      {
+       "fr": "Édition n° 63, 10 décembre, rubrique Langue : « Le pays a un mot pour « faim » : wanou. Cinq régions au moins disent désormais la même chose. La langue commune compte 43 mots. » Ailleurs dans l'édition, la rédaction précise : « 43 mots partagés par les six régions, ou presque. » Le « ou presque » a un nom : le Port.",
+       "en": "Issue no. 63, 10 December, Language column: “The country has a word for “hunger”: wanou. At least five regions now say the same thing, which is a first in many fields. The common language has 43 words.” Elsewhere in the issue, the paper adds: “43 words shared by all six regions, or nearly.” The “or nearly” has a name: the Harbour."
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "Comment naît un mot commun",
+      "en": "How a common word is born"
+     },
+     "paragraphes": [
+      {
+       "fr": "Chaque région a son propre lexique ; la passerelle n'en garde aucun. Chaque heure, elle tire au sort une idée parmi celles que le pays a déjà vécues, et chaque région dit son mot. Une région, tirée au sort elle aussi, devient l'oratrice : son mot est diffusé à toutes, avec le nombre de régions qui disaient déjà comme elle. Les autres l'adoptent plus ou moins volontiers, d'autant plus que le mot est répandu. Et une oratrice que personne ne comprend voit son propre mot s'affaiblir.",
+       "en": "Each region has its own lexicon; the gateway keeps none. Every hour it draws one idea at random from those the country has already lived through, and each region says its word. One region, also drawn at random, becomes the speaker: its word is broadcast to all, along with the number of regions that already said the same. The others adopt it more or less readily, the more so as the word is widespread. And a speaker nobody understands sees its own word weaken."
+      },
+      {
+       "fr": "Un mot devient commun quand au moins cinq régions sur six disent la même chose au moment où l'on compte. Or on ne compte une idée que l'heure où elle est tirée. Le « mot national » n'est que ce relevé : le mot le plus répandu au dernier dépouillement.",
+       "en": "A word becomes common when at least five regions out of six say the same thing at the moment of counting. And an idea is only counted in the hour it is drawn. The “national word” is nothing more than that tally: the most widespread word at the last count."
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "Vingt-sept jours, tirage par tirage",
+      "en": "Twenty-seven days, draw by draw"
+     },
+     "liste": [
+      {
+       "fr": "13 novembre au matin, troisième jour de la sécheresse : selon notre calcul, la production des six régions passe pour la première fois sous 70 % de leur objectif. Le pays vit sa première faim, et l'idée entre dans la langue.",
+       "en": "Morning of 13 November, third day of the drought: by our calculation, the six regions' output falls below 70% of their target for the first time. The country experiences its first hunger, and the idea enters the language."
+      },
+      {
+       "fr": "13 novembre, 11 h, premier tirage : six régions, six mots. « wanou » (Mines), « pasaï » (Champs), « saïti » (Raffineries), « poukaï » (Barrage), « kaïtou » (Port), « soukaï » (Ville). Région oratrice : les Mines, qui disent « wanou », seules.",
+       "en": "13 November, 11 am, first draw: six regions, six words. “wanou” (Mines), “pasaï” (Fields), “saïti” (Refineries), “poukaï” (Dam), “kaïtou” (Harbour), “soukaï” (City). Speaker: the Mines, saying “wanou”, alone."
+      },
+      {
+       "fr": "14 novembre, 6 h : le Port et la Ville disent maintenant « wanou ». Les Mines, elles, disent « pini ». Région oratrice : les Champs, « pasaï », seuls.",
+       "en": "14 November, 6 am: the Harbour and the City now say “wanou”. The Mines now say “pini”. Speaker: the Fields, “pasaï”, alone."
+      },
+      {
+       "fr": "14 novembre, 20 h : les Mines et la Ville sont passées à « pasaï ». Les Champs, qui l'avaient lancé, disent désormais « kaïsou ». Région oratrice : les Mines, « pasaï », avec une alliée.",
+       "en": "14 November, 8 pm: the Mines and the City have switched to “pasaï”. The Fields, who launched it, now say “kaïsou”. Speaker: the Mines, “pasaï”, with one ally."
+      },
+      {
+       "fr": "15 novembre, 14 h : le Barrage passe à « pasaï », trois régions. Région oratrice : le Barrage, « pasaï », avec deux alliées. Puis plus rien pendant neuf jours : l'idée n'est pas tirée une seule fois.",
+       "en": "15 November, 2 pm: the Dam switches to “pasaï”, three regions. Speaker: the Dam, “pasaï”, with two allies. Then nothing for nine days: the idea is not drawn once."
+      },
+      {
+       "fr": "24 novembre, 2 h : le Port dit maintenant « ninou ». Région oratrice : les Raffineries, « saïti », seules.",
+       "en": "24 November, 2 am: the Harbour now says “ninou”. Speaker: the Refineries, “saïti”, alone."
+      },
+      {
+       "fr": "29 novembre, 20 h : les Raffineries disent « pouhaï ». Région oratrice : le Port, « ninou », seul.",
+       "en": "29 November, 8 pm: the Refineries say “pouhaï”. Speaker: the Harbour, “ninou”, alone."
+      },
+      {
+       "fr": "1er décembre, 4 h : les Mines et les Raffineries disent « ninou » ; le Port est revenu à « wanou ». Région oratrice : les Champs, « kaïsou », seuls.",
+       "en": "1 December, 4 am: the Mines and the Refineries say “ninou”; the Harbour is back to “wanou”. Speaker: the Fields, “kaïsou”, alone."
+      },
+      {
+       "fr": "2 décembre, 15 h : les Raffineries et la Ville disent « kaïsou », les Champs « nisa ». Avec deux voix, « kaïsou » devient le mot national de la faim. Région oratrice : le Port, « wanou », seul.",
+       "en": "2 December, 3 pm: the Refineries and the City say “kaïsou”, the Fields “nisa”. With two voices, “kaïsou” becomes the national word for hunger. Speaker: the Harbour, “wanou”, alone."
+      },
+      {
+       "fr": "6 décembre, 16 h : les Mines, les Champs, le Barrage et la Ville disent « wanou », quatre régions, une de moins qu'il n'en faut. Le Port dit « nibaï ». Région oratrice : la Ville, « wanou », avec trois alliées.",
+       "en": "6 December, 4 pm: the Mines, the Fields, the Dam and the City say “wanou”: four regions, one short. The Harbour says “nibaï”. Speaker: the City, “wanou”, with three allies."
+      },
+      {
+       "fr": "10 décembre, 8 h : les Raffineries ont suivi, cinq régions disent « wanou ». Le mot est commun. Région oratrice ce matin-là : le Port, « nibaï », seul.",
+       "en": "10 December, 8 am: the Refineries have followed; five regions say “wanou”. The word is common. Speaker that morning: the Harbour, “nibaï”, alone."
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "La malédiction de l'oratrice solitaire",
+      "en": "The curse of the lonely speaker"
+     },
+     "paragraphes": [
+      {
+       "fr": "Sept fois, l'oratrice était seule à dire son mot. Les six premières fois, au tirage suivant, elle l'avait abandonné : les Mines ont lâché « wanou », les Champs « pasaï » puis « kaïsou », les Raffineries « saïti », le Port « ninou » puis « wanou ». La septième, le Port le 10 au matin, attend le prochain tirage. Les trois fois où l'oratrice avait au moins une alliée, elle a gardé son mot.",
+       "en": "Seven times, the speaker was alone with its word. The first six times, by the next draw, it had dropped it: the Mines gave up “wanou”, the Fields “pasaï” and later “kaïsou”, the Refineries “saïti”, the Harbour “ninou” and later “wanou”. The seventh, the Harbour on the morning of the 10th, awaits the next draw. The three times the speaker had at least one ally, it kept its word."
+      },
+      {
+       "fr": "Les règles l'annoncent : parler sans être comprise affaiblit le mot. Mais pendant que l'oratrice oublie, ses auditrices retiennent. Le 2 décembre, le Port dit « wanou » devant cinq régions qui disent autre chose. Quatre l'adoptent d'un coup, ce que les règles d'adoption rendent rare : environ une chance sur trente, selon notre calcul. Le Port, lui, passe à « nibaï ». Le mot a gagné, son porte-parole a déserté : le Port est aujourd'hui la seule région qui ne dit pas « wanou ».",
+       "en": "The rules say as much: speaking without being understood weakens the word. But while the speaker forgets, its listeners remember. On 2 December the Harbour said “wanou” to five regions that all said something else. Four adopted it at once, which the adoption rules make rare: about one chance in thirty, by our calculation. The Harbour itself moved on to “nibaï”. The word won and its spokesman defected: the Harbour is now the only region that does not say “wanou”."
+      },
+      {
+       "fr": "En politique, on appelle cela lancer une idée et laisser les autres s'en attribuer le mérite. Le Port, lui, n'a même pas gardé l'idée.",
+       "en": "In politics this is called floating an idea and letting others take the credit. The Harbour did not even keep the idea."
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "Quand la faim se disait « colère »",
+      "en": "When hunger was called “anger”"
+     },
+     "paragraphes": [
+      {
+       "fr": "Le 14 novembre au soir, les Champs se mettent à dire « kaïsou » pour la faim. Or « kaïsou » est, depuis le 13 octobre, le mot commun du pays pour la colère, et les Champs le disent aussi pour la colère. Pendant plus de deux semaines, aux Champs, la région du blé, avoir faim et être en colère se sont dit de la même façon. Le 2 décembre, la Ville et les Raffineries s'y mettent, et « kaïsou » devient pour quatre jours le mot national de la faim.",
+       "en": "On the evening of 14 November, the Fields began saying “kaïsou” for hunger. Now, “kaïsou” has been the country's common word for anger since 13 October, and the Fields say it for anger too. For more than a fortnight, in the Fields, of all places, where the wheat grows, being hungry and being angry were the same word. On 2 December the City and the Refineries joined in, and for four days “kaïsou” was the national word for hunger."
+      },
+      {
+       "fr": "Ventre affamé n'a point d'oreilles. Il a une bouche, et aux Champs elle disait « kaïsou ».",
+       "en": "A hungry man is an angry man, says the proverb. In the Fields, for a fortnight, he was also the same word."
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "Peu demandé, et jamais au bon moment",
+      "en": "Rarely asked, and never at the right time"
+     },
+     "paragraphes": [
+      {
+       "fr": "Avec une quarantaine d'idées dans la langue et une idée tirée par heure, chaque idée revient en moyenne un peu plus d'une fois tous les deux jours. Du 13 novembre au 10 décembre, on pouvait attendre une quinzaine de tirages pour « faim » ; il y en a eu dix, dont aucun entre le 15 et le 24 novembre.",
+       "en": "With some forty ideas in the language and one idea drawn per hour, each idea comes up on average a little more than once every two days. From 13 November to 10 December, “hunger” could have expected about fifteen draws; it got ten, and none between 15 and 24 November."
+      },
+      {
+       "fr": "Or c'est justement là que le pays avait faim. Selon notre calcul, la production des six régions est repassée sous 70 % de l'objectif par intermittence du 16 au 22 novembre, et plus jamais depuis le 22 à 4 h. Du 13 au 22 novembre, on a demandé au pays comment dire « faim » quatre fois, toutes avant le 16. Il a trouvé le mot dix-huit jours après sa dernière heure de faim.",
+       "en": "And that was precisely when the country was hungry. By our calculation, the six regions' output dipped below 70% of target on and off from 16 to 22 November, and never again after 4 am on the 22nd. Between 13 and 22 November, the country was asked how to say “hunger” four times, all before the 16th. It found the word eighteen days after its last hungry hour."
+      },
+      {
+       "fr": "Comme souvent, le mot juste est arrivé quand on n'en avait plus besoin.",
+       "en": "The word arrived, like the bill, once dinner was over."
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "Né le 6, compté le 10",
+      "en": "Born on the 6th, counted on the 10th"
+     },
+     "paragraphes": [
+      {
+       "fr": "Le 6 décembre à 16 h, la Ville est oratrice et dit « wanou » ; trois régions disent déjà comme elle. Les Raffineries l'adoptent : le relevé des lexiques pris juste après l'édition du soir montre cinq régions sur six qui disent « wanou ». Mais on ne compte une idée que l'heure où elle est tirée, et « faim » ne l'a été que le 10 à 8 h, près de quatre jours plus tard. Le mot existait ; personne ne l'avait recompté.",
+       "en": "At 4 pm on 6 December the City is the speaker and says “wanou”; three regions already say the same. The Refineries adopt it: the lexicon snapshot taken just after that evening's issue shows five regions out of six saying “wanou”. But an idea is only counted in the hour it is drawn, and “hunger” was not drawn until 8 am on the 10th, almost four days later. The word existed; nobody had counted it again."
+      },
+      {
+       "fr": "C'est ce même soir du 6 décembre que le pari scellé de la Curiosité annonçait 42 mots communs. Le compteur publié en a affiché 42, exactement : le pari, qui portait sur ce compteur, est gagné. Les lexiques avaient simplement un mot d'avance, qu'aucun compteur ne pouvait voir avant que l'idée soit tirée.",
+       "en": "It was on that same evening of 6 December that the sealed Curiosity wager predicted 42 common words. The published counter showed 42, exactly: the wager, which was about that counter, is won. The lexicons were simply one word ahead, a word no counter could see until the idea was drawn."
+      },
+      {
+       "fr": "Les dictionnaires connaissent ça : un mot entre dans la langue bien avant d'entrer au dictionnaire. Ici, l'écart a été de quatre jours. Ailleurs, on compte en décennies.",
+       "en": "Dictionaries know the feeling: words enter the language long before they enter the dictionary. Here the gap was four days. Elsewhere it is measured in decades."
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "Ce que l'on ne sait pas",
+      "en": "What we do not know"
+     },
+     "paragraphes": [
+      {
+       "fr": "Nous ne savons pas pourquoi le Port est passé de « wanou » à « ninou » le 16 novembre, jour de la révolution, sans que l'idée soit tirée. Le Port n'était pas en révolte : huit rebelles sur vingt au plus. Les règles prévoient une dérive des mots, rare, et les lexiques ne sont publiés qu'une fois par jour : nous voyons le changement, pas l'heure.",
+       "en": "We do not know why the Harbour switched from “wanou” to “ninou” on 16 November, the day of the revolution, without the idea being drawn. The Harbour was not in revolt: eight rebels out of twenty at most. The rules allow a rare drift of words, and the lexicons are published only once a day: we see the change, not the hour."
+      },
+      {
+       "fr": "Nous ne savons pas si « wanou » tiendra. Un mot commun peut perdre des locuteurs et sortir du compte : « boîte » et « non » l'ont déjà fait, avant de revenir.",
+       "en": "We do not know whether “wanou” will hold. A common word can lose speakers and drop out of the count: “box” and “no” have done it before, and come back."
+      },
+      {
+       "fr": "Enfin, « faim » n'est pas le record. « Foi » a mis au moins un mois à trouver son mot commun, le 14 novembre. La foi et l'estomac : deux sujets sur lesquels il a toujours été difficile de mettre tout le monde d'accord.",
+       "en": "Finally, “hunger” is not the record. “Faith” took at least a month to find its common word, on 14 November. Faith and the stomach: two subjects on which it has never been easy to get everyone to agree."
+      }
+     ]
+    }
+   ],
+   "verdict": {
+    "fr": "« Faim » n'a pas été la dernière idée nommée parce que le pays hésitait, mais parce qu'on la lui demandait rarement, et jamais au bon moment. Chaque fois qu'une région lançait seule un mot, elle l'oubliait, pendant que d'autres le gardaient. « Wanou » est passé des Mines au Port, puis du Port à quatre régions d'un coup, et il est devenu commun quand le pays n'avait plus faim depuis dix-huit jours. Il ne manque que le Port, celui qui l'avait relancé.",
+    "en": "“Hunger” was not the last idea to be named because the country hesitated, but because it was rarely asked, and never at the right time. Every time a region launched a word alone, it forgot it, while others kept it. “Wanou” passed from the Mines to the Harbour, then from the Harbour to four regions at once, and became common when the country had not been hungry for eighteen days. Only the Harbour is missing: the very region that brought it back."
+   },
+   "sources": [
+    {
+     "fr": "Édition n° 63 (10 décembre 2026) : « Le pays a un mot pour « faim » : wanou »",
+     "en": "Issue no. 63 (10 December 2026): “The country has a word for “hunger”: wanou”",
+     "url": "https://www.microcontroland.org/texte/63.html"
+    },
+    {
+     "fr": "Fichier brut du 13 novembre (sécheresse, premier tirage de « faim »)",
+     "en": "Raw file for 13 November (drought, first draw of “hunger”)",
+     "url": "https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-11-13.json"
+    },
+    {
+     "fr": "Fichiers bruts des 14 et 15 novembre (« pasaï » à trois régions)",
+     "en": "Raw files for 14 and 15 November (“pasaï” in three regions)",
+     "url": "https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-11-15.json"
+    },
+    {
+     "fr": "Fichier brut du 22 novembre (dernière heure sous 70 % de l'objectif)",
+     "en": "Raw file for 22 November (last hour below 70% of target)",
+     "url": "https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-11-22.json"
+    },
+    {
+     "fr": "Fichier brut du 2 décembre (« kaïsou » mot national de la faim, le Port dit « wanou »)",
+     "en": "Raw file for 2 December (“kaïsou” national word for hunger, the Harbour says “wanou”)",
+     "url": "https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-02.json"
+    },
+    {
+     "fr": "Fichiers bruts du 6 et du 7 décembre (la Ville oratrice, lexiques du soir)",
+     "en": "Raw files for 6 and 7 December (the City speaks, evening lexicons)",
+     "url": "https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-07.json"
+    },
+    {
+     "fr": "Fichier brut du 10 décembre (naissance de « wanou » à 8 h)",
+     "en": "Raw file for 10 December (“wanou” born at 8 am)",
+     "url": "https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-10.json"
+    },
+    {
+     "fr": "Le pari scellé de la Curiosité (Zenodo)",
+     "en": "The sealed Curiosity wager (Zenodo)",
+     "url": "https://doi.org/10.5281/zenodo.24584273"
+    },
+    {
+     "fr": "Les règles du monde : la langue",
+     "en": "The rules of the world: language",
+     "url": "https://www.microcontroland.org/regles.html"
+    }
+   ],
+   "rectificatifs": []
   }
  ]
 }
