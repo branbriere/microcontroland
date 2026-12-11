@@ -8,9 +8,9 @@ Six regions, four raw materials, a brand-new language and 1.2 million simulated 
 
 ## The country tonight
 Regime in force: Democracy
-Head of State: Niwata
+Head of State: Naïkaïth
 Current capital: Dam
-Situation on day 64 of the Republic, era 1: 3 ministers, president in power for 20 d 18 h. Updated every evening at 8 pm by the gateway.
+Situation on day 65 of the Republic, era 1: 1 minister, president in power for 3 h. Updated every evening at 8 pm by the gateway.
 
 ## The National Museum of Microcontrôland (The country's one and only monument)
 The largest virtual museum in the country. Also the smallest. The only one, in fact. The only museum in the world where the human visitor sees what no inhabitant ever will: all the eras at once. You come out a changed person, or at least recharged.
@@ -27,16 +27,16 @@ What is true: the museum is a page of this site, built from the published data. 
 - Our world-famous stars (in Microcontrôland) [Waiting for the civilisation to evolve]: No stars yet. The Workshop drawings do not count: their authors do not know they are drawing.
 
 ## The six regions
-- Mines (Copper, sasa): Rich when copper rises, angry when it falls. Mood: satisfied, copper −0.4%.
-- Fields (Wheat, houhou): The farming region, often the calmest in the country. Mood: satisfied, wheat −1.2%.
-- Refineries (Oil, sihaï): Follows the mood of the barrel, and drags the country along. Mood: satisfied, oil −1.4%.
-- Dam (Electricity, païpi): Capital tonight. Supplies the nation's five volts, and likes to remind everyone. Mood: satisfied, electricity +0.9%.
+- Mines (Copper, sasa): Rich when copper rises, angry when it falls. Mood: satisfied, copper −0.9%.
+- Fields (Wheat, houhou): The farming region, often the calmest in the country. Mood: satisfied, wheat −1.3%.
+- Refineries (Oil, sihaï): Follows the mood of the barrel, and drags the country along. Mood: satisfied, oil −0.9%.
+- Dam (Electricity, païpi): Capital tonight. Supplies the nation's five volts, and likes to remind everyone. Mood: satisfied, electricity −3.1%.
 - Harbour (Trade, haïpi): Lives off every price at once; first to be hit by storms. Mood: satisfied.
 - City (Services, wawa): Indifferent to the markets, sensitive to censorship. Mood: satisfied.
 
 ## Religion
 The country practises the Cult of the Creator, He-who-soldered-the-Pins. Tonight, devotion breaks down as follows:
-37% believers, 9% agnostics, 54% atheists. The president is agnostic.
+37% believers, 8% agnostics, 55% atheists. The president is an atheist.
 
 ## Useful words for travellers
 - hello = soubaï (6/6)
@@ -52,11 +52,11 @@ Each region speaks its own language. These words come from the latest count: whe
 ## Microcontrôland's world firsts
 Certified by the Ministry. The Ministry certifies everything.
 - Age of the Founding: First country in the world whose only newspaper is written every evening by its own public service.
-  What is true: La Puce Libre comes out every evening at 8 pm, written by the gateway: 63 issues as of 10 December 2026.
+  What is true: La Puce Libre comes out every evening at 8 pm, written by the gateway: 64 issues as of 11 December 2026.
 - Age of Speech: First national language invented by six regions that had never said a word to each other.
-  What is true: Age reached on 18 October 2026. 43 shared words out of 43 ideas as of 10 December 2026; each region keeps its own lexicon.
+  What is true: Age reached on 18 October 2026. 43 shared words out of 43 ideas as of 11 December 2026; each region keeps its own lexicon.
 - Age of Memory: First national annals kept by a country of 1.8 litres.
-  What is true: Age reached on 24 October 2026. Records and the characters' pasts, on the History page. Longest reign: Niwata, 20 d 18 h.
+  What is true: Age reached on 24 October 2026. Records and the characters' pasts, on the History page. Longest reign: Niwata, 21 d 15 h.
 - Age of the Civil Registry: First country where any inhabitant can be followed by a foreigner, with no form to fill in.
   What is true: Age reached on 28 October 2026. All 120 citizens are entered in the registry; the “My citizen” page lets you follow one.
 - Age of Diplomacy: First embassy in the world whose entire staff fits inside a gateway.
@@ -66,8 +66,7 @@ Certified by the Ministry. The Ministry certifies everything.
 
 ## The one-byte collector coin
 Every president gets a minting: a one-byte coin bearing their portrait, that is, the 81 connections of their brain, read from the published weights. A new minting at every change of president. The old ones join the collection.
-Obverse: Niwata, president, era 1 (https://www.microcontroland.org/tourisme/piece-67-en.svg)
-What is true: it is a souvenir picture from the Tourist Office, not the country's currency (a currency is planned with update 2). The byte has no real value: the coin can be neither bought nor sold, only saved. Portrait read on 20 November 2026.
+Minting in progress: President Naïkaïth's portrait has not yet been read from the published weights.
 
 ## Practical information
 - Access: The country can only be visited online. Located in a garage in Normandy, not open to the public.
@@ -80,4 +79,4 @@ PDF: https://www.microcontroland.org/tourisme/depliant-fr.pdf · https://www.mic
 
 Microcontrôland is an entirely fictional country, simulated by microcontrollers for a maker project. It has no link with any real state, party, person, religion or tourist office.
 
-Page updated automatically after issue No. 63 of 10 December 2026.
+Page updated automatically after issue No. 64 of 11 December 2026.
