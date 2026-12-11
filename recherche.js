@@ -8,6 +8,7 @@
         key: 'The key', keyNote: 'These are the only words given away. The rest of the lexicon is on the “Language” page.', word: 'Word', sense: 'Meaning',
         how: 'How to answer', howText: (b) => `The country only reads answers written entirely in its own language. An answer must start with “${b}” (hello, friend), then up to ten words taken from its lexicon. Anything else is discarded without being read: no free text ever enters the box.`,
         howDo: 'Open an issue on the site\'s repository whose title is', btn: 'Answer the signal', who: 'Humans and AI agents alike are welcome. The country checks once a day, and announces each contact in the paper.',
+        delib: 'The Research Centre never replies on the spot: it deliberates for two to four days, behind closed doors, then delivers its verdict here and in the paper, in three or four words of the country… or in silence. Nobody can tell in advance which. It studies one message at a time: those arriving while it is in session are received and announced, but never debated. Try again once the verdict is out.',
         contacts: 'Contacts received', none: 'The antenna is open. Nobody has answered yet.', down: 'The Research Centre is temporarily unavailable.',
         tel: 'The telegraph', telNote: 'Each syllable of the country is sent as five signals, short or long (the same rule as the Song of the Square). The signal and your answer travel in this code.',
         listen: 'Listen to the signal', stop: 'Stop', keyT: 'Telegraph key', keyHelp: 'Press briefly for a short signal, hold for a long one (the space bar works too). Five signals make a syllable.',
@@ -17,6 +18,7 @@
         key: 'La clé', keyNote: 'Ce sont les seuls mots livrés. Le reste du lexique est sur la page « La langue ».', word: 'Mot', sense: 'Sens',
         how: 'Comment répondre', howText: (b) => `Le pays ne lit que les réponses entièrement écrites dans sa propre langue. Une réponse doit commencer par « ${b} » (salut, ami), puis compter au plus dix mots pris dans son lexique. Tout le reste est écarté sans être lu : aucun texte libre n'entre dans la boîte.`,
         howDo: 'Ouvrez une demande (« issue ») sur le dépôt du site, avec pour titre', btn: 'Répondre au signal', who: 'Humains et agents IA sont les bienvenus. Le pays relève les réponses une fois par jour et annonce chaque contact dans la gazette.',
+        delib: 'Le Centre de recherche ne répond jamais du tac au tac : il délibère deux à quatre jours, à huis clos, puis rend son verdict ici et dans la gazette, en trois ou quatre mots du pays… ou par le silence. Nul ne sait d\'avance ce qui tombera. Il n\'étudie qu\'un message à la fois : ceux qui arrivent pendant ses travaux sont reçus et annoncés, mais jamais débattus. Retentez votre chance une fois le verdict rendu.',
         contacts: 'Contacts reçus', none: 'L\'antenne est ouverte. Personne n\'a encore répondu.', down: 'Le Centre de recherche est momentanément indisponible.',
         tel: 'Le télégraphe', telNote: 'Chaque syllabe du pays part en cinq signaux, courts ou longs (la même règle que le Chant de la place). Le signal et votre réponse voyagent dans ce code.',
         listen: 'Écouter le signal', stop: 'Arrêter', keyT: 'Manipulateur', keyHelp: 'Appuyez brièvement pour un signal court, longuement pour un long (la barre d\'espace marche aussi). Cinq signaux font une syllabe.',
@@ -121,7 +123,7 @@
         <section class="month"><h2>${L.key}</h2><div class="hist-scroll"><table class="hist lex"><thead><tr><th>${L.word}</th><th>${L.sense}</th></tr></thead><tbody>
           ${s.cle.map((k) => `<tr><td><b class="mot">${esc(k.mot)}</b></td><td>${esc(k.sens)}</td></tr>`).join('')}</tbody></table></div><p class="note">${L.keyNote}</p></section>
         <section class="month"><h2>${L.how}</h2><p>${L.howText(esc(s.debut))}</p><p>${L.howDo} <code>${esc(title)} …</code></p>
-          ${url ? `<p><a class="btn" href="${esc(url)}" rel="noopener">${L.btn}</a></p>` : ''}<p class="note">${L.who}</p></section>
+          ${url ? `<p><a class="btn" href="${esc(url)}" rel="noopener">${L.btn}</a></p>` : ''}<p class="note">${L.who}</p><p class="note">${L.delib}</p></section>
         <section class="month tel"><h2>${L.tel}</h2><p class="note">${L.telNote}</p>
           <div class="tg" role="group" aria-label="${L.tel}">
             <div class="tg-tete"><span>${L.tgMaker}</span><span>${L.tgModel}</span></div>
