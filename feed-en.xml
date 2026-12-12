@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Breaking — Revolt! President Naïkaïth toppled by 58 rebel brains (580k inhabitants)</title>
+    <link>https://branbriere.github.io/microcontroland/en/</link>
+    <description>Revolt! President Naïkaïth toppled by 58 rebel brains (580k inhabitants)</description>
+    <pubDate>Sat, 12 Dec 2026 21:00:01 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-depeche-1-1561</guid>
+  </item>
+  <item>
     <title>Day 65 — Microcontrôland slides into fragile democracy</title>
     <link>https://branbriere.github.io/microcontroland/en/#jour-65</link>
     <description>Under President Naïkaïth, the country leaves “Democracy”. The situation remains unstable. This is described as stable.</description>
@@ -102,13 +109,6 @@
     <description>When four citizens in ten in a region, underpaid and cross, want to stop work for six hours running, a strike breaks out. Strikers do no sums and receive nothing. Three regions at once is a general strike. The palace has prepared a statement for each case.</description>
     <pubDate>Thu, 03 Dec 2026 19:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-jour-56</guid>
-  </item>
-  <item>
-    <title>Day 55 — The regions may now trade in bytes. They have been told to understand one another first</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-55</link>
-    <description>Part of what each region produces will now be traded with the others, starting with the regions it understands best. To trade, one must first be able to talk. Each byte now has a rate against the others. The rates have opinions.</description>
-    <pubDate>Wed, 02 Dec 2026 19:00:01 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-55</guid>
   </item>
 </channel>
 </rss>

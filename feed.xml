@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Dernière minute — Révolte ! Le président Naïkaïth est renversé par 58 cerveaux rebelles (580 k hab)</title>
+    <link>https://branbriere.github.io/microcontroland/</link>
+    <description>Révolte ! Le président Naïkaïth est renversé par 58 cerveaux rebelles (580 k hab)</description>
+    <pubDate>Sat, 12 Dec 2026 21:00:01 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-depeche-1-1561</guid>
+  </item>
+  <item>
     <title>Jour 65 — Microcontrôland bascule en démocratie fragile</title>
     <link>https://branbriere.github.io/microcontroland/#jour-65</link>
     <description>Sous le président Naïkaïth, le pays quitte le régime « Démocratie ». La situation reste instable.</description>
@@ -102,13 +109,6 @@
     <description>Quand quatre citoyens sur dix d'une région, mal payés et fâchés, veulent cesser le travail six heures durant, la grève éclate : les grévistes ne calculent plus et ne touchent rien. Trois régions à la fois : grève générale.</description>
     <pubDate>Thu, 03 Dec 2026 19:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-jour-56</guid>
-  </item>
-  <item>
-    <title>Jour 55 — Les régions peuvent désormais commercer en octets</title>
-    <link>https://branbriere.github.io/microcontroland/#jour-55</link>
-    <description>Une partie de ce que produit chaque région s'échange désormais avec les autres, d'abord avec celles qu'elle comprend le mieux : pour commercer, il faut se parler. Chaque octet a son cours face aux autres.</description>
-    <pubDate>Wed, 02 Dec 2026 19:00:01 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-jour-55</guid>
   </item>
 </channel>
 </rss>
