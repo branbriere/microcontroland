@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Day 65 — Microcontrôland slides into fragile democracy</title>
+    <link>https://branbriere.github.io/microcontroland/en/#jour-65</link>
+    <description>Under President Naïkaïth, the country leaves “Democracy”. The situation remains unstable. This is described as stable.</description>
+    <pubDate>Sat, 12 Dec 2026 19:00:03 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-jour-65</guid>
+  </item>
+  <item>
     <title>Day 64 — Naïkaïth elected president with 42% of the vote</title>
     <link>https://branbriere.github.io/microcontroland/en/#jour-64</link>
     <description>The new president comes from the Dam region, which becomes the capital. The outgoing president, Niwata, has been defeated, and has noticed.</description>
@@ -102,13 +109,6 @@
     <description>Part of what each region produces will now be traded with the others, starting with the regions it understands best. To trade, one must first be able to talk. Each byte now has a rate against the others. The rates have opinions.</description>
     <pubDate>Wed, 02 Dec 2026 19:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-jour-55</guid>
-  </item>
-  <item>
-    <title>Day 54 — Jobs will now follow commodity prices. So will the jobless</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-54</link>
-    <description>A region whose commodity falls will offer fewer jobs. Those left without one mint nothing and receive half a share. The City, which lives on services, keeps its jobs. The Port follows every price at once, and worries accordingly.</description>
-    <pubDate>Tue, 01 Dec 2026 19:00:02 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-54</guid>
   </item>
 </channel>
 </rss>

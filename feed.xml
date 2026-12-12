@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Jour 65 — Microcontrôland bascule en démocratie fragile</title>
+    <link>https://branbriere.github.io/microcontroland/#jour-65</link>
+    <description>Sous le président Naïkaïth, le pays quitte le régime « Démocratie ». La situation reste instable.</description>
+    <pubDate>Sat, 12 Dec 2026 19:00:03 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-jour-65</guid>
+  </item>
+  <item>
     <title>Jour 64 — Naïkaïth élu président avec 42 % des voix</title>
     <link>https://branbriere.github.io/microcontroland/#jour-64</link>
     <description>Le nouveau président vient de la région Barrage, qui devient la capitale. Le sortant, Niwata, est battu.</description>
@@ -102,13 +109,6 @@
     <description>Une partie de ce que produit chaque région s'échange désormais avec les autres, d'abord avec celles qu'elle comprend le mieux : pour commercer, il faut se parler. Chaque octet a son cours face aux autres.</description>
     <pubDate>Wed, 02 Dec 2026 19:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-jour-55</guid>
-  </item>
-  <item>
-    <title>Jour 54 — Le nombre de postes suivra désormais le cours des matières</title>
-    <link>https://branbriere.github.io/microcontroland/#jour-54</link>
-    <description>Une région dont la matière chute offre moins de postes ; ceux qui n'en trouvent pas ne frappent rien et touchent une demi-part. La Ville, qui vit des services, garde ses postes ; le Port suit l'ensemble des cours.</description>
-    <pubDate>Tue, 01 Dec 2026 19:00:02 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-jour-54</guid>
   </item>
 </channel>
 </rss>
