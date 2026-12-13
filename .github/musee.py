@@ -59,7 +59,7 @@ import sys
 from datetime import date, timedelta
 from pathlib import Path
 
-VERSION = "1.4.0"
+VERSION = "1.4.1"
 MEMOIRE = 2          # index de l'âge de la Mémoire dans ages.etapes : âge d'ouverture d'une aile (Bran, 28 oct. 2026)
 BASE = "https://www.microcontroland.org/"
 DONNEES = "https://donnees.microcontroland.org/"
@@ -100,7 +100,7 @@ T = {
                  "Each work is also on the level of its art, which keeps them all; when the month is over, only the levels keep them.",
         "nouv_art": "{a} · since {d} · level −{v} · {k} work(s) this month",
         "nouv_dessin": "Artist of the evening: Citizen No. {id} ({r})", "nouv_sculpture": "Sculptor of the evening: Citizen No. {id} ({r})",
-        "nouv_chant": "The song of the square: {u} hour(s) out of {h} in unison, {f} beats", "nouv_glyphe": "Word of the evening “{m}” ({s})",
+        "nouv_chant": "The song of the square: {u} out of {h} in unison, {f} beats", "nouv_glyphe": "Word of the evening “{m}” ({s})",
         "hall": "Entrance hall", "hall_txt": "Welcome to the National Museum of Microcontrôland. Everything shown here is computed from the published data.",
         "seul": "Visitor, you are the only one who can walk through every era. The Waïnas only ever see their own.",
         "compte": "{a} wing(s), {s} room(s), {o} work(s), rebuilt after issue no. {n} of {d}.",
@@ -134,7 +134,7 @@ T = {
                   "with no link to him or endorsement from him.",
         "chant_titre": "The song of the square · {k} evening(s)", "chant_txt": "Every evening each region writes words; each syllable becomes 5 beats, strike or silence (rule C1). "
                   "In the 3D tour, six drums, one per region, play the last evening's song in your browser, with no sound file.",
-        "chant_soir": "{d} · issue no. {n} · {u} hour(s) out of {h} in unison · {f} beats · most struck word “{m}”",
+        "chant_soir": "{d} · issue no. {n} · {u} out of {h} in unison · {f} beats · most struck word “{m}”",
         "cerveau": "Level −5 · The brain planetarium", "cerveau_txt": "A dark room where you walk through the citizen brain of President {nom}, grown to the size of a room: "
                   "9 inputs, 6 hidden neurons, 3 outputs, its 81 published weights. Three buttons change how it works: propagation, backpropagation, reward. "
                   "Nothing done in the room ever touches the real country.",
@@ -151,7 +151,7 @@ T = {
                  "Chaque œuvre est aussi à l'étage de son art, qui les garde toutes ; le mois fini, seuls les étages les gardent.",
         "nouv_art": "{a} · depuis le {d} · niveau −{v} · {k} œuvre(s) ce mois-ci",
         "nouv_dessin": "Artiste du soir : citoyen n° {id} ({r})", "nouv_sculpture": "Sculpteur du soir : citoyen n° {id} ({r})",
-        "nouv_chant": "Le chant de la place : {u} heure(s) sur {h} à l'unisson, {f} frappes", "nouv_glyphe": "Mot du soir « {m} » ({s})",
+        "nouv_chant": "Le chant de la place : {u} sur {h} à l'unisson, {f} frappes", "nouv_glyphe": "Mot du soir « {m} » ({s})",
         "hall": "Hall d'accueil", "hall_txt": "Bienvenue au Musée national de Microcontrôland. Tout ce qui est exposé ici est calculé à partir des données publiées.",
         "seul": "Visiteur, vous êtes le seul à pouvoir parcourir toutes les ères. Les Waïnas ne voient jamais que la leur.",
         "compte": "{a} aile(s), {s} salle(s), {o} œuvre(s), reconstruit après l'édition n° {n} du {d}.",
@@ -185,7 +185,7 @@ T = {
                   "de Geoffrey Hinton, sans aucun lien avec lui ni caution de sa part.",
         "chant_titre": "Le chant de la place · {k} soir(s)", "chant_txt": "Chaque soir, chaque région écrit ses mots ; chaque syllabe devient 5 temps, frappe ou silence (règle C1). "
                   "Dans la visite 3D, six tambours, un par région, jouent le chant du dernier soir dans votre navigateur, sans aucun fichier son.",
-        "chant_soir": "{d} · édition n° {n} · {u} heure(s) sur {h} à l'unisson · {f} frappes · mot le plus frappé « {m} »",
+        "chant_soir": "{d} · édition n° {n} · {u} sur {h} à l'unisson · {f} frappes · mot le plus frappé « {m} »",
         "cerveau": "Niveau −5 · Planétarium du cerveau", "cerveau_txt": "Une salle noire où l'on marche au milieu du cerveau de citoyen du président {nom}, grandi à la taille "
                   "d'une pièce : 9 entrées, 6 neurones cachés, 3 sorties, ses 81 poids publiés. Trois boutons changent sa façon de travailler : propagation, "
                   "rétropropagation, récompense. Rien de ce qu'on y fait ne touche au vrai pays.",
@@ -523,7 +523,7 @@ def salles_chant(entree, ere, ctx):
     jours = [j for j in (ctx.get("chant") or {}).get("jours", []) if j.get("ere") == ere and j.get("partition")]
     if not jours:
         return []
-    cles = ("date", "edition", "jourEre", "regle", "heures", "unisson", "muettes", "frappes", "mot", "mesures", "critique", "partition")
+    cles = ("date", "edition", "jourEre", "regle", "heures", "unisson", "muettes", "frappes", "mot", "mesures", "critique", "partition", "source")
     return [{"id": entree["id"], "type": "chant", "titre": entree["titre"], "lien": entree.get("lien"), "verifier": entree.get("verifier", []),
              "regle": (ctx.get("chant") or {}).get("regle"), "oeuvres": [{k: j.get(k) for k in cles} for j in jours]}]
 
@@ -558,7 +558,7 @@ def reclame_salle(s, H):
                            f"sur {d['heures']} à l'unisson des six régions. Personne ne dirige : chaque frappe vient d'un mot écrit par une région (règle C1)."},
             "en": {"titre": "Soundproofed room: 3 floors of concrete above you, the neighbours no longer complain.",
                    "lignes": ["No conductor has been hired. The square plays very well without one."],
-                   "vrai": f"What is true: {_s(n, 'en', '', 'song')} in this room, one per evening; the last one has {d['unisson']} hour(s) out of {d['heures']} "
+                   "vrai": f"What is true: {_s(n, 'en', '', 'song')} in this room, one per evening; the last one has {_s(d['unisson'] or 0, 'en', '', 'hour')} out of {d['heures']} "
                            "in unison across the six regions. Nobody conducts: every beat comes from a word written by a region (rule C1)."}}
     if s["type"] == "dessins":
         k = len(s["dessins"])
@@ -801,7 +801,7 @@ def nouveautes(courante, ctx):
     if ch and ch["oeuvres"]:
         arts.append({"art": "chant", "depuis": ch["oeuvres"][0]["date"], "niveau": 3,
                      "oeuvres": [{"date": x["date"], "edition": x["edition"], "unisson": x.get("unisson"), "heures": x.get("heures"),
-                                  "frappes": x.get("frappes"), "mot": x.get("mot"), "critique": x.get("critique"),
+                                  "frappes": x.get("frappes"), "mot": x.get("mot"), "critique": x.get("critique"), "source": x.get("source"),
                                   "partition": [[1 if r else 0 for r in h["r"]] for h in x.get("partition", [])]} for x in ch["oeuvres"]]})
     gl = un("glyphes")
     if gl and gl.get("frise"):
@@ -990,7 +990,7 @@ def page(M, latest, lg, G, A):
                     elif a["art"] == "sculpture":
                         fig, leg = "", X["nouv_sculpture"].format(id=o["id"], r=o["region"])
                     else:
-                        fig, leg = "", X["nouv_chant"].format(u=o["unisson"], h=o["heures"], f=o["frappes"])
+                        fig, leg = "", X["nouv_chant"].format(u=_s(o["unisson"] or 0, lg, "heure", "hour"), h=o["heures"], f=o["frappes"])
                     corps.append(f'<figure>{fig}<figcaption>{e(G.date_longue(o["date"], lg))}<br><b>{e(leg)}</b>{crit}</figcaption></figure>')
                 corps.append('</div>')
             corps.append('</section>')
@@ -1067,7 +1067,7 @@ def page(M, latest, lg, G, A):
                     corps.append(f'<p><b>{e(X["chant_titre"].format(k=len(s["oeuvres"])))}.</b> {e(X["chant_txt"])}</p><ul>')
                     for o in reversed(s["oeuvres"]):
                         cr = (o.get("critique") or {}).get(lg) or []
-                        corps.append(f'<li>{e(X["chant_soir"].format(d=G.date_longue(o["date"], lg), n=o["edition"], u=o["unisson"], h=o["heures"], f=o["frappes"], m=o["mot"]))}'
+                        corps.append(f'<li>{e(X["chant_soir"].format(d=G.date_longue(o["date"], lg), n=o["edition"], u=_s(o["unisson"] or 0, lg, "heure", "hour"), h=o["heures"], f=o["frappes"], m=o["mot"]))}'
                                      + (f'<br><i>{e(cr[0])}</i>' if cr else "") + '</li>')
                     corps.append('</ul>')
                 elif s["type"] == "artistes":
