@@ -1,4 +1,4 @@
-// Le générateur quantique (v1.0, 20 novembre 2026) : l'Œil du Centre de recherche et son atelier de chiffres.
+// Le générateur quantique (v1.1, 12 décembre 2026 : OEIL_URL rempli ; v1.0 du 20 novembre 2026) : l'Œil du Centre de recherche et son atelier de chiffres.
 // Deux modes, choisis tout seuls :
 //  · « vacances » (aujourd'hui) : OEIL_URL est vide, ou l'Œil n'a rien envoyé depuis 20 minutes. Le ruban imprime
 //    du hasard ordinaire, tiré par le navigateur du visiteur (crypto.getRandomValues), et la page le dit.
@@ -8,7 +8,7 @@
 //    Copiste = un citoyen sans pouvoir (ni président ni ministre) de data/citoyens.json, choisi par le jour de l'ère.
 // Aucun chiffre de cette page n'entre dans la boîte du pays.
 (function () {
-  const OEIL_URL = '';   // à remplir quand l'Œil enverra ses chiffres (adresse du Worker « oeil »)
+  const OEIL_URL = 'https://www.microcontroland.org/oeil/oeil.json';   // Worker « oeil » (v1.1) ; sans bloc frais, la page reste en « vacances »
   const FRAIS_MS = 20 * 60 * 1000, PAS_MS = 4000;
   const M = window.MCL || {};
   const en = document.documentElement.lang === 'en';
