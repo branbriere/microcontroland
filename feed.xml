@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Jour 66 — La rue renverse le président Naïkaïth</title>
+    <link>https://branbriere.github.io/microcontroland/#jour-66</link>
+    <description>58 cerveaux rebelles, soit 580 k hab, ont fait tomber le pouvoir. Le foyer de la révolte : la région Champs. Une élection est organisée dans la foulée.</description>
+    <pubDate>Sun, 13 Dec 2026 19:00:03 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-jour-66</guid>
+  </item>
+  <item>
     <title>Dernière minute — Élection post-révolution : Sita (Champs) élu avec 78 %</title>
     <link>https://branbriere.github.io/microcontroland/</link>
     <description>Élection post-révolution : Sita (Champs) élu avec 78 %</description>
@@ -102,13 +109,6 @@
     <description>Intentions de vote : Niwata 56 %, Kouwou 22 %, Sousouth 11 %, Sakaïk 11 % ; personne ne cite Pisaï ni Soubaïnath ; parmi les interrogés, 2 comptent s'abstenir. 20 citoyens tirés au sort ont été interrogés à 01 h ; à cette taille, la marge d'erreur approche 23 points.</description>
     <pubDate>Sat, 05 Dec 2026 19:00:02 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-jour-58</guid>
-  </item>
-  <item>
-    <title>Jour 57 — Le blé chute de 4,2 %</title>
-    <link>https://branbriere.github.io/microcontroland/#jour-57</link>
-    <description>La région Champs voit ses revenus fondre et le reste du pays en ressent l'onde de choc.</description>
-    <pubDate>Fri, 04 Dec 2026 19:00:02 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-jour-57</guid>
   </item>
 </channel>
 </rss>
