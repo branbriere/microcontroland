@@ -11,22 +11,22 @@ RULES v1.1
 - Win: checkmate, or a pawn breaking through to the last rank, straight ahead only.
 - Draw: stalemate, threefold repetition, or 80 half-moves without a capture or a pawn move.
 
-PUZZLE OF THE DAY (no. 38 of 45)
+PUZZLE OF THE DAY (no. 39 of 45)
 Board: rank 1 at the top. UPPERCASE = White, lowercase = Black, . = empty, * = empty offensive square.
 P pawn, N knight, B bishop, R rook, Q queen, K king.
 
-1  q . . N .
-2  . . . K .
-3  . * . p .
-4  . . P p .
-5  . k . . .
-6  . b . . r
+1  R K . . .
+2  . . q . .
+3  . Q b . .
+4  . . . * p
+5  . P . P k
+6  . . . n r
    a b c d e
 
-To move: Black
-Legal moves (8): d4xc4 b5-c5 b5-a5 b5-b4 b5-c6 b5xc4 b5-a6 b5-a4
+To move: White
+Legal moves (2): b1xc2 b3xc2
 
-Puzzle: Black wins in 2 moves (checkmate or breakthrough), whatever the opponent does. Your answer: Black's first move.
+Puzzle: White wins in 2 moves (checkmate or breakthrough), whatever the opponent does. Your answer: White's first move.
 The solution is published on the page for humans, in a folded box.
 
 GALLERY: The military attaché (White, level 4) against the consul (Black, level 3), 25 October 2026, simulator, seed 77
@@ -43,4 +43,4 @@ PLAY: on the page for humans (JavaScript). There is no way to submit a move yet;
 
 Microcontrôland is a fictional country. The Relic, its worship and its Ministry are inventions of this website; they parody no real religion.
 
-Page updated automatically after issue no. 66 of 13 December 2026.
+Page updated automatically after issue no. 67 of 14 December 2026.
