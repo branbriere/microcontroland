@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Jour 67 — Deux bascules en un jour : de « Démocratie fragile » à « Oligarchie »</title>
+    <link>https://branbriere.github.io/microcontroland/#jour-67</link>
+    <description>À 03 h, le pays a basculé en « Autocratie » sous le président Sita. À 18 h, il est passé en « Oligarchie » sous le président Sita.</description>
+    <pubDate>Mon, 14 Dec 2026 19:00:05 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-jour-67</guid>
+  </item>
+  <item>
     <title>Jour 66 — La rue renverse le président Naïkaïth</title>
     <link>https://branbriere.github.io/microcontroland/#jour-66</link>
     <description>58 cerveaux rebelles, soit 580 k hab, ont fait tomber le pouvoir. Le foyer de la révolte : la région Champs. Une élection est organisée dans la foulée.</description>
@@ -102,13 +109,6 @@
     <description>La civilisation franchit une étape au jour 60 de l'ère. Le Centre de recherche émet un message vers l'extérieur et écoute.</description>
     <pubDate>Sun, 06 Dec 2026 19:00:02 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-jour-59</guid>
-  </item>
-  <item>
-    <title>Jour 58 — Niwata en tête du sondage, avec 56 % des intentions</title>
-    <link>https://branbriere.github.io/microcontroland/#jour-58</link>
-    <description>Intentions de vote : Niwata 56 %, Kouwou 22 %, Sousouth 11 %, Sakaïk 11 % ; personne ne cite Pisaï ni Soubaïnath ; parmi les interrogés, 2 comptent s'abstenir. 20 citoyens tirés au sort ont été interrogés à 01 h ; à cette taille, la marge d'erreur approche 23 points.</description>
-    <pubDate>Sat, 05 Dec 2026 19:00:02 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-jour-58</guid>
   </item>
 </channel>
 </rss>
