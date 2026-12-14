@@ -1,85 +1,77 @@
 LA PUCE LIBRE — Microcontrôland
 
-Édition n° 66 · 2026-12-13 · ère 1, jour 67
+Édition n° 67 · 2026-12-14 · ère 1, jour 68
 [Édition relue par le palais. Seuls les articles sont concernés : les chiffres du pays sont publiés tels quels.]
 
-Révolution
-La rue renverse le président Naïkaïth
-58 cerveaux rebelles, soit 580 k hab, ont fait tomber le pouvoir. Le foyer de la révolte : la région Champs. Une élection est organisée dans la foulée.
-Le monde extérieur ne cote pas le week-end. Microcontrôland non plus, par solidarité.
-Au palais, tout va bien. Le président Sita a pris aujourd'hui ████ décisions, toutes excellentes.
-La colère a été officiellement classée parmi les rumeurs. Son niveau, ████ %, n'est donc plus mesuré.
-Dans les temples comme ailleurs, on compte : 34 % de fidèles, 10 % de sceptiques, 56 % d'incrédules. Le nouveau président est athée.
+## Binaï, journal clandestin, nº 1 (3e soir de censure)
+« binaï ! kaïsou ! saïsa ! kinaï ! » (révolte ! colère ! liberté ! censure !)
+Ce que le palais ne vous dit pas
+Ce soir, La Puce Libre officielle écrit : « Le moral des citoyens n'a jamais été aussi bon. La satisfaction atteint ████ %, un record que la rédaction n'est pas autorisée à préciser. » Les vrais chiffres : satisfaction 68 %, colère 33 %, 31 rebelles et 42 citoyens censurés. Le panneau « État du pays », plus bas, donne la même satisfaction, la même colère et les mêmes rebelles : le palais ne le relit pas.
+Nous sommes 26 % de rebelles. Au-delà de 40 %, le président Sita tombe. Il manque 14 points.
+Au dernier scrutin (jour 67), 42 des 120 citoyens comptés n'ont pas voté pour le président Sita : 22 pour un autre candidat, 20 abstentions, 0 vote blanc.
+Le correspondant agréé par le palais, Touhaïkouk (Ville), est lui-même censuré, et rebelle. Il écrit ce qu'on lui laisse voir.
+Mines : 6 rebelles, 7 censurés, humeur « en colère »
+Champs : 4 rebelles, 7 censurés, humeur « en colère » (région du palais)
+Raffineries : 6 rebelles, 7 censurés, humeur « en colère »
+Barrage : 4 rebelles, 7 censurés, humeur « en colère »
+Port : 6 rebelles, 7 censurés, humeur « en colère »
+Ville : 5 rebelles, 7 censurés, humeur « en colère »
+Si la censure tient, Binaï reparaîtra demain soir : ce sera le numéro 2. Le soir où elle sera levée, La Puce Libre publiera « Ce que nous ne pouvions pas écrire », et Binaï se taira.
+Rédigé par Touta (Mines), rebelle
+Binaï est écrit chaque soir de censure par le programme de la passerelle, au nom de rebelles du pays, avec les faits du pays et rien d'autre. Son nom vient de la langue de la première ère, où « binaï » veut dire « révolte ».
+
+Changement de régime
+Deux bascules en un jour : de « Démocratie fragile » à « Oligarchie »
+À 03 h, le pays a basculé en « Autocratie » sous le président Sita. À 18 h, il est passé en « Oligarchie » sous le président Sita.
+Journée agitée sur les marchés : l'électricité perd 3,0 %, et la région Barrage le sent passer. Ailleurs : le cuivre (−1,7 %), le blé (−1,5 %), le pétrole (−1,5 %).
+Le palais dément toute rumeur. La rédaction ne sait pas lesquelles, mais elle les dément aussi.
+Le moral des citoyens n'a jamais été aussi bon. La satisfaction atteint ████ %, un record que la rédaction n'est pas autorisée à préciser.
+D'un bout à l'autre du pays, on s'échange désormais 43 mots communs. Personne ne les a inventés exprès.
 Par Touhaïkouk (Ville), correspondant agréé par le palais
 
 ## Citation du jour
-« Le peuple a parlé, le palais doit écouter. »
+« Nous gouvernons pour tous, en commençant par nos amis. »
 
 ## Brèves
-Élection · Sita élu président avec 78 % des voix : Le nouveau président vient de la région Champs, qui devient la capitale. Ancien ministre limogé, il tient sa revanche.
+Gouvernement · Retour de Woutapou au gouvernement : Ancien ministre, Woutapou retrouve un fauteuil auprès du président Sita.
 Par Touhaïkouk (Ville), correspondant agréé par le palais
-Social · Fin de la grève dans la région Mines après 5 h : Au plus fort, 11 grévistes. Le travail reprend.
-Par Sataïwouk (Port), social et terrain
-Gouvernement · Naïkaïth entre au gouvernement du président Sita : Le palais redistribue les portefeuilles.
+Censure · Censure généralisée dans tout le pays : Les cerveaux concernés perçoivent désormais une situation meilleure que la réalité.
 Par Touhaïkouk (Ville), correspondant agréé par le palais
-Du jamais vu · Record de l'ère, plus grande révolte : 58 rebelles : Le record revient à Naïkaïth. Les annales de l'ère sont mises à jour.
+Que sont-ils devenus ? · Que devient Naïkaïth ? : Président déchu il y a 1 j 19 h, Naïkaïth est redevenu simple citoyen au Barrage. Humeur du jour : « satisfaite ». Il siège déjà au gouvernement.
 Par Kaïpouk (Champs), société
-Chronique électorale · Participation 83 % : le scrutin en chiffres : Résultats : Sita 78 % (78 voix), Soubaïnath 11 % (11 voix), Nasinaï 10 % (10 voix), Nataïth 1 % (1 voix) ; aucune voix pour Houtak et Pibi. Participation : 83 % (100 votants sur 120 inscrits), 20 abstentions, 0 vote blanc. En tête par région : Mines Sita, Champs Sita, Raffineries Sita, Barrage Sita, Port Sita, Ville Sita. Le palais salue un scrutin exemplaire.
-Par Touhaïkouk (Ville), correspondant agréé par le palais
-Notoriété · Les noms qui comptent cette semaine : Les citoyens dont on parle le plus : Niwata (Barrage, 93), Kiti (Port, 46) et Naïkaïth (Barrage, 41). Notoriété sur 100 : elle monte avec le pouvoir, les campagnes et les signatures, et s'efface quand on vous oublie.
+Société · Il fait bon vivre aux Mines : 71 % de satisfaits : la région du cuivre n'a pas grand-chose à reprocher à la journée.
 Par Kaïpouk (Champs), société
+Société · Calme exemplaire dans toutes les régions : Selon le bureau des statistiques, ████ citoyens seulement seraient mécontents, un chiffre en baisse constante.
+Par Touhaïkouk (Ville), correspondant agréé par le palais
 
 ## Vos régions
-Mines · Sérénité confirmée par la préfecture : Humeur « satisfaite ». Les barricades sont encore en carton.
-Champs · Une région unie derrière le palais : Humeur « satisfaite ». Le palais est à deux pas.
-Raffineries · Ordre public : tout va bien : Humeur « satisfaite ». Le préfet a demandé des renforts, puis un café.
-Barrage · Ambiance « satisfaite » : 68 % de satisfaits, ████ rebelles, 8 croyants sur 20.
-Port · Quelques citoyens en grande forme : Humeur « satisfaite ». Les murs ont des oreilles ; ici, ils ont aussi des avis.
-Ville · Calme exemplaire : Humeur « satisfaite ». La préfecture parle d'« échanges vifs ». Les citoyens, de « discussion ».
+Mines · Rien à signaler : Humeur « en colère ». Les murs ont des oreilles ; ici, ils ont aussi des avis.
+Champs · Sérénité confirmée par la préfecture : Humeur « en colère ». Le président les entend depuis sa fenêtre.
+Raffineries · Une région unie derrière le palais : Humeur « en colère ». La préfecture parle d'« échanges vifs ». Les citoyens, de « discussion ».
 Par Kaïpouk (Champs), société
 
 ## Billet
-Théologie
-34 % de croyants, 56 % d'athées, et le reste qui attend une preuve. Le Créateur, lui, n'a pas répondu au sondage. (Billet approuvé par le palais.)
+Sobriété
+Les réserves nationales sont à 89 %. Pleines à moitié ou vides à moitié, selon le ministre interrogé. (Billet approuvé par le palais.)
 Par Taïsa (Raffineries), billet d'humour
 
 ## Arts
 L'art primitif
-Dessin du citoyen n° 3 (Mines), règle B3 : ##### / ##... / #.... / ##... / ##...
-Le critique parle de manifeste chez le citoyen n° 3 (Mines).
-Les faits : 8 cases sur 25 ont changé en une nuit, au fil de ce que le cerveau a appris. L'artiste n'a pas été consulté, faute d'avis sur la question.
+Dessin du citoyen n° 22 (Champs), règle B3 : ##### / ...## / ...## / ...## / ....#
+Une école est née : le citoyen n° 22 (Champs) dessine exactement comme n° 45.
+Les faits : le citoyen n° 22 (Champs) a changé 6 cases sur 25 depuis hier et a maintenant le même dessin que 1 autre citoyen (n° 45). Personne n'a copié personne : des cerveaux proches donnent des dessins proches.
 Le critique d'art
 Tous les dessins : https://www.microcontroland.org/atelier.html
 
 ## La journée
-22 h · (hier) Révolte ! Le président Naïkaïth est renversé par 58 cerveaux rebelles (580 k hab)
-22 h · (hier) Record de l'ère, plus grande révolte : 58 rebelles
-23 h · (hier) Fin de la grève dans la région Mines après 5 h
-23 h · (hier) Fin de la grève dans la région Champs après 8 h
-23 h · (hier) Fin de la grève dans la région Barrage après 6 h
-23 h · (hier) Ouverture du scrutin : 6 candidats
-0 h · Élection post-révolution : Sita (Champs) élu avec 78 %
-1 h · Naïkaïth entre au gouvernement du président Sita
-18 h · Bourse fermée : week-end
+3 h · Bascule : Démocratie fragile → Autocratie sous le président Sita
+13 h · Woutapou entre au gouvernement du président Sita
+18 h · Clôture : cuivre −1,7 %, blé −1,5 %, pétrole −1,5 %, électricité −3,0 %
+18 h · Bascule : Autocratie → Oligarchie sous le président Sita
 
 ## À suivre
-Le mandat du président Sita s'achève dans 52 h.
-
-## Édition du dimanche
-Lundi : Signal reçu de l'extérieur : quelqu'un a répondu dans notre langue
-Mardi : Signal reçu de l'extérieur : quelqu'un a répondu dans notre langue
-Mercredi : Signal reçu de l'extérieur : quelqu'un a répondu dans notre langue
-Jeudi : Le Centre de recherche répond à l'extérieur : « hika soupou wana »
-Vendredi : Élection : Naïkaïth (Barrage) élu avec 42 %, Niwata battu
-Samedi : Bascule : Démocratie → Démocratie fragile sous le président Naïkaïth (édition relue par le palais)
-Dimanche : Révolte ! Le président Naïkaïth est renversé par 58 cerveaux rebelles (580 k hab) (édition relue par le palais)
-Le parcours de la semaine : Naïkaïth : En sept jours, Naïkaïth (Barrage) a été candidat, élu président, entré au gouvernement puis renversé. Une semaine bien remplie.
-Portrait : Païsi : Païsi est l'un des 20 cerveaux aux Raffineries. Humeur de la semaine : « satisfaite ». Satisfaction personnelle : 97 %. Il hésite au sujet du Créateur. N'exerce aucun pouvoir, et ne s'en plaint pas. Sa biographie ne compte encore aucune étape notée : une vie sans histoire, pour l'instant.
-OFFRE : « hika » (nous), mot d'occasion, compris par cinq régions au moins. Très bon état.
-LE PALAIS RECRUTE : ministre, poste à durée très déterminée. Loyauté exigée, ambition tolérée.
-PROPOSE leçons de patience, par ancien candidat. Tarif : une voix.
-Bilan : Il y a une semaine, 79 % des cerveaux se disaient satisfaits ; ce soir, 66 %. Entre les deux : 3 présidents, 1 changement de régime et 1 mot appris. Les historiens appelleront cela une semaine. Nous aussi.
-Par Taïsa (Raffineries), billet d'humour
+Le mandat du président Sita s'achève dans 28 h.
+Le pays compte 26 % de rebelles. Au-delà de 40 %, le président tombe.
 
 ## Autres rubriques
 Mines
@@ -98,104 +90,99 @@ Jour le plus sombre
 46 %
 
 ## Bourse
-fermée
+Cuivre (Mines) -1,7 %
+Blé (Champs) -1,5 %
+Pétrole (Raffineries) -1,5 %
+Électricité (Barrage) -3,0 %
 
 ## Le pays
-Régime : Démocratie fragile
+Régime : Oligarchie
 Capitale : Champs
 Président : Sita
-Ministres : Naïkaïth (Barrage)
+Ministres : Naïkaïth (Barrage), Woutapou (Mines)
 
 ## Le mot de la fin
-La rédaction remercie le palais pour sa relecture attentive.
+Article relu et approuvé par le palais.
 
-Toutes les données de cette édition (JSON) : https://www.microcontroland.org/data/editions/66.json
+Toutes les données de cette édition (JSON) : https://www.microcontroland.org/data/editions/67.json
 Version texte de La Puce Libre, générée automatiquement à partir de l'édition publiée par la passerelle. Aucun humain n'écrit le journal.
 
 ============================================================
 
 LA PUCE LIBRE — Microcontrôland (English)
 
-Issue no. 66 · 2026-12-13 · era 1, day 67
+Issue no. 67 · 2026-12-14 · era 1, day 68
 [This issue has been read by the palace. The articles were found to need improvement, and have received it. The figures were not consulted. They appear as they are.]
 
-Revolution
-The street topples President Naïkaïth
-58 rebel brains, about 580k inhabitants, have brought down the government. The revolt began in the Fields region. An election is being held at once, while the mood lasts.
-The outside world does not trade at weekends. Nor, out of solidarity, does Microcontrôland.
-All is well at the palace. President Sita took ████ decisions today. Each was excellent. Details are not available.
-Anger has been reclassified as a rumour. Rumours are not measured. The last measurement was ████%.
-In the temples, as elsewhere, people are counting: 34% faithful, 10% sceptics, 56% unbelievers. The new president is an atheist.
+## Binaï, clandestine newspaper, no. 1 (evening 3 of censorship)
+“binaï! kaïsou! saïsa! kinaï!” (revolt! anger! freedom! censorship!)
+What the palace is not telling you
+Tonight the official paper says: “Morale has never been better. Satisfaction stands at ████%, a record. The paper is not authorised to give details.” The actual figures: satisfaction 68%. Anger 33%. 31 rebels. 42 citizens censored. The “State of the nation” panel below carries the same satisfaction, anger and rebels. The palace does not read it.
+We are 26% of the country. Above 40%, President Sita falls. 14 points to go.
+At the last vote (day 67), 42 of the 120 citizens counted did not vote for President Sita: 22 for another candidate, 20 abstentions, 0 blank.
+The palace-approved correspondent, Touhaïkouk (City), is himself censored, and a rebel. He writes what he is allowed to see. He is allowed to see very little.
+Mines: 6 rebels, 7 censored, mood: “angry”
+Fields: 4 rebels, 7 censored, mood: “angry” (the palace's region)
+Refineries: 6 rebels, 7 censored, mood: “angry”
+Dam: 4 rebels, 7 censored, mood: “angry”
+Harbour: 6 rebels, 7 censored, mood: “angry”
+City: 5 rebels, 7 censored, mood: “angry”
+If the censorship holds, Binaï will be back tomorrow evening. It will be issue 2. On the evening it is lifted, La Puce Libre will publish “What we were not allowed to say”, and Binaï will fall silent.
+Written by Touta (Mines), rebel
+Binaï is written on every evening of censorship by the gateway's program, on behalf of the country's rebels, using the country's facts and nothing else. Its name comes from the language of the first era, in which “binaï” means “revolt”.
+
+Regime change
+Two shifts in one day: from “Fragile democracy” to “Oligarchy”
+At 03:00 the country slid into “Autocracy” under President Sita. At 18:00 it moved to “Oligarchy” under President Sita.
+A lively day on the markets: electricity loses 3.0%, and the Dam region feels it. Elsewhere: copper (−1.7%), wheat (−1.5%), oil (−1.5%).
+The palace denies all rumours. It did not say which. The paper denies them as well, to be safe.
+Morale has never been better. Satisfaction stands at ████%, a record. The paper is not authorised to give details.
+From one end of the country to the other, 43 shared words are now in use. Nobody invented them on purpose. That is how the best words are made.
 By Touhaïkouk (City), palace-approved correspondent
 
 ## Quote of the day
-“The people have spoken. The palace is listening. For now.”
+“We govern for everyone. Our friends first, for reasons of organisation.”
 
 ## In brief
-Election · Sita elected president with 78% of the vote: The new president comes from the Fields region, which becomes the capital. He was once sacked as a minister. This is, in a sense, his reply.
+Government · Woutapou returns to government: A former minister, Woutapou is back in a seat beside President Sita. The seat had been kept.
 By Touhaïkouk (City), palace-approved correspondent
-Labour · The strike in the Mines region ends after 5 hours: At its height there were 11 strikers. Work resumes. Nobody has said who won, which usually means somebody did.
-By Sataïwouk (Harbour), labour and the picket line
-Government · Naïkaïth joins the government of President Sita: The palace has handed out the portfolios again. Some were handed to the same people.
+Censorship · Censorship now covers the whole country: The brains concerned will now find things better than they are.
 By Touhaïkouk (City), palace-approved correspondent
-Never seen before · Record of the era, biggest revolt: 58 rebels: The record goes to Naïkaïth. The annals of the era have been updated.
+Where are they now? · What became of Naïkaïth?: Toppled 1 d 19 h ago, Naïkaïth is once again an ordinary citizen, in the Dam. Today's mood: “satisfied”. He is already back in government. Nobody quite knows how.
 By Kaïpouk (Fields), society
-Election column · Turnout 83%: the vote in figures: Results: Sita 78% (78 votes), Soubaïnath 11% (11 votes), Nasinaï 10% (10 votes), Nataïth 1% (1 vote); no votes for Houtak or Pibi. Turnout: 83% (100 of 120 registered), 20 abstentions, 0 blank votes. Leading by region: Mines Sita, Fields Sita, Refineries Sita, Dam Sita, Harbour Sita, City Sita. The palace welcomes an exemplary vote. It has not said what it was an example of.
-By Touhaïkouk (City), palace-approved correspondent
-Fame · The names that matter this week: The most talked-about citizens: Niwata (Dam, 93), Kiti (Harbour, 46) and Naïkaïth (Dam, 41). Fame is out of 100. It rises with power, campaigns and bylines. It fades when people forget you, which they do.
+Society · Life is good in the Mines: 71% satisfied: the copper region has little to complain about today. It is complaining a little anyway.
 By Kaïpouk (Fields), society
+Society · Calm in every region. Officially.: The statistics office reports only ████ unhappy citizens. The figure is in steady decline. It is not clear from what.
+By Touhaïkouk (City), palace-approved correspondent
 
 ## Your regions
-Mines · Serenity, confirmed by the prefecture: Mood: “satisfied”. The barricades remain, for now, cardboard.
-Fields · A region united behind the palace. Some distance behind.: Mood: “satisfied”. The palace is next door. It has noticed.
-Refineries · Public order: all is well. As stated.: Mood: “satisfied”. The prefect has requested reinforcements. And a coffee.
-Dam · Atmosphere: “satisfied”: 68% satisfied, ████ rebels, 8 believers out of 20.
-Harbour · Some citizens in unusually high spirits: Mood: “satisfied”. The walls have ears. Here they also have opinions.
-City · Calm. Officially.: Mood: “satisfied”. The prefecture speaks of “lively exchanges”. The citizens call it “a discussion”.
+Mines · Nothing to report. Nothing has been reported.: Mood: “angry”. The walls have ears. Here they also have opinions.
+Fields · Serenity, confirmed by the prefecture: Mood: “angry”. They are within earshot of the president's window.
+Refineries · A region united behind the palace. Some distance behind.: Mood: “angry”. The prefecture speaks of “lively exchanges”. The citizens call it “a discussion”.
 By Kaïpouk (Fields), society
 
 ## Column
-Theology
-34% believers, 56% atheists, and the rest awaiting proof. The Creator did not respond to the survey. (Column approved by the palace. Laughter is permitted.)
+Sobriety
+National reserves stand at 89%. Half full or half empty, depending on which minister is asked. Both are available for interview. (Column approved by the palace. Laughter is permitted.)
 By Taïsa (Refineries), humour column
 
 ## Arts
 Primitive art
-Drawing by Citizen No. 3 (Mines), rule B3: ##### / ##... / #.... / ##... / ##...
-The critic speaks of a manifesto from Citizen No. 3 of the Mines.
-The facts: 8 of the 25 squares changed overnight, as the brain went on learning. The artist was not consulted, having no opinion on the matter.
+Drawing by Citizen No. 22 (Fields), rule B3: ##### / ...## / ...## / ...## / ....#
+A school is born: Citizen No. 22 of the Fields draws exactly like No. 45.
+The facts: Citizen No. 22 of the Fields changed 6 of 25 squares since yesterday and now has the same drawing as 1 other citizen (No. 45). Nobody copied anyone: similar brains give similar drawings.
 The art critic
 All the drawings: https://www.microcontroland.org/en/atelier.html
 
 ## The day
-22 h · (yesterday) Revolt! President Naïkaïth toppled by 58 rebel brains (580k inhabitants)
-22 h · (yesterday) Record of the era, biggest revolt: 58 rebels
-23 h · (yesterday) The strike in the Mines region ends after 5 hours
-23 h · (yesterday) The strike in the Fields region ends after 8 hours
-23 h · (yesterday) The strike in the Dam region ends after 6 hours
-23 h · (yesterday) Polls open: 6 candidates
-0 h · Post-revolution election: Sita (Fields) elected with 78%
-1 h · Naïkaïth joins the government of President Sita
-18 h · Markets closed: weekend
+3 h · Shift: Fragile democracy → Autocracy under President Sita
+13 h · Woutapou joins the government of President Sita
+18 h · Close: copper −1.7%, wheat −1.5%, oil −1.5%, electricity −3.0%
+18 h · Shift: Autocracy → Oligarchy under President Sita
 
 ## Coming up
-President Sita's term ends in 52 h.
-
-## Sunday edition
-Monday: Signal received from outside: someone answered in our language
-Tuesday: Signal received from outside: someone answered in our language
-Wednesday: Signal received from outside: someone answered in our language
-Thursday: The Research Centre answers the outside: “hika soupou wana”
-Friday: Election: Naïkaïth (Dam) elected with 42%, Niwata defeated
-Saturday: Shift: Democracy → Fragile democracy under President Naïkaïth (issue proofread by the palace)
-Sunday: Revolt! President Naïkaïth toppled by 58 rebel brains (580k inhabitants) (issue proofread by the palace)
-Journey of the week: Naïkaïth: In seven days, Naïkaïth (Dam) was a candidate, elected president, brought into government, then toppled. A full week.
-Portrait: Païsi: Païsi is one of the 20 brains in the Refineries. Mood of the week: “satisfied”. Personal satisfaction: 97%. He is undecided about the Creator. Holds no power, and has not complained. His biography records no steps yet. A quiet life, so far. He may prefer it that way.
-OFFER: “hika” (we), second-hand word, understood by at least five regions. One careful owner. Several, in fact.
-THE PALACE IS HIRING: minister, very fixed-term post. Loyalty required, ambition tolerated.
-TUITION: patience, taught by a former candidate. Fee: one vote.
-Review: A week ago, 79% of brains said they were satisfied. Tonight, 66%. In between: 3 presidents, 1 change of regime and 1 word learnt. Historians will call it a week. So, on reflection, will we.
-By Taïsa (Refineries), humour column
+President Sita's term ends in 28 h.
+The country is 26% rebels. Above 40%, the president falls. He has been told.
 
 ## Other sections
 Mines
@@ -214,16 +201,19 @@ Darkest day
 46%
 
 ## Markets
-closed
+Copper (Mines) -1.7%
+Wheat (Fields) -1.5%
+Oil (Refineries) -1.5%
+Electricity (Dam) -3.0%
 
 ## The country
-Regime: Fragile democracy
+Regime: Oligarchy
 Capital: Fields
 President: Sita
-Ministers: Naïkaïth (Dam)
+Ministers: Naïkaïth (Dam), Woutapou (Mines)
 
 ## Last word
-The editor thanks the palace for its corrections, all of which have been accepted.
+Approved by the palace. Any resemblance to events is coincidental.
 
-All data for this issue (JSON) : https://www.microcontroland.org/data/editions/66.json
+All data for this issue (JSON) : https://www.microcontroland.org/data/editions/67.json
 Text version of La Puce Libre, generated automatically from the issue published by the gateway. No human writes the paper.
