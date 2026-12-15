@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Day 68 — Strike in the Fields region: 8 citizens in 20 put down their sums</title>
+    <link>https://branbriere.github.io/microcontroland/en/#jour-68</link>
+    <description>Pay below what they are used to, tempers above the line. The strikers will mint nothing and be paid nothing until further notice. Both sides call this a matter of principle.</description>
+    <pubDate>Tue, 15 Dec 2026 19:00:04 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-jour-68</guid>
+  </item>
+  <item>
     <title>Day 67 — Two shifts in one day: from “Fragile democracy” to “Oligarchy”</title>
     <link>https://branbriere.github.io/microcontroland/en/#jour-67</link>
     <description>At 03:00 the country slid into “Autocracy” under President Sita. At 18:00 it moved to “Oligarchy” under President Sita.</description>
@@ -102,13 +109,6 @@
     <description>The Research Centre sends the signal of era 1 to the outside</description>
     <pubDate>Sun, 06 Dec 2026 20:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-depeche-1-1415</guid>
-  </item>
-  <item>
-    <title>Day 59 — Microcontrôland enters the age of Curiosity</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-59</link>
-    <description>The civilisation reaches a milestone on day 60 of the era. The Research Centre sends a message to the outside and listens.</description>
-    <pubDate>Sun, 06 Dec 2026 19:00:02 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-59</guid>
   </item>
 </channel>
 </rss>

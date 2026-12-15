@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Jour 68 — Grève dans la région Champs : 8 citoyens sur 20 cessent le travail</title>
+    <link>https://branbriere.github.io/microcontroland/#jour-68</link>
+    <description>Revenus sous les habitudes, colère au-dessus du seuil : les grévistes ne frappent plus rien et ne touchent rien, jusqu'à nouvel ordre.</description>
+    <pubDate>Tue, 15 Dec 2026 19:00:04 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-jour-68</guid>
+  </item>
+  <item>
     <title>Jour 67 — Deux bascules en un jour : de « Démocratie fragile » à « Oligarchie »</title>
     <link>https://branbriere.github.io/microcontroland/#jour-67</link>
     <description>À 03 h, le pays a basculé en « Autocratie » sous le président Sita. À 18 h, il est passé en « Oligarchie » sous le président Sita.</description>
@@ -102,13 +109,6 @@
     <description>Le Centre de recherche émet le signal de l'ère 1 vers l'extérieur</description>
     <pubDate>Sun, 06 Dec 2026 20:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-depeche-1-1415</guid>
-  </item>
-  <item>
-    <title>Jour 59 — Microcontrôland entre dans l'âge de la Curiosité</title>
-    <link>https://branbriere.github.io/microcontroland/#jour-59</link>
-    <description>La civilisation franchit une étape au jour 60 de l'ère. Le Centre de recherche émet un message vers l'extérieur et écoute.</description>
-    <pubDate>Sun, 06 Dec 2026 19:00:02 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-jour-59</guid>
   </item>
 </channel>
 </rss>
