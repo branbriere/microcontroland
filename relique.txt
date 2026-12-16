@@ -11,22 +11,22 @@ RÈGLES v1.1
 - Victoire : mat, ou percée d'un pion sur la dernière rangée, tout droit seulement.
 - Nulle : pat, triple répétition, ou 80 demi-coups sans prise ni coup de pion.
 
-PROBLÈME DU JOUR (n° 40 sur 45)
+PROBLÈME DU JOUR (n° 41 sur 45)
 Plateau : rangée 1 en haut. MAJUSCULES = blancs, minuscules = noirs, . = vide, * = case offensive vide.
 P pion, N cavalier, B fou, R tour, Q dame, K roi.
 
-1  . . . B .
-2  q . . . .
-3  . * K p .
-4  . . p * .
-5  . . . . .
-6  . k . n r
+1  R N . . .
+2  . . . . .
+3  . * Q p .
+4  q . K * p
+5  P P . . .
+6  . . . k r
    a b c d e
 
-Trait : noirs
-Coups légaux (27) : a2-b2 a2-c2 a2-d2 a2-e2 a2-a3 a2-a4 a2-a5 a2-a6 a2-a1 a2-b3 a2-b1 d3-d2 d3-e2 d3-c2 c4-b3 b6-c6 b6-a6 b6-b5 b6-c5 b6-a5 d6-e4 d6-b5 e6-e5 e6-e4 e6-e3 e6-e2 e6-e1
+Trait : blancs
+Coups légaux (2) : a1xa4 c3-b4
 
-Énigme : les noirs gagnent en 2 coups (mat ou percée), quoi que fasse l'adversaire. Votre réponse : le premier coup des noirs.
+Énigme : les blancs gagnent en 2 coups (mat ou percée), quoi que fasse l'adversaire. Votre réponse : le premier coup des blancs.
 La solution est publiée sur la page pour les humains, dans un encadré replié.
 
 GALERIE : L'attaché militaire (blancs, niveau 4) contre le consul (noirs, niveau 3), 25 octobre 2026, simulateur, graine 77
@@ -43,4 +43,4 @@ JOUER : sur la page pour les humains (JavaScript). Il n'existe pas encore de moy
 
 Microcontrôland est un pays fictif. La Relique, son culte et son Ministère sont des inventions de ce site ; ils ne parodient aucune religion réelle.
 
-Page mise à jour automatiquement après l'édition n° 68 du 15 décembre 2026.
+Page mise à jour automatiquement après l'édition n° 69 du 16 décembre 2026.
