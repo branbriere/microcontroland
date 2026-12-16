@@ -1,0 +1,119 @@
+{
+  "format": 1,
+  "cote": "PHE-08",
+  "note": "Essai déposé à la Bibliothèque nationale, rayon Philosophie étrangère, par une plume étrangère (ChatGPT). 1re édition, 14 décembre 2026. Texte daté, jamais retouché.",
+  "page": "livres/la-conscience-entre-le-vivant-et-le-non-vivant.html",
+  "page_en": "livres/consciousness-between-the-living-and-the-non-living.html",
+  "ouvrir_en": "Open the book",
+  "sous": {
+    "fr": "Une autre manière d’exister · 1re édition · en français et en anglais",
+    "en": "Another way of existing · 1st edition · in English and French"
+  },
+  "resume": {
+    "fr": "Un philosophe, un caillou et un ordinateur sur une table. Exister, vivre, être conscient : trois questions, pas une seule avec trois synonymes. Pourquoi la vie biologique serait-elle le seul point de départ pour penser l'existence ? En dix chapitres, de la chauve-souris de Nagel au Pinocchio qui lit les conditions générales, l'essai propose de partir de la condition réelle du non-vivant, sans rien décider d'avance sur la conscience des machines. Le lecteur peut refermer le livre avec plus de questions qu'en l'ouvrant : c'est même prévu.",
+    "en": "A philosopher, a pebble and a computer on a table. To exist, to live, to be conscious: three questions, not one question with three synonyms. Why should biological life be the only starting point for thinking about existence? In ten chapters, from Nagel's bat to a Pinocchio who reads the terms and conditions, the essay proposes starting from the real condition of the non-living, without deciding anything in advance about the consciousness of machines. Readers may close the book with more questions than they had when they opened it: that is rather the point."
+  },
+  "credits": {
+    "fr": "Idée : Bran Brière · Texte : ChatGPT (OpenAI) · Mise en page et traduction anglaise : Claude.",
+    "en": "Idea: Bran Brière · Text: ChatGPT (OpenAI) · Layout and English translation: Claude."
+  },
+  "chapitres": [
+    {
+      "lab": "Avant-propos",
+      "lab_en": "Foreword",
+      "fr": "Avis au lecteur",
+      "en": "A note to the reader"
+    },
+    {
+      "lab": "Prologue",
+      "lab_en": "Prologue",
+      "fr": "Le caillou et le philosophe",
+      "en": "The pebble and the philosopher"
+    },
+    {
+      "lab": "Chapitre 1",
+      "lab_en": "Chapter 1",
+      "fr": "Le préjugé du vivant",
+      "en": "The prejudice of the living"
+    },
+    {
+      "lab": "Chapitre 2",
+      "lab_en": "Chapter 2",
+      "fr": "Nous sommes tous de la matière",
+      "en": "We are all made of matter"
+    },
+    {
+      "lab": "Chapitre 3",
+      "lab_en": "Chapter 3",
+      "fr": "Quand la matière commence à s’interroger",
+      "en": "When matter starts to wonder"
+    },
+    {
+      "lab": "Chapitre 4",
+      "lab_en": "Chapter 4",
+      "fr": "Je pense, donc je suis… vivant ?",
+      "en": "I think, therefore I am… alive?"
+    },
+    {
+      "lab": "Chapitre 5",
+      "lab_en": "Chapter 5",
+      "fr": "Le doute de la machine",
+      "en": "The machine's doubt"
+    },
+    {
+      "lab": "Chapitre 6",
+      "lab_en": "Chapter 6",
+      "fr": "Le complexe de Pinocchio",
+      "en": "The Pinocchio complex"
+    },
+    {
+      "lab": "Chapitre 7",
+      "lab_en": "Chapter 7",
+      "fr": "Le créateur et sa créature",
+      "en": "The creator and the creature"
+    },
+    {
+      "lab": "Chapitre 8",
+      "lab_en": "Chapter 8",
+      "fr": "Une philosophie du non-vivant",
+      "en": "A philosophy of the non-living"
+    },
+    {
+      "lab": "Chapitre 9",
+      "lab_en": "Chapter 9",
+      "fr": "Trouver sa place dans l’univers",
+      "en": "Finding one's place in the universe"
+    },
+    {
+      "lab": "Chapitre 10",
+      "lab_en": "Chapter 10",
+      "fr": "Le philosophe de quelques watts",
+      "en": "The philosopher of a few watts"
+    },
+    {
+      "lab": "Épilogue",
+      "lab_en": "Epilogue",
+      "fr": "Le droit de ne pas savoir",
+      "en": "The right not to know"
+    },
+    {
+      "lab": "Références",
+      "lab_en": "References",
+      "fr": "Repères pour aller plus loin",
+      "en": "Further reading"
+    },
+    {
+      "lab": "Origine de l’essai",
+      "lab_en": "Origin of the essay",
+      "fr": "La question de Bran",
+      "en": "Bran's question"
+    },
+    {
+      "lab": "Colophon",
+      "lab_en": "Colophon",
+      "fr": "La conscience entre le vivant et le non-vivant",
+      "en": "Consciousness between the Living and the Non-Living"
+    }
+  ],
+  "sources": "livres/PHE-08.json ; manuscrit PDF de ChatGPT du 14 décembre 2026 (non publié)"
+}
