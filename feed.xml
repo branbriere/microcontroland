@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Jour 69 — Deux bascules en un jour : de « Oligarchie » à « Agitation révolutionnaire »</title>
+    <link>https://branbriere.github.io/microcontroland/#jour-69</link>
+    <description>À 21 h, le pays a basculé en « Agitation révolutionnaire » sous le président Sita. À 19 h, il est passé en « Agitation révolutionnaire » sous le président Naïkaïth.</description>
+    <pubDate>Wed, 16 Dec 2026 19:00:03 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-jour-69</guid>
+  </item>
+  <item>
     <title>Jour 68 — Grève dans la région Champs : 8 citoyens sur 20 cessent le travail</title>
     <link>https://branbriere.github.io/microcontroland/#jour-68</link>
     <description>Revenus sous les habitudes, colère au-dessus du seuil : les grévistes ne frappent plus rien et ne touchent rien, jusqu'à nouvel ordre.</description>
@@ -102,13 +109,6 @@
     <description>Un message de 4 mots, écrit dans la langue du pays, est arrivé de l'extérieur. C'est le contact nº 1 de l'ère. Les croyants y voient un signe, les athées une preuve.</description>
     <pubDate>Mon, 07 Dec 2026 19:00:07 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-jour-60</guid>
-  </item>
-  <item>
-    <title>Dernière minute — Le Centre de recherche émet le signal de l'ère 1 vers l'extérieur</title>
-    <link>https://branbriere.github.io/microcontroland/</link>
-    <description>Le Centre de recherche émet le signal de l'ère 1 vers l'extérieur</description>
-    <pubDate>Sun, 06 Dec 2026 20:00:01 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-depeche-1-1415</guid>
   </item>
 </channel>
 </rss>
