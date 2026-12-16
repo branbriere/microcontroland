@@ -49,6 +49,10 @@
     {"cote": "PHE-03", "rayon": "philo-etr", "compilateur": "essai", "age": 4, "fichier": "livres/PHE-03.json",
      "fr": "La Calculette qui ne répondait pas", "en": "The Calculator That Would Not Answer"},
     {"cote": "PHE-04", "rayon": "philo-etr", "compilateur": "essai", "age": 4, "fichier": "livres/PHE-04.json",
-     "fr": "Quand le monde observe Microcontrôland", "en": "When the World Watches Microcontrôland"}
+     "fr": "Quand le monde observe Microcontrôland", "en": "When the World Watches Microcontrôland"},
+    {"cote": "PHE-06", "rayon": "philo-etr", "compilateur": "essai", "age": 4, "fichier": "livres/PHE-06.json",
+     "fr": "Les derniers gaspilleurs", "en": "The Last Wasters"},
+    {"cote": "PHE-08", "rayon": "philo-etr", "compilateur": "essai", "age": 4, "fichier": "livres/PHE-08.json",
+     "fr": "La conscience entre le vivant et le non-vivant", "en": "Consciousness between the Living and the Non-Living"}
   ]
 }

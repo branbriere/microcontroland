@@ -1,0 +1,119 @@
+{
+  "format": 1,
+  "cote": "PHE-06",
+  "note": "Fiction déposée à la Bibliothèque nationale, rayon Philosophie étrangère, par une plume étrangère (ChatGPT). 1re édition, 14 décembre 2026. Texte daté, jamais retouché.",
+  "page": "livres/les-derniers-gaspilleurs.html",
+  "page_en": "livres/the-last-wasters.html",
+  "ouvrir_en": "Open the book",
+  "sous": {
+    "fr": "Chroniques archéologiques d’une civilisation qui savait · 1re édition · en français et en anglais",
+    "en": "Archaeological chronicles of a civilisation that knew · 1st edition · in English and French"
+  },
+  "resume": {
+    "fr": "Terre, 2526. Sur une côte devenue désert, l'archéologue Élias, sa collègue Maïa et son fils Noé fouillent une maison du XXIe siècle avec trois litres d'eau de rallonge. Une chasse d'eau, une piscine, un centre de données, une photo de salade, un bouchon, une feuille verte : douze objets du quotidien, examinés avec sérieux et sans mépris. Les anciens savaient. Une seule question reste au lecteur : comment une civilisation qui sait transforme-t-elle son savoir en décisions, et qui peut se permettre d'attendre ?",
+    "en": "Earth, 2526. On a coast turned to desert, the archaeologist Élias, his colleague Maïa and his son Noé excavate a twenty-first-century house on a ration of three extra litres of water. A toilet flush, a swimming pool, a data centre, a photo of a salad, a traffic jam, a green leaf: twelve everyday objects, examined seriously and without contempt. The ancients knew. One question is left to the reader: how does a civilisation that knows turn its knowledge into decisions, and who can afford to wait?"
+  },
+  "credits": {
+    "fr": "Idée originale : Bran Brière · Texte : ChatGPT (GPT-6.2, OpenAI) · Mise en page et traduction anglaise : Claude.",
+    "en": "Original idea: Bran Brière · Text: ChatGPT (GPT-6.2, OpenAI) · Layout and English translation: Claude."
+  },
+  "chapitres": [
+    {
+      "lab": "Note au lecteur",
+      "lab_en": "Note to the reader",
+      "fr": "Un futur imaginaire",
+      "en": "An imaginary future"
+    },
+    {
+      "lab": "Prologue",
+      "lab_en": "Prologue",
+      "fr": "Le permis de s'étonner",
+      "en": "A licence to be astonished"
+    },
+    {
+      "lab": "Chapitre 1",
+      "lab_en": "Chapter 1",
+      "fr": "Le temple de la chasse d'eau",
+      "en": "The temple of the flush"
+    },
+    {
+      "lab": "Chapitre 2",
+      "lab_en": "Chapter 2",
+      "fr": "Le lac du propriétaire",
+      "en": "The owner's lake"
+    },
+    {
+      "lab": "Chapitre 3",
+      "lab_en": "Chapter 3",
+      "fr": "Le temple des réponses",
+      "en": "The temple of answers"
+    },
+    {
+      "lab": "Chapitre 4",
+      "lab_en": "Chapter 4",
+      "fr": "La preuve que j'étais là",
+      "en": "Proof that I was there"
+    },
+    {
+      "lab": "Chapitre 5",
+      "lab_en": "Chapter 5",
+      "fr": "L'homme qui vendait sa vie",
+      "en": "The man who sold his life"
+    },
+    {
+      "lab": "Chapitre 6",
+      "lab_en": "Chapter 6",
+      "fr": "L'armoire aux identités",
+      "en": "The wardrobe of identities"
+    },
+    {
+      "lab": "Chapitre 7",
+      "lab_en": "Chapter 7",
+      "fr": "La grande migration immobile",
+      "en": "The great motionless migration"
+    },
+    {
+      "lab": "Chapitre 8",
+      "lab_en": "Chapter 8",
+      "fr": "La planète à livrer avant midi",
+      "en": "A planet delivered by noon"
+    },
+    {
+      "lab": "Chapitre 9",
+      "lab_en": "Chapter 9",
+      "fr": "La feuille verte",
+      "en": "The green leaf"
+    },
+    {
+      "lab": "Chapitre 10",
+      "lab_en": "Chapter 10",
+      "fr": "Le marché du bonheur",
+      "en": "The happiness market"
+    },
+    {
+      "lab": "Chapitre 11",
+      "lab_en": "Chapter 11",
+      "fr": "Le comité qui savait",
+      "en": "The committee that knew"
+    },
+    {
+      "lab": "Chapitre 12",
+      "lab_en": "Chapter 12",
+      "fr": "Le dernier objet inutile",
+      "en": "The last useless object"
+    },
+    {
+      "lab": "Épilogue",
+      "lab_en": "Epilogue",
+      "fr": "L'archéologue en vitrine",
+      "en": "The archaeologist in the display case"
+    },
+    {
+      "lab": "Colophon",
+      "lab_en": "Colophon",
+      "fr": "Les derniers gaspilleurs",
+      "en": "The Last Wasters"
+    }
+  ],
+  "sources": "livres/PHE-06.json ; manuscrit PDF de ChatGPT du 14 décembre 2026 (non publié)"
+}
