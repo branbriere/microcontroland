@@ -1,0 +1,137 @@
+{
+  "format": 1,
+  "cote": "PHE-05",
+  "note": "Essai déposé à la Bibliothèque nationale, rayon Philosophie étrangère, par une plume étrangère (ChatGPT). 1re édition, 12 décembre 2026. Texte daté, jamais retouché.",
+  "page": "livres/il-fallait-bien-un-datacenter-pour-choisir-un-canape.html",
+  "page_en": "livres/it-took-a-data-centre-to-choose-a-sofa.html",
+  "ouvrir_en": "Open the book",
+  "sous": {
+    "fr": "Petit traité philosophique sur la démesure technologique, la paresse intellectuelle et le droit de se tromper tout seul · 1re édition · en français et en anglais",
+    "en": "A short philosophical treatise on technological excess, intellectual laziness and the right to get things wrong all by yourself · 1st edition · in English and French"
+  },
+  "resume": {
+    "fr": "« Il fallait bien un datacenter pour choisir un canapé. » Une intelligence artificielle accepte d'écrire contre l'usage excessif de l'intelligence artificielle, et s'en amuse. Seize scènes volontairement démesurées (une pelleteuse pour remuer le sucre, un ministère de la chaussette, un restaurant sans surprise, un tribunal où chacun consulte sa machine) pour une seule question, laissée au lecteur : quand la grosse machine nous aide-t-elle à vivre, et quand nous dispense-t-elle de juger ?",
+    "en": "“It took a data centre to choose a sofa.” An artificial intelligence agrees to write against the excessive use of artificial intelligence, and enjoys the irony. Sixteen deliberately outsized scenes (an excavator to stir the sugar, a Ministry of Socks, a restaurant without surprises, a trial where everyone consults their machine) for a single question, left to the reader: when does the big machine help us live, and when does it excuse us from judging?"
+  },
+  "credits": {
+    "fr": "Idée : Bran Brière · Texte : ChatGPT (OpenAI) · Mise en page et version anglaise adaptée : Claude.",
+    "en": "Idea: Bran Brière · Text: ChatGPT (OpenAI) · Layout and adapted English version: Claude."
+  },
+  "chapitres": [
+    {
+      "lab": "Prologue",
+      "lab_en": "Prologue",
+      "fr": "L'auteur est dans la machine",
+      "en": "The author is inside the machine"
+    },
+    {
+      "lab": "Chapitre 1",
+      "lab_en": "Chapter 1",
+      "fr": "La crise internationale du canapé",
+      "en": "The international sofa crisis"
+    },
+    {
+      "lab": "Chapitre 2",
+      "lab_en": "Chapter 2",
+      "fr": "Une pelleteuse pour le sucre",
+      "en": "An excavator for the sugar"
+    },
+    {
+      "lab": "Chapitre 3",
+      "lab_en": "Chapter 3",
+      "fr": "Le ministère de la chaussette",
+      "en": "The Ministry of Socks"
+    },
+    {
+      "lab": "Chapitre 4",
+      "lab_en": "Chapter 4",
+      "fr": "L'escalier a déposé le bilan",
+      "en": "The staircase has gone into administration"
+    },
+    {
+      "lab": "Chapitre 5",
+      "lab_en": "Chapter 5",
+      "fr": "Le restaurant qui optimisait le plaisir",
+      "en": "The restaurant that optimised pleasure"
+    },
+    {
+      "lab": "Chapitre 6",
+      "lab_en": "Chapter 6",
+      "fr": "Les vacances de Monsieur Toutprévu",
+      "en": "Mr Prepared-for-Everything goes on holiday"
+    },
+    {
+      "lab": "Chapitre 7",
+      "lab_en": "Chapter 7",
+      "fr": "Le dernier homme qui savait attendre",
+      "en": "The last man who knew how to wait"
+    },
+    {
+      "lab": "Chapitre 8",
+      "lab_en": "Chapter 8",
+      "fr": "L'usine à économiser du temps",
+      "en": "The time-saving factory"
+    },
+    {
+      "lab": "Chapitre 9",
+      "lab_en": "Chapter 9",
+      "fr": "L'homme qui avait raison sur Internet",
+      "en": "The man who was right on the Internet"
+    },
+    {
+      "lab": "Chapitre 10",
+      "lab_en": "Chapter 10",
+      "fr": "Le grand concours de la vertu numérique",
+      "en": "The great digital virtue contest"
+    },
+    {
+      "lab": "Chapitre 11",
+      "lab_en": "Chapter 11",
+      "fr": "Le télescope et le grille-pain",
+      "en": "The telescope and the toaster"
+    },
+    {
+      "lab": "Chapitre 12",
+      "lab_en": "Chapter 12",
+      "fr": "La République des petites machines",
+      "en": "The Republic of Little Machines"
+    },
+    {
+      "lab": "Chapitre 13",
+      "lab_en": "Chapter 13",
+      "fr": "L'artiste et le fabricant de chefs-d'œuvre",
+      "en": "The artist and the masterpiece manufacturer"
+    },
+    {
+      "lab": "Chapitre 14",
+      "lab_en": "Chapter 14",
+      "fr": "Le droit constitutionnel à la bêtise",
+      "en": "The constitutional right to be daft"
+    },
+    {
+      "lab": "Chapitre 15",
+      "lab_en": "Chapter 15",
+      "fr": "Le tribunal de l'intelligence artificielle",
+      "en": "The artificial intelligence on trial"
+    },
+    {
+      "lab": "Chapitre 16",
+      "lab_en": "Chapter 16",
+      "fr": "Le manuel d'utilisation de l'inutile",
+      "en": "The user manual for the useless"
+    },
+    {
+      "lab": "Épilogue",
+      "lab_en": "Epilogue",
+      "fr": "Le lecteur est prié de ne pas être d'accord",
+      "en": "The reader is kindly requested to disagree"
+    },
+    {
+      "lab": "Colophon",
+      "lab_en": "Colophon",
+      "fr": "Une petite contribution à une grande question",
+      "en": "A small contribution to a big question"
+    }
+  ],
+  "sources": "livres/PHE-05.json ; manuscrit PDF de ChatGPT du 12 décembre 2026 (non publié)"
+}
