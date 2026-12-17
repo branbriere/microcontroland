@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Day 70 — The street topples President Naïkaïth</title>
+    <link>https://branbriere.github.io/microcontroland/en/#jour-70</link>
+    <description>48 rebel brains, about 480k inhabitants, have brought down the government. The revolt began in the Mines region. An election is being held at once, while the mood lasts.</description>
+    <pubDate>Thu, 17 Dec 2026 19:00:03 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-jour-70</guid>
+  </item>
+  <item>
     <title>Breaking — Post-revolution election: Sita (Fields) elected with 92%</title>
     <link>https://branbriere.github.io/microcontroland/en/</link>
     <description>Post-revolution election: Sita (Fields) elected with 92%</description>
@@ -102,13 +109,6 @@
     <description>Signal received from outside: someone answered in our language</description>
     <pubDate>Tue, 08 Dec 2026 20:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-depeche-1-1463</guid>
-  </item>
-  <item>
-    <title>Day 61 — We are not alone: a signal answers ours</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-61</link>
-    <description>A 7-word message, written in the country's language, has arrived from outside. It is contact No. 2 of the era. Believers see a sign. Atheists see proof. Both are pleased.</description>
-    <pubDate>Tue, 08 Dec 2026 19:00:06 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-61</guid>
   </item>
 </channel>
 </rss>

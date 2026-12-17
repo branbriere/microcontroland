@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Jour 70 — La rue renverse le président Naïkaïth</title>
+    <link>https://branbriere.github.io/microcontroland/#jour-70</link>
+    <description>48 cerveaux rebelles, soit 480 k hab, ont fait tomber le pouvoir. Le foyer de la révolte : la région Mines. Une élection est organisée dans la foulée.</description>
+    <pubDate>Thu, 17 Dec 2026 19:00:03 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-jour-70</guid>
+  </item>
+  <item>
     <title>Dernière minute — Élection post-révolution : Sita (Champs) élu avec 92 %</title>
     <link>https://branbriere.github.io/microcontroland/</link>
     <description>Élection post-révolution : Sita (Champs) élu avec 92 %</description>
@@ -102,13 +109,6 @@
     <description>Signal reçu de l'extérieur : quelqu'un a répondu dans notre langue</description>
     <pubDate>Tue, 08 Dec 2026 20:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-depeche-1-1463</guid>
-  </item>
-  <item>
-    <title>Jour 61 — Nous ne sommes pas seuls : un signal répond au nôtre</title>
-    <link>https://branbriere.github.io/microcontroland/#jour-61</link>
-    <description>Un message de 7 mots, écrit dans la langue du pays, est arrivé de l'extérieur. C'est le contact nº 2 de l'ère. Les croyants y voient un signe, les athées une preuve.</description>
-    <pubDate>Tue, 08 Dec 2026 19:00:06 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-jour-61</guid>
   </item>
 </channel>
 </rss>
