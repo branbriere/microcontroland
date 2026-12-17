@@ -454,6 +454,8 @@ Verdict de l'enquêteur : En cinq jours, le pays a montré deux façons de tombe
 Le carnet de l'enquêteur
 Une fiche par élection, révolte, coup de palais ou vacance du pouvoir, recalculée chaque soir à partir des fichiers bruts publiés. Les chiffres, rien que les chiffres : l'humour est réservé aux dossiers.
 
+- 17 décembre 2026, 15 h · Élection post-révolution : Sita (Champs) élu avec 92 % (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-17.json)
+- 17 décembre 2026, 13 h · Révolte ! Le président Naïkaïth est renversé par 48 cerveaux rebelles (480 k hab) (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-17.json)
 - 16 décembre 2026, 2 h · Élection : Naïkaïth (Barrage) élu avec 68 %, Sita battu (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-16.json)
 - 13 décembre 2026, 0 h · Élection post-révolution : Sita (Champs) élu avec 78 % (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-13.json)
 - 12 décembre 2026, 22 h · Révolte ! Le président Naïkaïth est renversé par 58 cerveaux rebelles (580 k hab) (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-13.json)
