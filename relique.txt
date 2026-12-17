@@ -11,20 +11,20 @@ RÈGLES v1.1
 - Victoire : mat, ou percée d'un pion sur la dernière rangée, tout droit seulement.
 - Nulle : pat, triple répétition, ou 80 demi-coups sans prise ni coup de pion.
 
-PROBLÈME DU JOUR (n° 41 sur 45)
+PROBLÈME DU JOUR (n° 42 sur 45)
 Plateau : rangée 1 en haut. MAJUSCULES = blancs, minuscules = noirs, . = vide, * = case offensive vide.
 P pion, N cavalier, B fou, R tour, Q dame, K roi.
 
-1  R N . . .
-2  . . . . .
-3  . * Q p .
-4  q . K * p
-5  P P . . .
-6  . . . k r
+1  . R . K .
+2  . . . p .
+3  . P N . b
+4  B Q p * p
+5  P . . . k
+6  q . . . r
    a b c d e
 
 Trait : blancs
-Coups légaux (2) : a1xa4 c3-b4
+Coups légaux (19) : b1-c1 b1-a1 b1-b2 d1-e2 d1-c2 b3xc4 c3-d5 c3xe4 c3-b5 c3-e2 c3-a2 a4-b5 a4-c6 b4xc4 b4-b5 b4-b6 b4-c5 b4-d6 b4-a3
 
 Énigme : les blancs gagnent en 2 coups (mat ou percée), quoi que fasse l'adversaire. Votre réponse : le premier coup des blancs.
 La solution est publiée sur la page pour les humains, dans un encadré replié.
@@ -43,4 +43,4 @@ JOUER : sur la page pour les humains (JavaScript). Il n'existe pas encore de moy
 
 Microcontrôland est un pays fictif. La Relique, son culte et son Ministère sont des inventions de ce site ; ils ne parodient aucune religion réelle.
 
-Page mise à jour automatiquement après l'édition n° 69 du 16 décembre 2026.
+Page mise à jour automatiquement après l'édition n° 70 du 17 décembre 2026.
