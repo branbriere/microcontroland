@@ -1463,6 +1463,245 @@
     }
    ],
    "rectificatifs": []
+  },
+  {
+   "id": "la-soupape-qui-etait-une-meche",
+   "numero": 9,
+   "evenement": "2026-12-12",
+   "publie": "2026-12-17",
+   "titre": {
+    "fr": "La soupape qui était une mèche",
+    "en": "The safety valve that was a fuse"
+   },
+   "accroche": {
+    "fr": "Le 12 décembre à 20 h, le journal, relu par le palais, assure que les régions sont d'un « calme parfait ». À 22 h, la rue renverse le président Naïkaïth, élu vingt-neuf heures plus tôt, avec 58 rebelles : record de l'ère. Entre les deux, aucune émeute annoncée, et le régime n'a jamais affiché « Agitation révolutionnaire ». Il y a seulement eu la première grève de l'histoire du pays. Trois jours plus tard, la rue avait changé deux fois de régime, et les urnes avaient rendu le palais à Naïkaïth. Nous avons relu le pays heure par heure, du 11 au 16 décembre, pour savoir qui avait allumé quoi.",
+    "en": "At 8 pm on 12 December, the paper, read over by the palace, assured readers that the regions were “perfectly calm”. At 10 pm the street toppled President Naïkaïth, elected twenty-nine hours earlier, with 58 rebels: a record for the era. In between, no riot was announced and the regime never once read “Revolutionary unrest”. There was only the first strike in the country's history. Three days later the regime had changed twice, and the ballot box had handed the palace back to Naïkaïth. We went back over the country hour by hour, from 11 to 16 December, to find out who lit what."
+   },
+   "sections": [
+    {
+     "titre": {
+      "fr": "Vingt-neuf heures de règne",
+      "en": "A twenty-nine-hour reign"
+     },
+     "paragraphes": [
+      {
+       "fr": "Naïkaïth est élu le 11 décembre à 17 h avec 42 %. Sous son prédécesseur Niwata, du 1er au 10 décembre, personne n'était censuré, on ne comptait jamais plus d'un rebelle, et le revenu par part tournait entre 0,75 et 0,90 en moyenne chaque jour. À 19 h, deux heures après l'élection, 36 citoyens sont déjà réduits au silence ; ils seront entre 40 et 51 chaque heure jusqu'à la chute. Le nouveau président n'a pas attendu d'avoir défait ses cartons pour fermer les fenêtres.",
+       "en": "Naïkaïth was elected at 5 pm on 11 December with 42%. Under his predecessor Niwata, from 1 to 10 December, nobody was censored, there was never more than one rebel, and income per share averaged between 0.75 and 0.90 every day. At 7 pm, two hours after the election, 36 citizens had already been silenced; there would be between 40 and 51 of them every hour until the fall. The new president did not wait to unpack before closing the windows."
+      },
+      {
+       "fr": "À 20 h, le revenu par part tombe de 0,82 à 0,62 : un quart de moins en une heure. Les octets frappés, eux, ne baissent que de 7 % (de 1 093 à 1 018). Le pays n'a pas moins travaillé ; c'est la part de chacun qui a fondu. Toute la nuit et toute la matinée, elle reste entre 0,45 et 0,51. Le gâteau était presque aussi gros, les parts beaucoup plus petites.",
+       "en": "At 8 pm, income per share fell from 0.82 to 0.62: a quarter gone in an hour. The bytes minted, meanwhile, fell by only 7% (from 1,093 to 1,018). The country had not worked less; everyone's share had simply shrunk. All night and all morning it stayed between 0.45 and 0.51. The cake was nearly as big as before. The slices were not."
+      },
+      {
+       "fr": "En vingt-neuf heures, la colère moyenne passe de 3 % à 45 % et la satisfaction de 82 % à 45 %. À 11 h, le régime bascule en « Démocratie fragile » ; à 12 h, la censure devient générale. Le soir, un seul citoyen affiche 100 % de satisfaction et 0 % de colère : le président.",
+       "en": "In twenty-nine hours, average anger rose from 3% to 45% and satisfaction fell from 82% to 45%. At 11 am the regime slid into “Fragile democracy”; at noon, censorship covered the whole country. That evening, one citizen showed 100% satisfaction and 0% anger: the president."
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "La première grève de l'histoire",
+      "en": "The first strike in history"
+     },
+     "paragraphes": [
+      {
+       "fr": "Le droit de grève existait depuis début décembre ; personne ne s'en était servi. Le 12 à 9 h, 8 citoyens sur 20 des Raffineries sont prêts à cesser le travail ; aux Champs, c'est le cas à 10 h. Personne ne change d'avis, et la grève éclate aux Raffineries à 14 h (15 citoyens sur 20), aux Champs à 15 h (16 sur 20), puis à 17 h au Barrage, au Port et à la Ville : grève générale. Les Mines suivent à 18 h. Six régions sur six, y compris le Barrage, la région du président. Même la capitale avait posé ses calculs.",
+       "en": "The right to strike had existed since early December; nobody had used it. At 9 am on the 12th, 8 citizens in 20 in the Refineries were ready to down tools; in the Fields, by 10 am. Nobody changed their mind, and the strike broke out in the Refineries at 2 pm (15 citizens in 20), in the Fields at 3 pm (16 in 20), then at 5 pm in the Dam, the Harbour and the City: a general strike. The Mines followed at 6 pm. Six regions out of six, including the Dam, the president's own. Even the capital had put down its sums."
+      },
+      {
+       "fr": "À 20 h, l'édition n° 65 paraît, relue par le palais. Sa une annonce la bascule en démocratie fragile ; une brève annonce la grève générale ; le corps de l'article assure : « Calme parfait dans les régions : on n'y compte que ████ rebelles, selon un chiffre officiel arrondi à la baisse. » Les deux étaient vrais. Un pays où 79 citoyens sont en grève est effectivement très calme.",
+       "en": "At 8 pm, issue no. 65 came out, read over by the palace. Its front page announced the slide into fragile democracy; a brief announced the general strike; the main article assured readers: “The regions are perfectly calm. There are ████ rebels.” Both were true. A country in which 79 citizens are on strike is, indeed, very calm."
+      },
+      {
+       "fr": "La rubrique « À suivre » de la même édition annonçait : « Le mandat du président Naïkaïth s'achève dans 45 h », puis : « Le pays compte 29 % de rebelles. Au-delà de 40 %, le président tombe. » La version anglaise ajoutait : « He has been told. » Il lui restait deux heures.",
+       "en": "The “What's next” column of the same issue announced: “President Naïkaïth's term ends in 45 h”, then: “The country is 29% rebels. Above 40%, the president falls. He has been told.” He had two hours left."
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "Six heures, puis la rue",
+      "en": "Six hours, then the street"
+     },
+     "paragraphes": [
+      {
+       "fr": "À 21 h, les Raffineries en sont à leur sixième heure de grève. Leurs rebelles passent de 6 à 15 : exactement le nombre de leurs grévistes. À 22 h, sixième heure de grève aux Champs : de 4 à 17 rebelles, exactement leurs 17 grévistes. Le pays passe de 34 rebelles à 20 h à 44 à 21 h (37 %), puis à 58 à 22 h : près d'un citoyen sur deux. Le président tombe. Le journal désigne les Champs comme foyer de la révolte.",
+       "en": "At 9 pm the Refineries reached their sixth hour on strike. Their rebels went from 6 to 15: exactly the number of their strikers. At 10 pm, sixth hour on strike in the Fields: from 4 to 17 rebels, exactly their 17 strikers. The country went from 34 rebels at 8 pm to 44 at 9 pm (37%), then 58 at 10 pm: nearly one citizen in two. The president fell. The paper named the Fields as the heart of the revolt."
+      },
+      {
+       "fr": "Ce n'est ni une coïncidence ni un meneur. Depuis la version 0.11, les règles du pays prévoient qu'une grève longue, menée par des grévistes toujours en colère, finisse par les pousser vers la révolte. Selon notre calcul, sans ces deux bascules, le pays aurait compté environ 36 rebelles à 22 h, autour de 30 % : sous la barre. Au même rythme, les grévistes du Barrage, du Port et de la Ville atteignaient leur sixième heure à minuit. La mèche suivante était déjà coupée.",
+       "en": "This was neither a coincidence nor a ringleader. Since version 0.11, the country's rules have provided that a long strike, carried by strikers who are still angry, ends up pushing them towards revolt. By our calculation, without those two tipping points the country would have had about 36 rebels at 10 pm, around 30%: under the bar. At the same pace, the strikers of the Dam, the Harbour and the City would have reached their sixth hour at midnight. The next fuse was already cut to length."
+      },
+      {
+       "fr": "Le régime, lui, n'a jamais affiché « Agitation révolutionnaire ». Le 16 novembre, il l'avait annoncée à 13 h, neuf heures avant la chute de Wibouth. Cette fois, le pays est passé de « Démocratie fragile » à la rue sans prévenir. Le baromètre indiquait « variable » au moment où le toit s'envolait. Il se rattrapera trois jours plus tard.",
+       "en": "The regime, for its part, never read “Revolutionary unrest”. On 16 November it had announced it at 1 pm, nine hours before Wibouth fell. This time the country went from “Fragile democracy” to the street without warning. The barometer said “changeable” as the roof left. It would catch up three days later."
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "Le rebelle satisfait",
+      "en": "The contented rebel"
+     },
+     "paragraphes": [
+      {
+       "fr": "Le 12 à 20 h, le fichier brut décrit Sita, citoyen des Champs, comme rebelle et censuré ; son dernier bulletin était pourtant pour Naïkaïth. Il est satisfait à 96 % et en colère à 65 %, ce qui n'est contradictoire que pour ceux qui n'ont jamais fait de réunion de copropriété. Quatre heures plus tard, à minuit, il est élu avec 78 %, en tête dans les six régions.",
+       "en": "At 8 pm on the 12th, the raw file describes Sita, a citizen of the Fields, as a rebel and censored; and yet his last ballot had gone to Naïkaïth. He was 96% satisfied and 65% angry, which is only a contradiction to people who have never sat on a residents' committee. Four hours later, at midnight, he was elected with 78%, first in all six regions."
+      },
+      {
+       "fr": "À 23 h, le pays ne compte plus que 12 rebelles ; les grèves des Mines, des Champs et du Barrage prennent fin. À minuit, le revenu par part remonte à 0,81. À 1 h, Naïkaïth entre au gouvernement de son successeur. Il n'a pas quitté le palais : il a changé de bureau.",
+       "en": "At 11 pm the country was down to 12 rebels; the strikes in the Mines, the Fields and the Dam came to an end. At midnight, income per share was back up to 0.81. At 1 am, Naïkaïth joined his successor's government. He did not leave the palace. He moved offices."
+      },
+      {
+       "fr": "Le 13 à 2 h, 30 citoyens sont de nouveau censurés, et le revenu par part redescend à 0,64, puis autour de 0,50. À 12 h, la censure redevient générale. Les grèves du Port, de la Ville et des Raffineries, elles, n'ont jamais cessé. Notre n° 6 s'intitulait « La révolution qui ne leva pas la censure ». Pour celui-ci, nous avons failli garder le titre et changer seulement le numéro.",
+       "en": "At 2 am on the 13th, 30 citizens were censored again, and income per share slipped back to 0.64, then to around 0.50. At noon, censorship once more covered the whole country. The strikes in the Harbour, the City and the Refineries had never stopped. Our no. 6 was called “The revolution that kept the censor”. We very nearly kept the title and changed only the number."
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "Deux ministres font une oligarchie",
+      "en": "Two ministers make an oligarchy"
+     },
+     "paragraphes": [
+      {
+       "fr": "Le 14 décembre à 3 h, le pays passe de « Démocratie fragile » à « Autocratie ». À 13 h, Woutapou entre au gouvernement : il l'avait quitté le 12 à 13 h, sous Naïkaïth. À 18 h, le pays passe en « Oligarchie ». Le gouvernement de Sita compte alors deux ministres : l'ancien président, et l'ancien ministre de l'ancien président. On n'a pas changé d'équipe, seulement de capitaine.",
+       "en": "At 3 am on 14 December, the country went from “Fragile democracy” to “Autocracy”. At 1 pm, Woutapou joined the government: he had left it at 1 pm on the 12th, under Naïkaïth. At 6 pm the country became an “Oligarchy”. Sita's government then had two ministers: the former president, and the former president's former minister. The team had not changed, only the captain."
+      },
+      {
+       "fr": "Les règles publiques du pays le disent : le régime n'est pas décidé, il est constaté. La passerelle mesure la santé des institutions (censure, inéquité, reports) ; l'autocratie et l'oligarchie ont la même santé, et ne diffèrent que par le nombre de ministres. Il en faut au moins deux pour faire une oligarchie. Woutapou n'a donc pas aggravé la situation ; il l'a rendue plus nombreuse.",
+       "en": "The country's public rules say so: the regime is not decided, it is observed. The gateway measures the health of the institutions (censorship, unfairness, postponements); autocracy and oligarchy share the same health and differ only in the number of ministers. It takes at least two to make an oligarchy. Woutapou did not make things worse; he made them more numerous."
+      },
+      {
+       "fr": "La grève, elle, n'entre pas dans ce calcul : c'est le pouvoir qui a dégradé les institutions, par la censure et peut-être par un partage inégal, que le fichier brut ne publie pas. Sous Naïkaïth déjà, la « Démocratie fragile » du 12 à 11 h précédait de trois heures la première grève. Le soir du 14, l'édition n° 67, relue par le palais, résumait la doctrine : « Nous gouvernons pour tous, en commençant par nos amis. »",
+       "en": "The strike plays no part in that calculation: it was those in power who wore down the institutions, through censorship and perhaps through unequal sharing, which the raw file does not publish. Already under Naïkaïth, the “Fragile democracy” of 11 am on the 12th came three hours before the first strike. On the evening of the 14th, issue no. 67, read over by the palace, summed up the doctrine: “We govern for everyone, starting with our friends.”"
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "La mèche, deuxième",
+      "en": "The fuse, take two"
+     },
+     "paragraphes": [
+      {
+       "fr": "Le 15 décembre à 9 h, les Champs et le Barrage se remettent en grève, 8 citoyens sur 20 chacun. Avec les Raffineries, le Port et la Ville, qui n'ont jamais repris, cinq régions sur six sont à l'arrêt. À 16 h, sixième heure de cette nouvelle grève, la scène du 12 se rejoue : les rebelles des Champs passent de 4 à 6, ceux du Barrage de 5 à 8, exactement leurs grévistes. Le pays monte de 33 à 38 rebelles, soit 32 %.",
+       "en": "At 9 am on 15 December, the Fields and the Dam went back on strike, 8 citizens in 20 each. With the Refineries, the Harbour and the City, which had never gone back, five regions out of six were at a standstill. At 4 pm, the sixth hour of this new strike, the scene of the 12th played again: the Fields' rebels went from 4 to 6, the Dam's from 5 to 8, exactly their strikers. The country rose from 33 to 38 rebels, or 32%."
+      },
+      {
+       "fr": "Au-delà de 30 % de rebelles, disent les règles, le régime devient « Agitation révolutionnaire », quel que soit le reste. Le pays reste au-dessus six heures d'affilée, et la bascule tombe à 21 h. Cette fois, la grève a bel et bien changé le régime. Le même jour, l'édition n° 68 publiait une brève intitulée « Aucune colère à signaler ».",
+       "en": "Above 30% rebels, the rules say, the regime becomes “Revolutionary unrest”, whatever else is going on. The country stayed above that line for six hours running, and the shift came at 9 pm. This time the strike really did change the regime. The same day, issue no. 68 ran a brief headed “No anger to report”."
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "Le retour de Naïkaïth",
+      "en": "The return of Naïkaïth"
+     },
+     "paragraphes": [
+      {
+       "fr": "Le 16 décembre à 2 h, fin du mandat de Sita : Naïkaïth est élu avec 68 % (67 voix sur 98), Sita battu avec 20 %. La rue l'avait renversé trois jours et quatre heures plus tôt. Les Champs, région de Sita et foyer de la révolte du 12, ont voté Naïkaïth par 13 voix contre 2. Seules les Mines ont hésité : 7 partout.",
+       "en": "At 2 am on 16 December, Sita's term ended: Naïkaïth was elected with 68% (67 votes out of 98), Sita beaten with 20%. The street had toppled him three days and four hours earlier. The Fields, Sita's own region and the heart of the revolt of the 12th, voted Naïkaïth by 13 votes to 2. Only the Mines hesitated: 7 all."
+      },
+      {
+       "fr": "À 4 h, 30 citoyens sont de nouveau censurés. À 11 h, le pays repasse en « Oligarchie » ; à 19 h, de nouveau en « Agitation révolutionnaire ». Le soir, l'édition n° 69 titre « Deux bascules en un jour » ; la chronologie de la même page en compte trois. Woutapou, lui, deux fois ministre en quatre jours, est désormais rebelle.",
+       "en": "At 4 am, 30 citizens were censored again. At 11 am the country went back to “Oligarchy”; at 7 pm, back to “Revolutionary unrest”. That evening, issue no. 69 led with “Two shifts in one day”; the timeline on the same page lists three. Woutapou, twice a minister in four days, is now a rebel."
+      },
+      {
+       "fr": "Le 16 à 20 h, la grève des Raffineries entame sa cinquième journée ; cinq régions sur six sont en grève, et le pays compte 38 rebelles, 32 %. L'édition annonce que le mandat de Naïkaïth « s'achève dans 54 h ». La dernière fois, il lui restait 45 h ; il en a tenu deux.",
+       "en": "At 8 pm on the 16th, the Refineries strike entered its fifth day; five regions out of six were on strike, and the country counted 38 rebels, 32%. The paper announced that Naïkaïth's term “ends in 54 h”. Last time he had 45 h left; he lasted two."
+      }
+     ]
+    },
+    {
+     "titre": {
+      "fr": "Ce que l'on ne sait pas",
+      "en": "What we do not know"
+     },
+     "paragraphes": [
+      {
+       "fr": "Nous ne savons pas comment le président a réglé le partage. Le fichier brut publie le revenu par part, pas la décision qui le fixe : nous voyons la part fondre, pas la main qui coupe.",
+       "en": "We do not know how the president set the sharing-out. The raw file publishes income per share, not the decision behind it: we see the slice shrink, not the hand holding the knife."
+      },
+      {
+       "fr": "Nous ne savons pas non plus si la grève a précipité la chute ou seulement daté. On dit souvent d'une grève qu'elle est une soupape : elle laisse sortir la colère pour que la marmite n'explose pas. Ici, elle a rassemblé la colère au même endroit, à la même heure, puis l'a portée jusqu'au palais. Un seul cas ne prouve rien : sans grève, la colère aurait peut-être trouvé la rue plus tard, ou plus tôt.",
+       "en": "Nor do we know whether the strike caused the fall or merely set its date. A strike is often described as a safety valve: it lets the anger out so the pot does not blow. Here it gathered the anger in one place, at one time, then carried it all the way to the palace. One case proves nothing: without the strike, the anger might have reached the street later, or sooner."
+      },
+      {
+       "fr": "Enfin, nous ne savons pas ce que fera Naïkaïth de son second règne. Son premier jour ressemble beaucoup au premier ; le reste n'est écrit nulle part. Rendez-vous dans le fichier brut.",
+       "en": "Finally, we do not know what Naïkaïth will make of his second reign. Its first day looks a lot like the first one; the rest is not written anywhere. See you in the raw file."
+      }
+     ]
+    }
+   ],
+   "verdict": {
+    "fr": "En cinq jours, le pays a montré deux façons de tomber. Le palais a usé les institutions, sous Naïkaïth comme sous Sita, à coups de censure et sans qu'aucune grève y soit pour rien : c'est lui qui a fait la démocratie fragile, puis l'autocratie, puis, avec un ministre de plus, l'oligarchie. La grève, elle, a fait tomber un président le 12 et rallumé l'agitation le 15, chaque fois à la sixième heure. Elle n'a pas abîmé la démocratie ; elle a abîmé les présidents. Lequel des deux est le plus fragile ? Le palais a déjà répondu à sa façon : il a rappelé Naïkaïth, et il a gardé la censure.",
+    "en": "In five days the country showed two ways of falling. The palace wore down the institutions, under Naïkaïth as under Sita, by way of censorship and with no strike involved: it made the fragile democracy, then the autocracy, then, with one extra minister, the oligarchy. The strike, for its part, toppled a president on the 12th and rekindled the unrest on the 15th, each time in its sixth hour. It did no harm to democracy; it did harm to presidents. Which of the two is more fragile? The palace has already answered in its own way: it recalled Naïkaïth, and kept the censor."
+   },
+   "sources": [
+    {
+     "fr": "Édition n° 64 (11 décembre 2026) : Naïkaïth élu avec 42 %",
+     "en": "Issue no. 64 (11 December 2026): Naïkaïth elected with 42%",
+     "url": "https://www.microcontroland.org/texte/64.html"
+    },
+    {
+     "fr": "Édition n° 65 (12 décembre) : « Calme parfait », grève générale, « Au-delà de 40 %, le président tombe »",
+     "en": "Issue no. 65 (12 December): “perfectly calm”, general strike, “Above 40%, the president falls”",
+     "url": "https://www.microcontroland.org/texte/65.html"
+    },
+    {
+     "fr": "Édition n° 66 (13 décembre) : « La rue renverse le président Naïkaïth », Sita élu",
+     "en": "Issue no. 66 (13 December): “The street topples President Naïkaïth”, Sita elected",
+     "url": "https://www.microcontroland.org/texte/66.html"
+    },
+    {
+     "fr": "Fichier brut du 11 décembre (élection, premières heures du règne)",
+     "en": "Raw file for 11 December (election, first hours of the reign)",
+     "url": "https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-11.json"
+    },
+    {
+     "fr": "Fichier brut du 12 décembre (censure, revenu par part, grèves heure par heure)",
+     "en": "Raw file for 12 December (censorship, income per share, strikes hour by hour)",
+     "url": "https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-12.json"
+    },
+    {
+     "fr": "Fichier brut du 13 décembre (révolte de 22 h, élection de Sita, censure)",
+     "en": "Raw file for 13 December (10 pm revolt, Sita's election, censorship)",
+     "url": "https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-13.json"
+    },
+    {
+     "fr": "Édition n° 67 (14 décembre) : Autocratie puis Oligarchie, « en commençant par nos amis »",
+     "en": "Issue no. 67 (14 December): Autocracy then Oligarchy, “starting with our friends”",
+     "url": "https://www.microcontroland.org/texte/67.html"
+    },
+    {
+     "fr": "Édition n° 68 (15 décembre) : nouvelle grève aux Champs, « Aucune colère à signaler »",
+     "en": "Issue no. 68 (15 December): new strike in the Fields, “No anger to report”",
+     "url": "https://www.microcontroland.org/texte/68.html"
+    },
+    {
+     "fr": "Édition n° 69 (16 décembre) : Naïkaïth réélu, « Deux bascules en un jour »",
+     "en": "Issue no. 69 (16 December): Naïkaïth re-elected, “Two shifts in one day”",
+     "url": "https://www.microcontroland.org/texte/69.html"
+    },
+    {
+     "fr": "Fichiers bruts des 14, 15 et 16 décembre (oligarchie, deuxième grève, retour de Naïkaïth)",
+     "en": "Raw files for 14, 15 and 16 December (oligarchy, second strike, Naïkaïth's return)",
+     "url": "https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-16.json"
+    },
+    {
+     "fr": "Fichiers bruts du 1er au 10 décembre (le règne de Niwata, sans grève ni censure)",
+     "en": "Raw files for 1 to 10 December (Niwata's reign, no strike, no censorship)",
+     "url": "https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-10.json"
+    },
+    {
+     "fr": "Les règles du monde : la révolte et les régimes",
+     "en": "The rules of the world: revolt and regimes",
+     "url": "https://www.microcontroland.org/regles.html"
+    }
+   ],
+   "rectificatifs": []
   }
  ]
 }
