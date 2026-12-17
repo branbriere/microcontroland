@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Dernière minute — Révolte ! Le président Naïkaïth est renversé par 48 cerveaux rebelles (480 k hab)</title>
+    <link>https://branbriere.github.io/microcontroland/</link>
+    <description>Révolte ! Le président Naïkaïth est renversé par 48 cerveaux rebelles (480 k hab)</description>
+    <pubDate>Thu, 17 Dec 2026 12:00:01 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-depeche-1-1672</guid>
+  </item>
+  <item>
     <title>Jour 69 — Deux bascules en un jour : de « Oligarchie » à « Agitation révolutionnaire »</title>
     <link>https://branbriere.github.io/microcontroland/#jour-69</link>
     <description>À 21 h, le pays a basculé en « Agitation révolutionnaire » sous le président Sita. À 19 h, il est passé en « Agitation révolutionnaire » sous le président Naïkaïth.</description>
@@ -102,13 +109,6 @@
     <description>Signal reçu de l'extérieur : quelqu'un a répondu dans notre langue</description>
     <pubDate>Mon, 07 Dec 2026 20:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-depeche-1-1439</guid>
-  </item>
-  <item>
-    <title>Jour 60 — Nous ne sommes pas seuls : un signal répond au nôtre</title>
-    <link>https://branbriere.github.io/microcontroland/#jour-60</link>
-    <description>Un message de 4 mots, écrit dans la langue du pays, est arrivé de l'extérieur. C'est le contact nº 1 de l'ère. Les croyants y voient un signe, les athées une preuve.</description>
-    <pubDate>Mon, 07 Dec 2026 19:00:07 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-jour-60</guid>
   </item>
 </channel>
 </rss>

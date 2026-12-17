@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Breaking — Revolt! President Naïkaïth toppled by 48 rebel brains (480k inhabitants)</title>
+    <link>https://branbriere.github.io/microcontroland/en/</link>
+    <description>Revolt! President Naïkaïth toppled by 48 rebel brains (480k inhabitants)</description>
+    <pubDate>Thu, 17 Dec 2026 12:00:01 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-depeche-1-1672</guid>
+  </item>
+  <item>
     <title>Day 69 — Two shifts in one day: from “Oligarchy” to “Revolutionary unrest”</title>
     <link>https://branbriere.github.io/microcontroland/en/#jour-69</link>
     <description>At 21:00 the country slid into “Revolutionary unrest” under President Sita. At 19:00 it moved to “Revolutionary unrest” under President Naïkaïth.</description>
@@ -102,13 +109,6 @@
     <description>Signal received from outside: someone answered in our language</description>
     <pubDate>Mon, 07 Dec 2026 20:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-depeche-1-1439</guid>
-  </item>
-  <item>
-    <title>Day 60 — We are not alone: a signal answers ours</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-60</link>
-    <description>A 4-word message, written in the country's language, has arrived from outside. It is contact No. 1 of the era. Believers see a sign. Atheists see proof. Both are pleased.</description>
-    <pubDate>Mon, 07 Dec 2026 19:00:07 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-60</guid>
   </item>
 </channel>
 </rss>
