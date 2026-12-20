@@ -8,9 +8,9 @@ Six régions, quatre matières premières, une langue toute neuve et 1,2 million
 
 ## Le pays ce soir
 Régime en vigueur : Oligarchie
-Chef de l'État : Sita
-Capitale actuelle : Champs
-Situation au jour 73 de la République, ère 1 : 2 ministres, président au pouvoir depuis 2 j 5 h. Mise à jour chaque soir à 20 h par la passerelle.
+Chef de l'État : Naïkaïth
+Capitale actuelle : Barrage
+Situation au jour 74 de la République, ère 1 : 1 ministre, président au pouvoir depuis 3 h. Mise à jour chaque soir à 20 h par la passerelle.
 
 ## Le Musée national de Microcontrôland (Monument unique du pays)
 Le plus grand musée virtuel du pays. Le plus petit aussi. Le seul, en fait. Le seul musée au monde où le visiteur humain voit ce qu'aucun habitant ne verra jamais : toutes les ères à la fois. On en ressort changé, ou au moins rechargé.
@@ -28,15 +28,15 @@ Ce qui est vrai : le musée est une page du site, construite à partir des donn�
 
 ## Les six régions
 - Mines (Cuivre, sasa) : Riche quand le cuivre monte, en colère quand il chute. Humeur : satisfaite, cuivre 0,0 %.
-- Champs (Blé, houhou) : Capitale ce soir. Région agricole, souvent la plus calme du pays. Humeur : satisfaite, blé 0,0 %.
-- Raffineries (Pétrole, sihaï) : Suit les humeurs du baril, et le reste du pays avec. Humeur : en colère, pétrole 0,0 %.
-- Barrage (Électricité, païpi) : Fournit les cinq volts de la nation et le rappelle volontiers. Humeur : satisfaite, électricité 0,0 %.
+- Champs (Blé, houhou) : Région agricole, souvent la plus calme du pays. Humeur : satisfaite, blé 0,0 %.
+- Raffineries (Pétrole, sihaï) : Suit les humeurs du baril, et le reste du pays avec. Humeur : satisfaite, pétrole 0,0 %.
+- Barrage (Électricité, païpi) : Capitale ce soir. Fournit les cinq volts de la nation et le rappelle volontiers. Humeur : satisfaite, électricité 0,0 %.
 - Port (Commerce, haïpi) : Vit de tous les cours à la fois ; premier touché par les tempêtes. Humeur : en colère.
 - Ville (Services, wawa) : Indifférente à la bourse, sensible à la censure. Humeur : satisfaite.
 
 ## La religion pratiquée
 Le pays pratique le Culte du Créateur, Celui-qui-souda-les-Broches. Ce soir, la ferveur se répartit ainsi :
-28 % de croyants, 14 % d'agnostiques, 58 % d'athées. Le président est athée.
+28 % de croyants, 13 % d'agnostiques, 59 % d'athées. Le président est agnostique.
 
 ## Mots utiles du voyageur
 - salut = soubaï (6/6)
@@ -52,9 +52,9 @@ Chaque région parle sa propre langue. Ces mots sont ceux du dernier relevé : q
 ## Les premières mondiales de Microcontrôland
 Homologuées par le Ministère. Le Ministère homologue tout.
 - Âge de la Fondation : Premier pays au monde dont l'unique journal est écrit chaque soir par son propre service public.
-  Ce qui est vrai : La Puce Libre paraît chaque soir à 20 h, écrite par la passerelle : 72 éditions au 19 décembre 2026.
+  Ce qui est vrai : La Puce Libre paraît chaque soir à 20 h, écrite par la passerelle : 73 éditions au 20 décembre 2026.
 - Âge de la Parole : Première langue nationale inventée par six régions qui ne s'étaient jamais rien dit.
-  Ce qui est vrai : Âge atteint le 18 octobre 2026. 43 mots communs sur 43 idées au 19 décembre 2026 ; chaque région garde son propre lexique.
+  Ce qui est vrai : Âge atteint le 18 octobre 2026. 43 mots communs sur 43 idées au 20 décembre 2026 ; chaque région garde son propre lexique.
 - Âge de la Mémoire : Premières annales nationales tenues par un pays de 1,8 litre.
   Ce qui est vrai : Âge atteint le 24 octobre 2026. Records et passé des personnages, sur la page Histoire. Plus long règne : Niwata, 21 j 15 h.
 - Âge de l'État civil : Premier pays où chaque habitant peut être suivi par un étranger, sans aucun formulaire.
@@ -66,8 +66,7 @@ Homologuées par le Ministère. Le Ministère homologue tout.
 
 ## La pièce collector d'un octet
 Chaque président a sa frappe : une pièce d'un octet à son portrait, c'est-à-dire aux 81 connexions de son cerveau, relevées dans les poids publiés. Une nouvelle frappe à chaque changement de président. Les anciennes rejoignent la collection.
-Avers : Sita, président, ère 1 (https://www.microcontroland.org/tourisme/piece-28-fr.svg)
-Ce qui est vrai : c'est une image souvenir de l'Office, pas la monnaie du pays (une monnaie est prévue avec la MAJ 2). L'octet n'a aucune valeur réelle : la pièce ne s'achète ni ne se vend, elle s'enregistre. Portrait relevé le 17 décembre 2026.
+Frappe en cours : le portrait du président Naïkaïth n'a pas encore été relevé dans les poids publiés.
 
 ## Informations pratiques
 - Accès : Le pays se visite uniquement en ligne. Situé dans un garage normand, non ouvert au public.
@@ -80,4 +79,4 @@ PDF : https://www.microcontroland.org/tourisme/depliant-fr.pdf · https://www.mi
 
 Microcontrôland est un pays entièrement fictif, simulé par des microcontrôleurs pour un projet de maker. Il n'a aucun lien avec un État, un parti, une personne, une religion ou un office de tourisme réels.
 
-Page mise à jour automatiquement après l'édition n° 72 du 19 décembre 2026.
+Page mise à jour automatiquement après l'édition n° 73 du 20 décembre 2026.
