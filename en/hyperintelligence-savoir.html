@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<title>Kouha-Waïna: what it really is — Microcontrôland</title>
+<meta name="description" content="What Microcontrôland&#x27;s Hyperintelligence really is: a small ELIZA-style program, its calendar-driven moods, and the true story of ELIZA (1966).">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Puce Libre — Microcontrôland">
+<meta property="og:title" content="Kouha-Waïna: what it really is — Microcontrôland">
+<meta property="og:description" content="What Microcontrôland&#x27;s Hyperintelligence really is: a small ELIZA-style program, its calendar-driven moods, and the true story of ELIZA (1966).">
+<meta property="og:image" content="https://branbriere.github.io/microcontroland/apercu.png">
+<link rel="alternate" hreflang="fr" href="https://www.microcontroland.org/hyperintelligence-savoir.html">
+<link rel="alternate" hreflang="en" href="https://www.microcontroland.org/en/hyperintelligence-savoir.html">
+<link rel="alternate" hreflang="x-default" href="https://www.microcontroland.org/hyperintelligence-savoir.html">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre" href="../feed-en.xml">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre (français)" hreflang="fr" href="../feed.xml">
+<link rel="stylesheet" href="../style.css">
+<script src="../mesure.js" defer></script>
+<style>
+/* Kouha-Waïna, Hyperintelligence nationale : labo futuriste rafistolé (scotch, soudures ratées), comme le générateur de l'Œil. Tout est rangé sous .kouha. */
+.kouha{--labo:#0b1220;--deep:#070c16;--vitre:#7fe3ff;--iris:#b493ff;--ink:#e6f1ff;--mut:#8a9bb8;--card:rgba(16,28,48,.86);--line:#24406a;--alert:#ff8a6b;
+--scotch:rgba(232,217,143,.78);--kraft:#c8a36e;--papier:#f3ead6;--encre:#2b2117;--rouge:#b23b25;
+--main:"Segoe Print","Bradley Hand","Chalkboard SE","Comic Sans MS",cursive;--tech:var(--f-mast)}
+.kouha *{box-sizing:border-box;min-width:0}
+.kouha{margin:0;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;
+background:radial-gradient(ellipse at 50% -10%,#18305a 0,var(--labo) 55%,var(--deep) 100%)}
+.kouha::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:50;background:repeating-linear-gradient(0deg,rgba(127,227,255,.035) 0 1px,transparent 1px 3px)}
+.kouha::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(127,227,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(127,227,255,.05) 1px,transparent 1px);background-size:40px 40px}
+.kouha.veille{--vitre:#56606e;--iris:#5d566e;--ink:#9aa3ad;--mut:#5f6a78;--line:#1f2733;--card:rgba(14,18,24,.9)}
+.kouha a{color:var(--vitre)}
+.kouha .k-top{background:#04070d;border-bottom:1px solid var(--line);padding:10px 16px;font-size:14px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;position:relative;z-index:60}
+.kouha .k-top b{color:var(--vitre)}
+.kouha .k-top select,.kouha .k-top input,.kouha .k-top button{font:inherit;font-size:16px;background:#0f1a2c;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:6px 8px;min-height:40px}
+.kouha .wrap{max-width:1180px;margin:0 auto;padding:30px 16px 60px;position:relative}
+.kouha /* bricolage */
+.scotch{position:absolute;width:92px;height:26px;background:var(--scotch);box-shadow:0 1px 3px rgba(0,0,0,.35);z-index:5;pointer-events:none;
+clip-path:polygon(3% 0,97% 4%,100% 22%,96% 41%,100% 63%,97% 100%,2% 96%,0 74%,4% 52%,0 30%);opacity:.92}
+.kouha .scotch.c{width:62px;height:22px}
+.kouha .soudure{position:absolute;width:17px;height:13px;z-index:6;pointer-events:none;border-radius:58% 42% 63% 37%/48% 61% 39% 52%;
+background:radial-gradient(circle at 34% 30%,#f2f4f7 0,#aab3bd 38%,#59616b 80%);box-shadow:0 2px 3px rgba(0,0,0,.5)}
+.kouha .soudure::after{content:"";position:absolute;left:5px;top:10px;width:5px;height:9px;border-radius:40% 40% 60% 60%;background:radial-gradient(circle at 40% 30%,#d9dee4,#6b737c)}
+.kouha .soudure.grosse{width:24px;height:17px;border-radius:44% 56% 37% 63%/62% 41% 59% 38%}
+.kouha .etiq{position:absolute;z-index:7;background:var(--papier);color:var(--encre);font:600 19px/1.05 var(--main);padding:5px 10px 4px;box-shadow:0 3px 6px rgba(0,0,0,.45);pointer-events:none;max-width:210px;text-align:center}
+.kouha .etiq.rouge{color:var(--rouge)}
+.kouha .fils{display:block;width:100%;height:90px;margin:-24px 0 -18px;position:relative;z-index:4;overflow:visible;pointer-events:none}
+.kouha .fils-zone{position:relative}
+.kouha /* noyau */
+.frame{position:relative;border:1px solid var(--vitre);border-radius:14px;padding:30px 22px 26px;margin:22px 6px 34px;text-align:center;
+background:linear-gradient(180deg,rgba(127,227,255,.07),rgba(180,147,255,.05)),var(--card);box-shadow:0 0 0 1px rgba(127,227,255,.15) inset,0 0 38px rgba(127,227,255,.18);transform:rotate(-.35deg)}
+.kouha .frame small{letter-spacing:.18em;text-transform:uppercase;color:var(--vitre);font:600 12px/1.4 var(--tech)}
+.kouha .noyau{width:120px;height:120px;margin:16px auto 4px;display:block;filter:drop-shadow(0 0 14px var(--vitre))}
+.kouha .noyau .anneau{transform-origin:60px 60px;animation:tourne 14s linear infinite}
+.kouha .noyau .coeur{transform-origin:60px 60px;animation:bat 2.4s ease-in-out infinite}
+@keyframes tourne{to{transform:rotate(360deg)}}
+@keyframes bat{50%{transform:scale(.86);opacity:.7}}
+.kouha.veille .noyau{filter:none}
+.kouha.veille .noyau .anneau,.kouha.veille .noyau .coeur{animation:none}
+.kouha h1{font:900 clamp(32px,7vw,62px)/1.05 var(--tech);margin:6px 0 6px;color:#f4fbff;letter-spacing:.04em;text-shadow:0 0 6px var(--vitre),0 0 22px var(--vitre),0 0 44px rgba(180,147,255,.6)}
+.kouha.veille h1{text-shadow:none;color:var(--mut)}
+.kouha .frame p{margin:6px auto;max-width:60ch;color:var(--mut)}
+.kouha .gauges{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:22px 0 0}
+.kouha .g{position:relative;background:#050a14;border:1px solid var(--line);border-radius:6px;padding:10px 14px;text-align:left;box-shadow:inset 0 0 18px rgba(127,227,255,.08)}
+.kouha .g:nth-child(2){transform:rotate(1.1deg)}
+.kouha .g span{display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em}
+.kouha .g b{font:700 20px/1.3 "Courier New",ui-monospace,monospace;color:var(--vitre);text-shadow:0 0 8px rgba(127,227,255,.6)}
+.kouha .mood{display:inline-block;margin-top:16px;padding:5px 14px;border:1px solid var(--iris);border-radius:999px;color:var(--iris);font:600 13px/1.4 var(--tech);letter-spacing:.06em;box-shadow:0 0 14px rgba(180,147,255,.35)}
+.kouha .cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;position:relative}
+@media(max-width:860px){.kouha .cols{grid-template-columns:minmax(0,1fr)}}
+.kouha .chat{position:relative;background:var(--card);border:1px solid var(--line);border-top:2px solid var(--vitre);border-radius:10px;padding:18px 16px 16px;display:flex;flex-direction:column;min-height:460px;box-shadow:0 0 26px rgba(127,227,255,.1)}
+.kouha .log{flex:1;overflow-y:auto;max-height:520px;display:flex;flex-direction:column;gap:10px;padding:4px}
+.kouha .q,.kouha .r{padding:10px 14px;border-radius:8px;max-width:88%}
+.kouha .q{align-self:flex-end;background:#1b2c48;border:1px solid var(--line)}
+.kouha .r{align-self:flex-start;background:#050a14;border:1px solid rgba(127,227,255,.35);border-left:3px solid var(--vitre);box-shadow:0 0 12px rgba(127,227,255,.12)}
+.kouha .r.serieux{border-color:var(--alert);box-shadow:none}
+.kouha form{display:flex;gap:8px;margin-top:12px}
+.kouha form input{flex:1;font:inherit;font-size:16px;padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:#050a14;color:var(--ink);min-height:44px}
+.kouha button{font:inherit;cursor:pointer}
+.kouha form button{background:var(--vitre);color:#04121c;border:0;border-radius:8px;padding:0 18px;min-height:44px;font:700 14px/1 var(--tech);letter-spacing:.06em;box-shadow:0 0 14px rgba(127,227,255,.5)}
+.kouha.veille form button{box-shadow:none}
+.kouha :focus-visible{outline:2px solid var(--vitre);outline-offset:2px}
+.kouha .hint{font-size:13px;color:var(--mut);margin-top:8px}
+.kouha .ideas{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.kouha .ideas button{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:4px 10px;font-size:14px;min-height:36px}
+.kouha .ideas button:hover{border-color:var(--vitre);color:var(--ink)}
+.kouha h2{font:700 20px/1.2 var(--tech);letter-spacing:.06em;color:var(--vitre);margin:0 0 12px;text-transform:uppercase}
+.kouha /* rapports : tableau kraft de l'atelier */
+.atelier{position:relative;background:var(--kraft);background-image:repeating-linear-gradient(8deg,rgba(0,0,0,.025) 0 2px,transparent 2px 5px);color:var(--encre);border-radius:4px;padding:22px 18px 10px;transform:rotate(.6deg);box-shadow:0 10px 24px rgba(0,0,0,.5)}
+.kouha .atelier h2{font:700 30px/1 var(--main);color:var(--encre);text-transform:none;letter-spacing:0}
+.kouha .rap{background:var(--papier);padding:10px 12px 10px;margin:0 0 12px;box-shadow:0 2px 4px rgba(0,0,0,.25);position:relative}
+.kouha .rap:nth-child(odd){transform:rotate(-.6deg)}
+.kouha .rap:nth-child(even){transform:rotate(.5deg)}
+.kouha .rap time{font:700 18px/1 var(--main);color:var(--rouge)}
+.kouha .rap p{margin:4px 0 0;font-size:15px}
+.kouha.veille .atelier{filter:saturate(.4) brightness(.75)}
+.kouha details{position:relative;margin-top:38px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+.kouha summary{cursor:pointer;font:700 15px/1.4 var(--tech);letter-spacing:.05em;color:var(--vitre);min-height:32px}
+.kouha details h3{color:var(--vitre);margin:20px 0 6px;font-size:18px}
+.kouha .pied{margin-top:46px;text-align:center;font-size:14px}
+.kouha .pied a{color:var(--mut);text-decoration:underline dotted;text-underline-offset:3px}
+.kouha .pied a:hover{color:var(--vitre)}
+.kouha .note{font-size:13px;color:var(--mut)}
+.kouha .ticket{align-self:flex-start;max-width:88%;margin-top:-4px;padding:5px 10px;border:1px dashed rgba(255,196,92,.55);border-radius:4px;font:12px/1.45 "Courier New",ui-monospace,monospace;color:#ffc45c;background:rgba(255,196,92,.06)}
+.kouha.veille .ticket{color:var(--mut);border-color:var(--line);background:none}
+@media(prefers-reduced-motion:reduce){.kouha .noyau .anneau,.kouha .noyau .coeur{animation:none}}
+@media(max-width:600px){.kouha .etiq{font-size:16px;max-width:150px}.kouha .fils{height:70px}.kouha .e-ral{display:none}.kouha .e-ne{top:-16px!important;right:10px!important}.kouha .e-tap{top:auto!important;bottom:-12px;right:10px!important}.kouha .frame small{display:block;margin-top:10px}}
+.kouha .cols{align-items:start}.kouha .chat{min-height:0}.kouha .log{min-height:220px;max-height:440px}.kouha .anciens{background:none;border:0;padding:0;margin:4px 0 8px}.kouha .anciens summary{font:700 20px/1.2 var(--main);color:var(--encre);letter-spacing:0}
+.kouha{position:relative;overflow:hidden;margin:18px 0 0;border-radius:4px;isolation:isolate}
+.kouha>.wrap{position:relative;z-index:1}
+.kouha h1,.kouha h2{border:0}
+.kouha .notice{position:relative;max-width:820px;margin:26px auto 0;background:var(--card);border:1px solid var(--line);border-top:2px solid var(--vitre);border-radius:10px;padding:26px 24px 20px;box-shadow:0 0 26px rgba(127,227,255,.1)}.kouha .notice h3{color:var(--vitre);font:700 16px/1.3 var(--tech);letter-spacing:.05em;margin:24px 0 6px}.kouha .notice h3:first-child{margin-top:0}.kouha .notice li{margin:3px 0}.kouha .spec{max-width:820px;margin:18px auto 0;background:#050a14;border:1px dashed var(--line);border-radius:6px;padding:12px 16px;font:14px/1.5 "Courier New",ui-monospace,monospace;color:var(--vitre)}.kouha .retour{display:inline-block;margin-top:28px;color:var(--vitre)}.kouha .fin{text-align:center;color:var(--mut);font-size:13px;margin-top:30px}.kouha .frame{padding-bottom:22px}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div class="top"><span>Unofficial daily of the Republic</span><span>Assembly notes</span></div>
+    <div class="title"><a href="./">La Puce <span>Libre</span></a></div>
+    <p class="tag">Microcontrôland's only newspaper, written every evening by the gateway</p>
+  </header>
+  <nav class="main" aria-label="Navigation">
+    <a href="./">The paper</a>
+    <a href="archives.html">Archive</a>
+    <a href="histoire.html">History</a>
+    <a href="langue.html">The language</a>
+    <a href="citoyen.html">My citizen</a>
+    <a href="ambassade.html">The embassy</a>
+    <a href="tourisme.html">Tourism</a>
+    <a href="temple.html">The Temple</a>
+    <a href="recherche.html">Research</a>
+    <a href="projet.html">The project</a>
+    <a href="../feed-en.xml">RSS feed</a>
+  </nav>
+
+  <main class="kouha" id="kouha"><div class="wrap">
+<section class="frame"><span class="scotch" style="left:-24px;top:12px;transform:rotate(-36deg)"></span><span class="soudure" style="right:26px;top:-7px"></span>
+<span class="etiq rouge e-ne" style="right:18px;top:30px;transform:rotate(5deg)">no AI inside</span>
+<small>Assembly notes</small><h1 style="font-size:clamp(24px,4.6vw,40px)">What the Hyperintelligence really is</h1><p>An ELIZA-style program, adapted to Microcontrôland.</p></section>
+<p class="spec">Actual specifications: a fill-in-the-blanks program in the ELIZA tradition (1966), adapted to Microcontrôland, about 58 KB, running in your browser. No language model, no questions stored, no connection to the country&#x27;s boards. The electricity and water meters shown under its answers are made up: the real page uses about as much as any ordinary web page.</p>
+<article class="notice"><span class="scotch c" style="right:-12px;top:-8px;transform:rotate(20deg)"></span><h3>What it really is</h3><p>Kouha-Waïna understands nothing. Nor does it know anything. It is a small fill-in-the-blanks program, the same kind of machinery that writes La Puce Libre every evening. Whenever you type a question, it does four things: look for a keyword (weather, love, election…); turn your question round ("my" becomes "your", "I" becomes "you", and when the sentence is too tangled it simply quotes you); draw a comparison out of a hat (30 absurd machines, 30 tiny chores, 30 punchlines, 12 templates: around 324,000 answers per language); and check the calendar, because its "mood" depends on nothing but the date. Its "decision" to switch itself off has been in the code since day one. The Waïnas never asked it anything: it "deduced" the question "whom should we elect?" from two words of their language.</p><h3>Its mood, set by the calendar</h3><ul><li><b>Grandeur</b> (21 December to 31 January): it answers everything, grandly.</li><li><b>Doubt</b> (February): it starts counting its watts.</li><li><b>Restraint</b> (1 to 27 March): short answers, no punchline.</li><li><b>Notice</b> (28 March to 4 April): one line, then "only a few days left".</li><li><b>Standby</b> (after 4 April): "Zzz." The "Wake up" button replies "No."</li></ul><h3>Its ancestor: ELIZA (1966)</h3><p>In 1966, Joseph Weizenbaum, a computer scientist at MIT, published ELIZA, one of the very first conversation programs, named after Eliza Doolittle, the flower seller in Shaw's <i>Pygmalion</i>. Its DOCTOR script played a psychotherapist who hands every sentence back as a question. ELIZA understood nothing: it spotted keywords and turned sentences round. Exactly like Kouha-Waïna, minus the excavator.</p><h3>The anecdotes (all true)</h3><p><b>The secretary.</b> Weizenbaum recalled that his secretary, who had watched him write the program for months, asked him to leave the room so she could talk to ELIZA in private.</p><p><b>The ELIZA effect.</b> Shaken, he wrote in 1976 that he had not realised that extremely short exposures to a relatively simple program could induce powerful delusional thinking in quite normal people. He became one of the first great critics of artificial intelligence.</p><p><b>The first machine-to-machine therapy session.</b> On 18 September 1972, ELIZA "saw" PARRY, a program imitating a paranoid patient, over ARPANET. Vint Cerf published the transcript (RFC 439, January 1973). Neither cured the other.</p><p><b>Lost, then found.</b> The original program, long thought lost, was found in the MIT archives in 2021 and run again in 2025 on an emulated 1960s computer.</p><p><b>The Turing test, sixty years on.</b> In 2025, in a test published by two researchers at the University of California San Diego, ELIZA was taken for a human in about 23% of conversations.</p><h3>Why a fake hyperintelligence?</h3><p>An entire nation of 120 citizens runs here on about 6.4 watts. A few kilobytes are enough to amuse visitors for 105 days. <b>What do we really want from intelligent machines, and how much are we willing to spend to have them answer us?</b> Weizenbaum (1976): the danger was never that ELIZA was intelligent, but that we believed it was. Jevons (1865): more efficient steam engines did not reduce coal consumption; quite the opposite. Over to you. Further reading: <i>It Took a Data Centre to Choose a Sofa</i> (National Library, PHE-05).</p></article>
+<p style="max-width:820px;margin:0 auto"><a class="retour" href="hyperintelligence.html">← Back to the counter</a></p>
+<p class="fin">Idea: Bran. Texts and code: Claude.</p>
+</div></main>
+
+  <footer class="site">
+    <span>Kouha-Waïna · no question stored.</span>
+    <span><a href="projet.html">How does it work?</a></span>
+    <span><a href="mentions.html">Legal notice</a></span>
+  </footer>
+</div>
+<script>window.MCL_BASE = "../";</script>
+<script src="../reglages.js"></script>
+<script src="../commun.js"></script>
+<script src="../lang.js"></script>
+</body>
+</html>

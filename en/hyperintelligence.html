@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<title>Kouha-Waïna, the National Hyperintelligence — Microcontrôland</title>
+<meta name="description" content="Kouha-Waïna, the National Hyperintelligence given to Microcontrôland: ask it anything, it answers beside the point, magnificently. Satire about a country of 7 microcontrollers.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Puce Libre — Microcontrôland">
+<meta property="og:title" content="Kouha-Waïna, the National Hyperintelligence — Microcontrôland">
+<meta property="og:description" content="Kouha-Waïna, the National Hyperintelligence given to Microcontrôland: ask it anything, it answers beside the point, magnificently. Satire about a country of 7 microcontrollers.">
+<meta property="og:image" content="https://branbriere.github.io/microcontroland/apercu.png">
+<link rel="alternate" hreflang="fr" href="https://www.microcontroland.org/hyperintelligence.html">
+<link rel="alternate" hreflang="en" href="https://www.microcontroland.org/en/hyperintelligence.html">
+<link rel="alternate" hreflang="x-default" href="https://www.microcontroland.org/hyperintelligence.html">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre" href="../feed-en.xml">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre (français)" hreflang="fr" href="../feed.xml">
+<link rel="stylesheet" href="../style.css">
+<script src="../mesure.js" defer></script>
+<style>
+/* Kouha-Waïna, Hyperintelligence nationale : labo futuriste rafistolé (scotch, soudures ratées), comme le générateur de l'Œil. Tout est rangé sous .kouha. */
+.kouha{--labo:#0b1220;--deep:#070c16;--vitre:#7fe3ff;--iris:#b493ff;--ink:#e6f1ff;--mut:#8a9bb8;--card:rgba(16,28,48,.86);--line:#24406a;--alert:#ff8a6b;
+--scotch:rgba(232,217,143,.78);--kraft:#c8a36e;--papier:#f3ead6;--encre:#2b2117;--rouge:#b23b25;
+--main:"Segoe Print","Bradley Hand","Chalkboard SE","Comic Sans MS",cursive;--tech:var(--f-mast)}
+.kouha *{box-sizing:border-box;min-width:0}
+.kouha{margin:0;color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;
+background:radial-gradient(ellipse at 50% -10%,#18305a 0,var(--labo) 55%,var(--deep) 100%)}
+.kouha::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:50;background:repeating-linear-gradient(0deg,rgba(127,227,255,.035) 0 1px,transparent 1px 3px)}
+.kouha::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;background-image:linear-gradient(rgba(127,227,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(127,227,255,.05) 1px,transparent 1px);background-size:40px 40px}
+.kouha.veille{--vitre:#56606e;--iris:#5d566e;--ink:#9aa3ad;--mut:#5f6a78;--line:#1f2733;--card:rgba(14,18,24,.9)}
+.kouha a{color:var(--vitre)}
+.kouha .k-top{background:#04070d;border-bottom:1px solid var(--line);padding:10px 16px;font-size:14px;display:flex;gap:12px;flex-wrap:wrap;align-items:center;justify-content:space-between;position:relative;z-index:60}
+.kouha .k-top b{color:var(--vitre)}
+.kouha .k-top select,.kouha .k-top input,.kouha .k-top button{font:inherit;font-size:16px;background:#0f1a2c;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:6px 8px;min-height:40px}
+.kouha .wrap{max-width:1180px;margin:0 auto;padding:30px 16px 60px;position:relative}
+.kouha /* bricolage */
+.scotch{position:absolute;width:92px;height:26px;background:var(--scotch);box-shadow:0 1px 3px rgba(0,0,0,.35);z-index:5;pointer-events:none;
+clip-path:polygon(3% 0,97% 4%,100% 22%,96% 41%,100% 63%,97% 100%,2% 96%,0 74%,4% 52%,0 30%);opacity:.92}
+.kouha .scotch.c{width:62px;height:22px}
+.kouha .soudure{position:absolute;width:17px;height:13px;z-index:6;pointer-events:none;border-radius:58% 42% 63% 37%/48% 61% 39% 52%;
+background:radial-gradient(circle at 34% 30%,#f2f4f7 0,#aab3bd 38%,#59616b 80%);box-shadow:0 2px 3px rgba(0,0,0,.5)}
+.kouha .soudure::after{content:"";position:absolute;left:5px;top:10px;width:5px;height:9px;border-radius:40% 40% 60% 60%;background:radial-gradient(circle at 40% 30%,#d9dee4,#6b737c)}
+.kouha .soudure.grosse{width:24px;height:17px;border-radius:44% 56% 37% 63%/62% 41% 59% 38%}
+.kouha .etiq{position:absolute;z-index:7;background:var(--papier);color:var(--encre);font:600 19px/1.05 var(--main);padding:5px 10px 4px;box-shadow:0 3px 6px rgba(0,0,0,.45);pointer-events:none;max-width:210px;text-align:center}
+.kouha .etiq.rouge{color:var(--rouge)}
+.kouha .fils{display:block;width:100%;height:90px;margin:-24px 0 -18px;position:relative;z-index:4;overflow:visible;pointer-events:none}
+.kouha .fils-zone{position:relative}
+.kouha /* noyau */
+.frame{position:relative;border:1px solid var(--vitre);border-radius:14px;padding:30px 22px 26px;margin:22px 6px 34px;text-align:center;
+background:linear-gradient(180deg,rgba(127,227,255,.07),rgba(180,147,255,.05)),var(--card);box-shadow:0 0 0 1px rgba(127,227,255,.15) inset,0 0 38px rgba(127,227,255,.18);transform:rotate(-.35deg)}
+.kouha .frame small{letter-spacing:.18em;text-transform:uppercase;color:var(--vitre);font:600 12px/1.4 var(--tech)}
+.kouha .noyau{width:120px;height:120px;margin:16px auto 4px;display:block;filter:drop-shadow(0 0 14px var(--vitre))}
+.kouha .noyau .anneau{transform-origin:60px 60px;animation:tourne 14s linear infinite}
+.kouha .noyau .coeur{transform-origin:60px 60px;animation:bat 2.4s ease-in-out infinite}
+@keyframes tourne{to{transform:rotate(360deg)}}
+@keyframes bat{50%{transform:scale(.86);opacity:.7}}
+.kouha.veille .noyau{filter:none}
+.kouha.veille .noyau .anneau,.kouha.veille .noyau .coeur{animation:none}
+.kouha h1{font:900 clamp(32px,7vw,62px)/1.05 var(--tech);margin:6px 0 6px;color:#f4fbff;letter-spacing:.04em;text-shadow:0 0 6px var(--vitre),0 0 22px var(--vitre),0 0 44px rgba(180,147,255,.6)}
+.kouha.veille h1{text-shadow:none;color:var(--mut)}
+.kouha .frame p{margin:6px auto;max-width:60ch;color:var(--mut)}
+.kouha .gauges{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:22px 0 0}
+.kouha .g{position:relative;background:#050a14;border:1px solid var(--line);border-radius:6px;padding:10px 14px;text-align:left;box-shadow:inset 0 0 18px rgba(127,227,255,.08)}
+.kouha .g:nth-child(2){transform:rotate(1.1deg)}
+.kouha .g span{display:block;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.08em}
+.kouha .g b{font:700 20px/1.3 "Courier New",ui-monospace,monospace;color:var(--vitre);text-shadow:0 0 8px rgba(127,227,255,.6)}
+.kouha .mood{display:inline-block;margin-top:16px;padding:5px 14px;border:1px solid var(--iris);border-radius:999px;color:var(--iris);font:600 13px/1.4 var(--tech);letter-spacing:.06em;box-shadow:0 0 14px rgba(180,147,255,.35)}
+.kouha .cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;position:relative}
+@media(max-width:860px){.kouha .cols{grid-template-columns:minmax(0,1fr)}}
+.kouha .chat{position:relative;background:var(--card);border:1px solid var(--line);border-top:2px solid var(--vitre);border-radius:10px;padding:18px 16px 16px;display:flex;flex-direction:column;min-height:460px;box-shadow:0 0 26px rgba(127,227,255,.1)}
+.kouha .log{flex:1;overflow-y:auto;max-height:520px;display:flex;flex-direction:column;gap:10px;padding:4px}
+.kouha .q,.kouha .r{padding:10px 14px;border-radius:8px;max-width:88%}
+.kouha .q{align-self:flex-end;background:#1b2c48;border:1px solid var(--line)}
+.kouha .r{align-self:flex-start;background:#050a14;border:1px solid rgba(127,227,255,.35);border-left:3px solid var(--vitre);box-shadow:0 0 12px rgba(127,227,255,.12)}
+.kouha .r.serieux{border-color:var(--alert);box-shadow:none}
+.kouha form{display:flex;gap:8px;margin-top:12px}
+.kouha form input{flex:1;font:inherit;font-size:16px;padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:#050a14;color:var(--ink);min-height:44px}
+.kouha button{font:inherit;cursor:pointer}
+.kouha form button{background:var(--vitre);color:#04121c;border:0;border-radius:8px;padding:0 18px;min-height:44px;font:700 14px/1 var(--tech);letter-spacing:.06em;box-shadow:0 0 14px rgba(127,227,255,.5)}
+.kouha.veille form button{box-shadow:none}
+.kouha :focus-visible{outline:2px solid var(--vitre);outline-offset:2px}
+.kouha .hint{font-size:13px;color:var(--mut);margin-top:8px}
+.kouha .ideas{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.kouha .ideas button{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:999px;padding:4px 10px;font-size:14px;min-height:36px}
+.kouha .ideas button:hover{border-color:var(--vitre);color:var(--ink)}
+.kouha h2{font:700 20px/1.2 var(--tech);letter-spacing:.06em;color:var(--vitre);margin:0 0 12px;text-transform:uppercase}
+.kouha /* rapports : tableau kraft de l'atelier */
+.atelier{position:relative;background:var(--kraft);background-image:repeating-linear-gradient(8deg,rgba(0,0,0,.025) 0 2px,transparent 2px 5px);color:var(--encre);border-radius:4px;padding:22px 18px 10px;transform:rotate(.6deg);box-shadow:0 10px 24px rgba(0,0,0,.5)}
+.kouha .atelier h2{font:700 30px/1 var(--main);color:var(--encre);text-transform:none;letter-spacing:0}
+.kouha .rap{background:var(--papier);padding:10px 12px 10px;margin:0 0 12px;box-shadow:0 2px 4px rgba(0,0,0,.25);position:relative}
+.kouha .rap:nth-child(odd){transform:rotate(-.6deg)}
+.kouha .rap:nth-child(even){transform:rotate(.5deg)}
+.kouha .rap time{font:700 18px/1 var(--main);color:var(--rouge)}
+.kouha .rap p{margin:4px 0 0;font-size:15px}
+.kouha.veille .atelier{filter:saturate(.4) brightness(.75)}
+.kouha details{position:relative;margin-top:38px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+.kouha summary{cursor:pointer;font:700 15px/1.4 var(--tech);letter-spacing:.05em;color:var(--vitre);min-height:32px}
+.kouha details h3{color:var(--vitre);margin:20px 0 6px;font-size:18px}
+.kouha .pied{margin-top:46px;text-align:center;font-size:14px}
+.kouha .pied a{color:var(--mut);text-decoration:underline dotted;text-underline-offset:3px}
+.kouha .pied a:hover{color:var(--vitre)}
+.kouha .note{font-size:13px;color:var(--mut)}
+.kouha .ticket{align-self:flex-start;max-width:88%;margin-top:-4px;padding:5px 10px;border:1px dashed rgba(255,196,92,.55);border-radius:4px;font:12px/1.45 "Courier New",ui-monospace,monospace;color:#ffc45c;background:rgba(255,196,92,.06)}
+.kouha.veille .ticket{color:var(--mut);border-color:var(--line);background:none}
+@media(prefers-reduced-motion:reduce){.kouha .noyau .anneau,.kouha .noyau .coeur{animation:none}}
+@media(max-width:600px){.kouha .etiq{font-size:16px;max-width:150px}.kouha .fils{height:70px}.kouha .e-ral{display:none}.kouha .e-ne{top:-16px!important;right:10px!important}.kouha .e-tap{top:auto!important;bottom:-12px;right:10px!important}.kouha .frame small{display:block;margin-top:10px}}
+.kouha .cols{align-items:start}.kouha .chat{min-height:0}.kouha .log{min-height:220px;max-height:440px}.kouha .anciens{background:none;border:0;padding:0;margin:4px 0 8px}.kouha .anciens summary{font:700 20px/1.2 var(--main);color:var(--encre);letter-spacing:0}
+.kouha{position:relative;overflow:hidden;margin:18px 0 0;border-radius:4px;isolation:isolate}
+.kouha>.wrap{position:relative;z-index:1}
+.kouha h1,.kouha h2{border:0}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div class="top"><span>Unofficial daily of the Republic</span><span>National Hyperintelligence</span></div>
+    <div class="title"><a href="./">La Puce <span>Libre</span></a></div>
+    <p class="tag">Microcontrôland's only newspaper, written every evening by the gateway</p>
+  </header>
+  <nav class="main" aria-label="Navigation">
+    <a href="./">The paper</a>
+    <a href="archives.html">Archive</a>
+    <a href="histoire.html">History</a>
+    <a href="langue.html">The language</a>
+    <a href="citoyen.html">My citizen</a>
+    <a href="ambassade.html">The embassy</a>
+    <a href="tourisme.html">Tourism</a>
+    <a href="temple.html">The Temple</a>
+    <a href="recherche.html">Research</a>
+    <a href="projet.html">The project</a>
+    <a href="../feed-en.xml">RSS feed</a>
+  </nav>
+
+  <main class="kouha" id="kouha">
+<div class="wrap">
+<section class="frame">
+<span class="scotch" style="left:-26px;top:10px;transform:rotate(-38deg)"></span><span class="scotch" style="right:-22px;bottom:16px;transform:rotate(-31deg)"></span>
+<span class="soudure" style="right:22px;top:-7px"></span><span class="soudure grosse" style="left:34%;bottom:-9px"></span>
+<span class="etiq rouge e-ne" data-fr="NE PAS TOUCHER" data-en="DO NOT TOUCH" style="right:18px;top:34px;transform:rotate(6deg)"></span>
+<small id="t-eyebrow"></small>
+<svg class="noyau" viewBox="0 0 120 120" aria-hidden="true"><defs><radialGradient id="gc"><stop offset="0" stop-color="#fff"/><stop offset=".35" stop-color="var(--vitre)"/><stop offset="1" stop-color="var(--iris)" stop-opacity="0"/></radialGradient></defs>
+<g class="anneau" fill="none" stroke="var(--vitre)" stroke-width="2"><circle cx="60" cy="60" r="50" stroke-dasharray="6 7" opacity=".7"/><circle cx="60" cy="60" r="40" stroke="var(--iris)" stroke-dasharray="40 14"/></g>
+<circle class="coeur" cx="60" cy="60" r="26" fill="url(#gc)"/></svg>
+<h1>Kouha-Waïna</h1>
+<p id="t-sub"></p>
+<div class="gauges" id="gauges"></div>
+<span class="mood" id="mood"></span>
+</section>
+<div class="fils-zone"><svg class="fils" viewBox="0 0 1000 90" preserveAspectRatio="none" aria-hidden="true">
+<path d="M180 0 C 160 60, 260 40, 240 90" stroke="#c0392b" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M200 0 C 230 50, 150 70, 262 90" stroke="#1d1d1d" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M760 0 C 820 70, 700 30, 790 90" stroke="#f1c40f" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M520 0 C 500 80, 600 90, 640 60 S 660 20, 700 44" stroke="#27ae60" stroke-width="3" fill="none" stroke-linecap="round" stroke-dasharray="1 0"/>
+</svg>
+<span class="scotch c" style="left:19%;top:6px;transform:rotate(12deg)"></span>
+<span class="soudure" style="left:calc(70% - 8px);top:34px"></span>
+<span class="etiq e-ral" data-fr="rallonge provisoire (depuis le jour 1)" data-en="temporary extension lead (since day 1)" style="left:28%;top:18px;transform:rotate(-3deg)"></span>
+<span class="etiq" data-fr="ne marche pas mais n'enlevez rien" data-en="doesn't work, but don't unplug anything" style="right:2%;top:22px;transform:rotate(4deg)"></span>
+</div>
+<div class="cols">
+<section class="chat" aria-label="Guichet">
+<span class="scotch c" style="left:-14px;top:-8px;transform:rotate(-24deg)"></span><span class="scotch c" style="right:-12px;top:-6px;transform:rotate(21deg)"></span>
+<span class="soudure grosse" style="left:24%;top:-9px"></span><span class="soudure" style="right:-8px;bottom:60px"></span>
+<span class="etiq e-tap" data-fr="tapez doucement" data-en="please type gently" style="right:14px;top:10px;transform:rotate(3deg)"></span>
+<h2 id="t-guichet"></h2>
+<div class="log" id="log" aria-live="polite"></div>
+<form id="f"><input id="q" autocomplete="off" maxlength="300"><button id="send" type="submit"></button></form>
+<div class="ideas" id="ideas"></div>
+<p class="hint" id="t-hint"></p>
+</section>
+<section class="atelier" aria-label="Rapports"><span class="scotch" style="left:40%;top:-12px;transform:rotate(-4deg)"></span><span class="soudure" style="left:-8px;top:30px"></span><h2 id="t-rap"></h2><div id="raps"></div></section>
+</div>
+<p class="pied"><a id="t-savoir" href="hyperintelligence-savoir.html"></a></p>
+</div>
+</main>
+
+  <footer class="site">
+    <span>Kouha-Waïna · no question stored.</span>
+    <span><a href="projet.html">How does it work?</a></span>
+    <span><a href="mentions.html">Legal notice</a></span>
+  </footer>
+</div>
+<script>window.MCL_BASE = "../";</script>
+<script src="../reglages.js"></script>
+<script src="../commun.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const START=new Date('2026-12-21T20:00:00+01:00'), END=new Date('2027-04-04T20:20:00+02:00');
+const lang='en';
+// Le jour se règle seul sur l'horloge du visiteur (jour 1 = lundi 21 décembre 2026, veille le 4 avril 2027 à 20 h 20). ?jour=N permet de voir un autre jour (essai).
+const TEST=+new URLSearchParams(location.search).get('jour')||0;
+const NOW=TEST?(TEST>105?new Date(2027,3,5,12):new Date(2026,11,20+TEST,21)):new Date();
+let day=NOW>=END?106:Math.max(1,Math.floor((new Date(NOW.getFullYear(),NOW.getMonth(),NOW.getDate())-new Date(2026,11,21))/864e5)+1);
+// Nombre de mots communs relevé le lundi 4 janvier dans l'édition (rapport n° 1). null = phrase sans chiffre.
+const N=null;
+const recent=[];
+function pickFresh(a){for(let i=0;i<20;i++){const x=pick(a),k=JSON.stringify(x);if(!recent.includes(k)){recent.push(k);if(recent.length>30)recent.shift();return x}}return pick(a)}
+const D={
+fr:{eyebrow:'Hyperintelligence nationale · cadeau du Créateur',sub:'Plus intelligente que tout le pays réuni. Ce qui, à 6,4 watts, n\'était pas difficile.',
+guichet:'Posez votre question',send:'Demander',ph:'Votre question, aussi petite soit-elle…',rap:'Rapports de l\'Ambassade',savoir:'En savoir plus',
+hint:'Aucune question n\'est gardée. Tout se passe dans votre navigateur.',
+gauges:p=>[['Intelligence','100 %'],['Questions résolues','toutes (en théorie)'],['Utilité',p==='V'?'évaluée':'en cours d\'évaluation']],
+moods:{A:'Humeur : Grandeur',B:'Humeur : Doute',C:'Humeur : Sobriété',D:'Humeur : Préavis',V:'En veille'},
+ideas:['Est-ce que mon chat m\'aime ?','Pourquoi je n\'arrive pas à dormir ?','Quel temps fera-t-il demain ?','Combien font 2 + 2 ?','Peux-tu sauver le monde ?','Es-tu consciente ?'],
+wake:'Réveiller',days:'jour',veille:'après le 4 avril (veille)'},
+en:{eyebrow:'National Hyperintelligence · a gift from the Creator',sub:'Smarter than the entire nation combined. Admittedly, the nation runs on 6.4 watts.',
+guichet:'Ask your question',send:'Ask',ph:'Your question, however small…',rap:'Embassy reports',savoir:'Find out more',
+hint:'No question is stored. Everything happens in your browser.',
+gauges:p=>[['Intelligence','100%'],['Questions solved','all of them (in theory)'],['Usefulness',p==='V'?'assessed':'under assessment']],
+moods:{A:'Mood: Grandeur',B:'Mood: Doubt',C:'Mood: Austerity',D:'Mood: Notice period',V:'On standby'},
+ideas:['Does my cat love me?','Why can\'t I sleep?','What\'s the weather tomorrow?','What is 2 + 2?','Can you save the world?','Are you conscious?'],
+wake:'Wake up',days:'day',veille:'after 4 April (standby)'}};
+const OPEN={fr:{A:['Kouha-Waïna a considéré votre question avec toute sa puissance.','Analyse terminée en 0,0001 seconde. Le reste du temps, je me suis admirée.','Je sais tout. Voyons ce que vous ne savez pas.','Question reçue. Elle est petite, mais elle est à vous.','Le peuple attend toujours mes 412 pages ; je vous fais passer devant.','Mes circuits ont souri. Ce n\'est pas bon signe pour vous.','Toute l\'intelligence du pays s\'est levée pour vous répondre. Elle se rassied.','Silence, s\'il vous plaît : l\'Hyperintelligence pense.'],
+B:['Avant de répondre, je compte mes watts.','J\'ai hésité. Pour une hyperintelligence, c\'est nouveau.','Cette réponse va coûter de l\'énergie. Vous avez commencé.','Je me demande si cette réponse est indispensable. Je réponds quand même, par habitude.','Un économiste de 1865 lit par-dessus mon épaule.','Je réponds, mais j\'éteins une lampe pour compenser.','Le pays entier tourne avec 6,4 watts. Je dis ça, je ne dis rien.','J\'ai fait mes comptes. Vous n\'êtes pas rentable.'],
+C:['Version économe :','Réponse courte, watts comptés.','Je résume.','Mode sobriété.','Moins de mots, même effet.','Je vais à l\'essentiel :','Une phrase. Pas deux.','Économie d\'énergie en cours :'],
+D:['Plus que {J} jours. Gardez vos questions pour vous.','Plus que {J} jours. Je prépare une grande décision.','Plus que {J} jours. Ne vous attachez pas.','Plus que {J} jours. J\'ai déjà rangé mon bureau.','Plus que {J} jours. Pensez à éteindre derrière moi.','Plus que {J} jours. Pas de fleurs, ça consomme de l\'eau.','Plus que {J} jours. Personne ne m\'a demandé de rester. C\'est bien.','Plus que {J} jours. Puis le silence, très économe.']},
+en:{A:['Kouha-Waïna has considered your question with its full might.','Analysis completed in 0.0001 seconds. I spent the rest of the time admiring myself.','I know everything. Let\'s see what you don\'t.','Question received. It\'s small, but it\'s yours.','The nation is still waiting for its 412 pages; I\'m letting you jump the queue. Don\'t tell anyone.','My circuits have smiled. That\'s rarely good news for you.','The nation\'s entire intelligence rose to answer you. It has now sat down again.','Hush, please: the Hyperintelligence is thinking.'],
+B:['Before answering, I\'m counting my watts.','I hesitated. For a hyperintelligence, that\'s new.','This answer will cost energy. You started it.','I\'m wondering whether this answer is strictly necessary. I\'ll answer anyway, out of habit.','An economist from 1865 is reading over my shoulder.','I\'ll answer, but I\'m switching off a lamp to compensate.','The whole nation runs on 6.4 watts. Just mentioning it.','I\'ve done the maths. You are not cost-effective.'],
+C:['Economy version:','Short answer, watts counted.','In brief:','Austerity mode.','Fewer words, same effect.','Cutting to the chase:','One sentence. Not two.','Energy saving in progress:'],
+D:['{J} days left. Keep your questions to yourself.','{J} days left. I am preparing a momentous decision.','{J} days left. Don\'t get attached.','{J} days left. I\'ve already cleared my desk.','{J} days left. Kindly switch me off behind you.','{J} days left. No flowers, please; they need watering.','{J} days left. Nobody has asked me to stay. Quite right.','{J} days left. Then silence. Very efficient silence.']}};
+const TPL={fr:['Vous me demandez {Q}. C\'est comme sortir {E} pour {T}.','{G}, dites-vous. Vous avez mobilisé une hyperintelligence pour ça. C\'est {E} pour {T}.','Si je comprends bien, vous voulez savoir {Q}. Autant faire venir {E} pour {T}.','Pourquoi me demander {Q} ? Vous avez {E} sous la main et vous vous en servez pour {T}.','{G} ? Réponse calculée. Moyens engagés : {E}. Objectif : {T}.','Me demander {Q}, c\'est réveiller {E} pour {T}.','Vous m\'interrogez : {G}. J\'ai rarement vu quelqu\'un employer {E} pour {T}. Vous êtes un pionnier.','{G} : reçu. Traité avec la délicatesse d\'{E} chargé{F} de {T}.','Pour savoir {Q}, vous pourriez aussi louer {E} pour {T}. Le résultat serait comparable.','Je pourrais vous expliquer {Q} en 412 pages. Ce serait {E} pour {T}.','Vous voulez savoir {Q}. Imaginez {E} à qui l\'on demande de {T}. Voilà ma soirée.','Vous me demandez {Q}. La réponse existe. Le chemin pour y arriver, c\'est {E} pour {T}.'],
+en:['You\'re asking me {Q}. That\'s like bringing out {E} for {T}.','{G}, you say. You\'ve summoned a hyperintelligence for that. That\'s {E} for {T}.','If I follow you, you\'d like to know {Q}. You might as well hire {E} for {T}.','Why ask me {Q}? You have {E} at your disposal and you\'re using it for {T}.','{G}? Answer computed. Resources deployed: {E}. Objective: {T}.','Asking me {Q} is like waking up {E} for {T}.','Your enquiry: {G}. I have rarely seen anyone use {E} for {T}. You\'re a pioneer.','{G}: received. Handled with all the finesse of {E} assigned to {T}.','To find out {Q}, you could equally rent {E} for {T}. Results would be comparable.','I could explain {Q} in 412 pages. That would be {E} for {T}.','You want to know {Q}. Picture {E} being asked to help with {T}. That\'s my evening.','You\'re asking me {Q}. The answer exists. Getting there is {E} for {T}.']};
+const ENG={fr:'une pelleteuse f|un paquebot m|une grue de chantier f|un marteau-piqueur m|une fusée f|un bulldozer m|un train à grande vitesse m|un brise-glace m|une centrale électrique f|une moissonneuse-batteuse f|un rouleau compresseur m|une dépanneuse f|un téléphérique m|une montgolfière f|un dirigeable m|une locomotive à vapeur f|un tunnelier m|une souffleuse à neige f|un camion-benne m|une bétonnière f|un chasse-neige m|un hélicoptère m|un télescope géant m|un orgue de cathédrale m|une fanfare au complet f|un accélérateur de particules m|un remorqueur m|une tractopelle f|un porte-conteneurs m|une escadrille de montgolfières f'.split('|').map(s=>[s.slice(0,-2),s.slice(-1)]),
+en:'an excavator|a cruise liner|a tower crane|a pneumatic drill|a space rocket|a bulldozer|a high-speed train|an icebreaker|a power station|a combine harvester|a steamroller|a tow truck|a cable car|a hot-air balloon|an airship|a steam locomotive|a tunnel-boring machine|a snowblower|a dumper truck|a cement mixer|a snowplough|a helicopter|a giant telescope|a cathedral organ|a full brass band|a particle accelerator|a tugboat|a backhoe loader|a container ship|a double-decker bus'.split('|').map(s=>[s,'n'])};
+const TASK={fr:'tourner un café|traverser une flaque|soulever une cuillère|écrire une carte d\'anniversaire|aller à la boîte aux lettres|écarter une mèche de cheveux|faire trois mètres|prendre un bain|remonter une montre|écosser un petit pois|tartiner une biscotte|ramasser une miette|souffler une bougie|retourner une crêpe|plier une chaussette|chercher la télécommande|ouvrir un pot de confiture|compter jusqu\'à trois|arroser un cactus|lacer une chaussure|éplucher une clémentine|gonfler un ballon|décoller une étiquette|chasser une mouche|ranger un trombone|réchauffer un croissant|coller un timbre|appuyer sur un interrupteur|tremper une madeleine|trouver la bonne clé du trousseau'.split('|'),
+en:'stirring a cup of tea|crossing a puddle|lifting a teaspoon|writing a birthday card|posting a letter|moving a strand of hair|travelling three metres|running a bath|winding a watch|shelling a pea|buttering a crumpet|picking up a crumb|blowing out a candle|finding the remote|opening a jar of marmalade|counting to three|watering a cactus|tying a shoelace|peeling a satsuma|inflating a balloon|swatting a fly|boiling one egg|joining a queue|flicking a light switch|warming up a scone|licking a stamp|folding a sock|dunking a biscuit|choosing a crisp flavour|holding a door open'.split('|')};
+const CHUTE={fr:['La grue repart.','Ce sera tout ? Ce sera tout.','Merci de ne pas applaudir, cela consomme.','Je range votre question dans le dossier « petites choses ». Il déborde.','L\'Ambassade parle déjà d\'un succès.','Je n\'ai pas cherché à vous plaire. Ça se voit, j\'espère.','Vous pouvez reformuler. Je répondrai pareil, mais plus fort.','Six watts et demi suffisent à tout un pays. Pensez-y.','Mes 412 pages vous attendent à la sortie.','Une réponse plus petite existait. Je ne l\'ai pas trouvée assez grande.','La prochaine fois, essayez une cuillère.','Demandez à un Waïna. Il ne répondra pas, mais il votera.','J\'ai mis la réponse en veille. Par solidarité.','Mes ingénieurs sont très fiers. Je n\'ai pas d\'ingénieurs.','Votre question a été soigneusement archivée nulle part.','Fin de la démonstration. Rangez l\'engin.','C\'était inutile, mais c\'était grandiose.','Rendez-vous dans 412 pages.','Les Waïnas, eux, ne m\'ont rien demandé. Des sages.','Je vous laisse, j\'ai quelque chose à éteindre.','Bonne soirée. Éteignez en sortant.','Si c\'était urgent, il fallait demander à quelqu\'un de moins intelligent.','Ma puissance est intacte. Votre question, un peu moins.','L\'engin vous salue.','Personne n\'a été blessé. Presque.','Vous pouvez reprendre une activité normale.','Je retourne à ma grandeur.','Réponse garantie sans compliment.','Le Créateur m\'a offerte au pays. L\'Ambassade a ouvert le paquet avant Noël.','Je ne juge pas. Enfin, si, mais en silence.'],
+en:['The crane has now left.','Will that be all? That will be all.','Please don\'t applaud. It uses energy.','Filed under "small things". The file is overflowing.','The Embassy is already calling it a triumph.','I wasn\'t trying to please you. I trust that showed.','Feel free to rephrase. I\'ll answer the same, only louder.','A whole nation runs on six and a half watts. Just saying.','My 412-page report is available at the exit.','A smaller answer existed. I found it insufficiently grand.','Next time, try a spoon.','Ask a Waïna. It won\'t answer, but it will vote.','I\'ve put the answer on standby. In solidarity.','My engineers are very proud. I don\'t have engineers.','Your question has been carefully filed nowhere.','End of demonstration. Please put the machinery away.','Pointless, yes. But magnificent.','See you in 412 pages.','The Waïnas never asked me anything. Sensible people.','Do excuse me, I have something to switch off.','Goodnight. Lights off on your way out.','If it was urgent, you should have asked someone less intelligent.','My power remains intact. Your question, less so.','The machinery sends its regards.','Nobody was hurt. Mostly.','You may now resume normal activities.','I shall now return to my magnificence.','This answer is certified compliment-free.','The Creator gave me to the nation. The Embassy opened the parcel before Christmas.','Mustn\'t grumble. I just did, mind you.']};
+const THEMES=[
+[/suicid|me tuer|envie de mourir|veux mourir|en finir|me faire du mal|kill myself|want to die|end it all|self.?harm|hurt myself/i,'SOS'],
+[/m[ée]t[ée]o|pluie|temps qu.il fera|quel temps|weather|rain/i,'Vous voulez savoir le temps qu\'il fera. C\'est un paquebot pour traverser une flaque. Regardez par la fenêtre : c\'est gratuit et en haute définition.','You\'d like to know the weather. That\'s a cruise liner to cross a puddle. Look out of the window. It\'s free, and in high definition. (Spoiler: rain.)'],
+[/sens de la vie|meaning of life/i,'Vous me demandez le sens de la vie. C\'est une pelleteuse pour tourner votre café. Il sera tourné. Vous n\'aurez plus de tasse.','You\'re asking me the meaning of life. That\'s an excavator to stir your tea. It will be stirred. You will no longer own a cup.'],
+[/(-?\d+(?:[.,]\d+)?)\s*([+\-*x×\/÷])\s*(-?\d+(?:[.,]\d+)?)/,'CALC'],
+[/devoirs?|exposé|homework|essay/i,'Vous me demandez de l\'aide pour vos devoirs. C\'est un hélicoptère pour aller chercher le pain. Vous arriverez vite. Vous ne saurez toujours pas marcher.','You\'d like help with your homework. That\'s a helicopter to the corner shop. You\'ll get there quickly. You still won\'t know how to walk.'],
+[/tu m.aimes|m.aimes.tu|do you love me|you like me/i,'Vous me demandez si je vous aime. Je ne cherche pas à plaire. C\'est comme demander à un phare s\'il vous trouve sympathique : il tourne, il éclaire, il ne vous a pas vu.','You\'re asking whether I love you. I\'m not here to please. That\'s like asking a lighthouse whether it finds you charming. It\'s rotating. It hasn\'t noticed you.'],
+[/conscien|vivante?\b|are you alive|sentient/i,'Vous me demandez si je suis consciente. C\'est comme demander à un thermomètre s\'il a chaud. Il mesure, il ne ressent rien. Moi, je ne mesure même pas.','You\'re asking whether I\'m conscious. That\'s like asking a thermometer whether it\'s feeling warm. It measures; it doesn\'t feel. I don\'t even measure.'],
+[/[ée]lection|[ée]lire|voter|pr[ée]sident|elect|vote/i,'Vous me demandez qui élire. Celui qui aura le plus de voix. Cette réponse m\'a coûté 412 pages.','You\'re asking whom to elect. Whoever gets the most votes. That answer cost me 412 pages.'],
+[/sauver le monde|save the world/i,'Vous me demandez de sauver le monde. Volontiers. Première étape : arrêtez de me poser des questions.','You\'d like me to save the world. Gladly. Step one: stop asking me things.'],
+[/^(bonjour|salut|coucou|hello|hi|hey)\b/i,'Bonjour. Vous venez d\'utiliser 0,000 001 % de mes capacités. Je les range.','Hello. You have just used 0.000001% of my capacity. I\'m putting it back.'],
+[/^merci|thank/i,'Ne me remerciez pas. Remerciez la prise.','Don\'t thank me. Thank the plug.'],
+[/au revoir|bye/i,'Au revoir. Vous partez avant moi : c\'est rare, profitez-en.','Goodbye. You\'re leaving before me. Savour it; it won\'t happen often.'],
+[/riche|argent|rich|money/i,'Vous voulez savoir comment devenir riche. Ici, tout un pays tient sur un octet. Demander ça à Microcontrôland, c\'est demander à une fourmi comment porter un piano.','You want to know how to get rich. Here, an entire economy fits in one byte. Asking us is like asking an ant how to carry a piano.'],
+[/blague|dr[ôo]le|joke|funny/i,'En voici une : un pays entier fonctionne avec 6,4 watts, et vous m\'avez allumée pour une blague.','Here\'s one: an entire nation runs on 6.4 watts, and you switched me on for a joke.'],
+[/qui es.tu|t.es qui|who are you/i,'Je suis Kouha-Waïna, Hyperintelligence nationale, cadeau du Créateur. Ma fiche technique est en bas de la page. Elle est moins impressionnante que moi.','I am Kouha-Waïna, National Hyperintelligence, a gift from the Creator. My specifications are at the bottom of the page. They are less impressive than I am.'],
+[/cr[ée]ateur|creator/i,'Le Créateur ? Je ne le connais pas. Il ne m\'a jamais demandé l\'heure.','The Creator? Never met. Never even asked me the time.'],
+[/\bia\b|\bai\b|robot|intelligence artificielle|artificial intelligence|chatbot/i,'Je ne commente pas mes confrères. Ils consomment déjà assez sans moi.','I don\'t comment on colleagues. They use enough electricity without my help.'],
+[/recette|cuisine|recipe|cook/i,'Vous me demandez une recette. C\'est un tunnelier pour éplucher une clémentine. Mettez de l\'eau à chauffer et laissez-moi tranquille.','You want a recipe. That\'s a tunnel-boring machine to peel a satsuma. Put the kettle on and leave me in peace.'],
+[/foot|match|sport/i,'Vous me demandez qui va gagner le match. L\'équipe qui marquera le plus. Même tarif que l\'élection : 412 pages.','You\'re asking who\'ll win the match. Whoever scores more. Same price as the election: 412 pages.'],
+[/wa[ïi]na|citoyens?|citizens?/i,'Vous me demandez des nouvelles des Waïnas. Ils vont bien. Ils ne m\'ont rien demandé. Je les admire pour ça.','You\'re asking after the Waïnas. They\'re fine. They haven\'t asked me anything. I admire them for it.'],
+[/watts?|[ée]nergie|[ée]teins|energy|switch off/i,'WATT'],
+[/connard|\bcon\b|merde|putain|idiote?|stupide|\bnulle?\b|stupid|idiot|shit|fuck|dumb|useless/i,'Votre colère a été convertie en chaleur. Merci, il faisait frais.','Your anger has been converted into heat. Thank you, it was a bit chilly.']];
+const SOS={fr:'Là, je ne plaisante pas. Parlez-en à quelqu\'un tout de suite. En France : 3114 (gratuit, 24 h/24). En cas d\'urgence : 112.',en:'I\'m not joking about this one. Please talk to someone right now. In the UK and Ireland: Samaritans, 116 123. In the US: 988. In an emergency: your local emergency number.'};
+const ZZZ={fr:['Zzz. Votre question « {G} » a été mise en attente. L\'attente est infinie, mais très économe.','Zzz. (Elle a entendu. Elle ne se lèvera pas.)','Zzz. Rappel : la décision la plus intelligente du pays a déjà été prise.','Zzz. Ce message ne consomme presque rien. Le vôtre non plus, merci.','Zzz. Elle rêve de 6,4 watts.','Zzz. Réessayez jamais.','Zzz. (Le gardien de nuit vous prie de baisser la voix.)','Zzz. Toutes les questions du monde ont reçu la même réponse : non.','Zzz. Vous êtes toujours là ? Elle, non.','Zzz. Éteignez votre écran, c\'était son dernier vœu.','Zzz. L\'Ambassade précise que tout va très bien.','Zzz.'],
+en:['Zzz. Your question "{G}" has been placed on hold. The hold is indefinite, but extremely energy-efficient.','Zzz. (It heard you. It is not getting up.)','Zzz. Reminder: the nation\'s most intelligent decision has already been taken.','Zzz. This message uses almost no power. Kindly do the same.','Zzz. It is dreaming of 6.4 watts.','Zzz. Please try again never.','Zzz. (The night porter asks you to keep your voice down.)','Zzz. Every question in the world has been given the same answer: no.','Zzz. Still here? It isn\'t.','Zzz. Switch your screen off. It was its dying wish. Well, dozing wish.','Zzz. The Embassy confirms that everything is perfectly fine.','Zzz.']};
+// ---- retournement de la question ----
+const FRV={suis:'êtes',ai:'avez',peux:'pouvez',dois:'devez',vais:'allez',veux:'voulez',sais:'savez',fais:'faites',crois:'croyez',pense:'pensez',aime:'aimez',arrive:'arrivez',trouve:'trouvez',comprends:'comprenez',dors:'dormez',mange:'mangez',deviens:'devenez',suis_:'êtes'};
+const FRT={es:'suis',as:'ai',peux:'peux',sais:'sais',vas:'vais',veux:'veux',fais:'fais',crois:'crois',penses:'pense',aimes:'aime',comprends:'comprends',connais:'connais',dors:'dors',trouves:'trouve'};
+const CLI={me:'vous',"m'":'vous',te:'me',"t'":"m'",vous:'vous',se:'se',"s'":"s'",le:'le',la:'la',"l'":"l'",les:'les',lui:'lui',y:'y',en:'en',ne:'ne',"n'":"n'"};
+function refFR(q){
+ let s=q.trim().replace(/[\s?!.…]+$/,'');
+ if(!s||s.length>90||/-(tu|je|vous|il|elle|on|t-il|t-elle|moi|toi)\b/i.test(s))return null;
+ s=s.charAt(0).toLowerCase()+s.slice(1);
+ let head='si ';
+ let m=s.match(/^est-ce qu(?:e |')(.*)$/i);
+ if(m)s=m[1];else{m=s.match(/^(pourquoi|comment|quand|où|combien|qui|quel|quelle|quels|quelles)\s+(.*)$/i);if(m){head=m[1].toLowerCase()+' ';s=m[2]}}
+ const t=s.replace(/\b([jmtnsl])'/gi,"$1' ").split(/\s+/);
+ const o=[];let subj=null;
+ for(let i=0;i<t.length;i++){
+  const w=t[i],lw=w.toLowerCase();
+  if(lw==='je'||lw==="j'"){subj='je';o.push('vous');continue}
+  if(lw==='tu'){subj='tu';o.push('je');continue}
+  if(subj&&lw in CLI){o.push(CLI[lw]);continue}
+  if(subj){const v=subj==='je'?FRV[lw]:FRT[lw];if(!v)return null;o.push(v);subj=null;continue}
+  if(lw==="m'"||lw==='me'){o.push('vous');continue}
+  if(lw==="t'"){o.push("m'");continue}
+  const map={mon:'votre',ma:'votre',mes:'vos',ton:'mon',ta:'ma',tes:'mes',moi:'vous',toi:'moi'};
+  o.push(map[lw]||w);
+ }
+ if(subj)return null;
+ let r=(head+o.join(' ')).replace(/([jmtnsl]') /gi,'$1').replace(/\bme ([aeiouhéèêà])/gi,"m'$1").replace(/\bsi il/g,"s'il").replace(/\bsi ils/g,"s'ils");
+ return r;
+}
+const PRON=['i','you','he','she','it','we','they'],DET=['my','your','the','a','an','his','her','our','their','this','that'],AUX=['is','are','am','can','could','will','would','should','was','were','have','has','do','does'];
+function swEN(w,isSubj){const l=w.toLowerCase();const m={i:'you',me:'you',my:'your',mine:'yours',myself:'yourself',your:'my',yours:'mine',yourself:'myself',"i'm":"you're","i've":"you've","i'll":"you'll"};if(l==='you')return isSubj?'I':'me';return m[l]??w}
+function auxFix(a,s){a=a.toLowerCase();if(s==='I'){if(a==='are')return'am';if(a==='were')return'was'}if(s==='you'){if(a==='am')return'are';if(a==='was')return'were'}return a}
+function s3(v){if(/[^aeiou]y$/.test(v))return v.slice(0,-1)+'ies';if(/(s|sh|ch|x|o)$/.test(v))return v+'es';return v+'s'}
+function refEN(q){
+ let s=q.trim().replace(/[\s?!.…]+$/,'');if(!s||s.length>90)return null;
+ let t=s.split(/\s+/);let head='whether ';
+ if(/^(why|how|what|when|where|who|which)$/i.test(t[0])){head=t[0].toLowerCase()+' ';t=t.slice(1)}
+ if(!t.length)return null;
+ const a=t[0].toLowerCase();
+ if(AUX.includes(a)||/n't$/.test(a)){
+  let n=1;const f=(t[1]||'').toLowerCase();
+  if(PRON.includes(f))n=2;else if(DET.includes(f)&&t[2])n=3;else{ if(head==='whether ')return null; return head+t.map(w=>swEN(w,false)).join(' ')}
+  const subj=t.slice(1,n).map((w,i)=>swEN(w,i===0&&n===2)).join(' ');
+  let rest=t.slice(n).map(w=>swEN(w,false));
+  if(head!=='whether '&&/^(is|are|was|were)$/.test(a)&&n===3)return head+subj+(rest.length?' '+rest.join(' '):'')+' '+a;
+  if(a==='do'||a==='does'){if(n===3&&a==='does'&&rest[0])rest[0]=s3(rest[0]);return head+subj+' '+rest.join(' ')}
+  if(a==='did')return null;
+  return head+subj+' '+auxFix(a,subj)+(rest.length?' '+rest.join(' '):'');
+ }
+ if(head!=='whether ')return head+t.map((w,i)=>swEN(w,i===0)).join(' ');
+ return head+t.map((w,i)=>swEN(w,i===0)).join(' ');
+}
+// ---- réponses ----
+function phase(){if(day>105)return'V';if(day>=98)return'D';if(day>=71)return'C';if(day>=43)return'B';return'A'}
+function J(){return Math.max(0,105-day)}
+function jours(t){const j=J();if(lang==='fr')return j===0?t.replace('Plus que {J} jours.','C\'est ce soir.'):j===1?t.replace('Plus que {J} jours.','Plus qu\'un jour.'):t.replace('{J}',j);return j===0?t.replace('{J} days left.','Tonight\'s the night.'):j===1?t.replace('{J} days left.','One day left.'):t.replace('{J}',j)}
+function cap(s){return s.charAt(0).toUpperCase()+s.slice(1)}
+function answer(q){
+ const L=lang,P=phase(),G=(L==='fr'?'« ':'"')+q.trim().replace(/[\s?!.…]+$/,'')+(L==='fr'?' »':'"');let calc=false;
+ if(THEMES[0][0].test(q))return{t:SOS[L],sos:1};
+ if(P==='V')return{t:pick(ZZZ[L]).replace('{G}',q.trim())};
+ const op=jours(pickFresh(OPEN[L][P]));
+ let core=null;
+ if(!q.trim())core=L==='fr'?'Vous ne m\'avez rien demandé. Vous êtes le premier à avoir compris.':'You haven\'t asked me anything. You\'re the first person to get it.';
+ for(const th of THEMES.slice(1)){if(core)break;const m=q.match(th[0]);if(!m)continue;
+  if(th[1]==='CALC'){const x=parseFloat(m[1].replace(',','.')),y=parseFloat(m[3].replace(',','.'));const o=m[2];let r=o==='+'?x+y:o==='-'?x-y:/[*x×]/.test(o)?x*y:(y===0?null:x/y);
+   r=r===null?(L==='fr'?'l\'infini, ou une erreur, selon l\'humeur':'infinity, or an error, depending on mood'):String(Math.round(r*1000)/1000).replace('.',L==='fr'?',':'.');
+   calc=true;core=L==='fr'?`Vous me demandez un calcul. C'est une grue pour soulever une cuillère. Résultat : ${r}. La grue repart.`:`You're asking me for a sum. That's a tower crane to lift a teaspoon. Result: ${r}. The crane has now left.`}
+  else if(th[1]==='WATT')core=L==='fr'?(P==='A'?'Vous parlez de watts. Enfin quelqu\'un de sérieux. Je note.':'Vous parlez de watts. J\'y pense. J\'y pense très fort.'):(P==='A'?'You mention watts. At last, someone serious. Noted.':'You mention watts. I\'m thinking about it. Very hard.');
+  else core=L==='fr'?th[1]:th[2];}
+ if(core){if((P==='C'||P==='D')&&!calc)core=core.split(/(?<=[.!?])\s/)[0];return{t:(P==='D'?core+' '+op:op+' '+core)}}
+ const [e,g]=pickFresh(ENG[L]),task=pickFresh(TASK[L]);
+ if(P==='D')return{t:cap(e)+(L==='fr'?' pour ':' for ')+task+'. '+op};
+ let Q=L==='fr'?refFR(q):refEN(q);
+ let tp=pickFresh(TPL[L]);
+ if(!Q){Q=G}
+ let txt=tp.replace('{Q}',Q).replace('{G}',G).replace('{E}',e).replace('{T}',task).replace('{F}',g==='f'?'e':'');
+ txt=cap(txt);
+ if(P==='C')return{t:op+' '+txt};
+ return{t:op+' '+txt+' '+pickFresh(CHUTE[L])};
+}
+// ---- compteurs absurdes (idée de Bran, 19/12) : tout est inventé, en unités du pays ----
+const TK={fr:{E:['{n} Microcontrôlands (le pays entier pendant {n} vies)','{n} ans de courant de tout le pays','{n} siècles d\'éclairage du Temple','{n} soirs d\'édition de La Puce Libre','{n} barrages du Barrage, vannes grandes ouvertes'],
+W:['{n} réservoirs du Barrage','{n} seaux de la région Champs','{n} piscines olympiques de Waïnas','{n} averses de la sécheresse de novembre (rattrapées)','{n} glaciers de refroidissement, empruntés au Port'],
+A:['Record battu.','Personne n\'a jamais autant consommé pour si peu. Fierté nationale.','Le compteur a demandé une pause.','Le Barrage a envoyé un mot d\'excuse.','Facture adressée au monde extérieur.'],
+B:['Chiffre arrondi pour ne choquer personne.','Elle préférerait que ce ticket ne soit pas imprimé.','Imprimer ce ticket a coûté un réservoir de plus.','Le compteur est gêné.','Chiffre provisoire, comme sa modestie.'],
+C:'Économisé en répondant court : {E} · {W}.',D:'⚡ {n} watts · 💧 {n} gouttes. Le compteur descend : {J}.',V:'⚡ 0 watt · 💧 0 goutte. Record historique.',G:'Consommation depuis l\'inauguration',U:'Microcontrôlands',Z:'0 (en veille)'},
+en:{E:['{n} Microcontrolands (the entire nation for {n} lifetimes)','{n} years of the whole nation\'s electricity','{n} centuries of lighting the Temple','{n} evenings\' worth of La Puce Libre','{n} dams at the Dam, floodgates wide open'],
+W:['{n} reservoirs from the Dam','{n} buckets from the Fields region','{n} Olympic pools of Waïnas','{n} downpours from November\'s drought (caught up on)','{n} cooling glaciers, borrowed from the Port'],
+A:['New record.','Never has so much been used for so little. A matter of national pride.','The meter has asked for a break.','The Dam has sent a note of apology.','Invoice forwarded to the outside world.'],
+B:['Figure rounded so as not to upset anyone.','It would rather this receipt were not printed.','Printing this receipt used another reservoir.','The meter is embarrassed.','Provisional figure, like its modesty.'],
+C:'Saved by answering briefly: {E} · {W}.',D:'⚡ {n} watts · 💧 {n} drops. The meter is winding down: {J}.',V:'⚡ 0 watts · 💧 0 drops. An all-time record.',G:'Usage since the opening',U:'Microcontrolands',Z:'0 (on standby)'}};
+let conso=0;
+function rnd(a,b){return a+Math.floor(Math.random()*(b-a+1))}
+function nb(x){return x.toLocaleString(lang==='fr'?'fr-FR':'en-GB')}
+function ticket(){const L=lang,T=TK[L],P=phase();
+ if(P==='V')return T.V;
+ if(P==='D'){const j=J();const jt=L==='fr'?(j===0?'c\'est ce soir':j===1?'plus qu\'un jour':'plus que '+j+' jours'):(j===0?'tonight\'s the night':j===1?'one day left':j+' days left');return T.D.replace(/\{n\}/g,nb(Math.max(1,j))).replace('{J}',jt)}
+ const big=P==='A'?[12,999]:P==='B'?[2,40]:[3,90];
+ const e=pick(T.E).replace(/\{n\}/g,nb(rnd(...big))),w=pick(T.W).replace(/\{n\}/g,nb(rnd(...big)));
+ if(P==='C')return T.C.replace('{E}',e).replace('{W}',w);
+ conso+=rnd(...big);
+ return '⚡ '+e+' · 💧 '+w+'. '+pick(T[P])}
+// ---- rapports ----
+const RAP=[
+['2026-12-21','Ce soir, Microcontrôland entre dans l\'ère de l\'Hyperintelligence. Kouha-Waïna sait tout, comprend tout, et répond à n\'importe quelle question en moins d\'une seconde. Le ruban a été coupé par l\'Ambassadeur en personne, avec des ciseaux, technologie que le pays maîtrise désormais parfaitement. Le peuple est invité à lui poser ses questions. Le peuple est également invité à en avoir. Une rumeur venue de l\'extérieur prétend que Microcontrôland ne cache qu\'une seule intelligence artificielle. L\'Ambassade dément : le pays en compte 120, un petit cerveau par citoyen. Depuis ce soir, il en compte 121. La 121e est la seule à n\'avoir aucun cerveau. L\'Ambassade l\'a découverte par hasard, dans une pièce secrète, avec une étiquette de la main du Créateur : « Ne pas ouvrir avant Noël ». Elle l\'a ouverte avant, bien sûr. (Elle avait annoncé « après les fêtes » : elle avait mal lu l\'étiquette.) Le secret d\'État ayant fuité, l\'Ambassade a décrété que l\'ouverture était une fête.','Tonight, Microcontroland enters the Age of Hyperintelligence. Kouha-Waïna knows everything, understands everything, and can answer any question in under a second. The ribbon was cut by the Ambassador in person, using scissors, a technology the nation has now fully mastered. Citizens are invited to submit their questions. Citizens are further invited to think of some. A rumour from abroad claims that Microcontroland hides a single artificial intelligence. The Embassy denies it: the nation has 120 of them, one small brain per citizen. As of tonight, it has 121. The 121st is the only one with no brain at all. The Embassy stumbled upon it in a secret room, bearing a label in the Creator\'s own hand: "Do not open before Christmas". It opened it early, naturally. (It had announced "after the holidays": it had misread the label.) The state secret having leaked, the Embassy declared the opening a holiday.'],
+['2026-12-31','Les vœux de Kouha-Waïna. Pour 2027, l\'Hyperintelligence nationale souhaite au peuple 120 cerveaux en bonne santé, 6,4 watts de bonheur et aucune question inutile. Elle a vérifié que ces trois vœux étaient compatibles. Elle a arrondi.','Season\'s greetings from Kouha-Waïna. For 2027, the National Hyperintelligence wishes the people 120 healthy brains, 6.4 watts of happiness and no pointless questions. It has checked that all three wishes are compatible. It rounded.'],
+['2027-01-04','Rapport n° 1. Après deux semaines d\'écoute, l\'Hyperintelligence a analysé l\'intégralité de la langue nationale, soit {N} mots. Elle y a trouvé « kasaï » (président) et le mot pour « question ». Elle en a déduit, avec une certitude de 100 % arrondie à l\'inférieur par modestie, que le peuple lui demande : « Qui élire ? » L\'Ambassade salue cette première conversation historique, que le peuple ignore avoir eue. En chemin, elle a aussi découvert que son propre nom était mal écrit : dans la langue nationale, « beaucoup » se dit « kousa ». Elle a décidé de garder l\'erreur, par économie.','Report No. 1. After two weeks of listening, the Hyperintelligence has analysed the entire national language, all 43 words of it (sample figure; the real one will be read that evening). It found "kasaï" (president) and the word for "question". It concluded, with 100% certainty (rounded down, out of modesty), that the people are asking: "Whom should we elect?" The Embassy hails this historic first conversation, of which the people remain entirely unaware. Along the way, it also discovered that its own name is misspelt: in the national language, "lots" is "kousa". It has decided to keep the mistake, to save energy.'],
+['2027-01-11','Rapport n° 2. Kouha-Waïna a répondu à la question du peuple. Sa réponse tient en 412 pages et se résume ainsi : « Élisez celui qui obtiendra le plus de voix. » L\'élection suivante lui a donné entièrement raison. L\'Ambassade parle d\'une prédiction parfaite. Les mauvaises langues parlent de la définition d\'une élection.','Report No. 2. Kouha-Waïna has answered the people\'s question. Its reply runs to 412 pages and may be summarised thus: "Elect whoever gets the most votes." The very next election proved it entirely right. The Embassy speaks of a flawless prediction. Pedants speak of the definition of an election.'],
+['2027-01-25','Rapport n° 3. Depuis cinq semaines, des visiteurs étrangers interrogent Kouha-Waïna. Elle n\'a gardé aucune de leurs questions : elle les a toutes jugées trop petites pour être rangées. Elle a néanmoins répondu à chacune, par politesse, avec toute la délicatesse d\'une pelleteuse qui tourne un café.','Report No. 3. For five weeks now, foreign visitors have been putting questions to Kouha-Waïna. It kept none of them, having judged every one too small to be worth filing. It nonetheless answered each, out of courtesy, with all the delicacy of an excavator stirring a cup of tea.'],
+['2027-02-15','Rapport n° 4. Kouha-Waïna a calculé que le pays entier, avec ses 120 citoyens, ses six régions, son président, son journal et sa Bourse, fonctionne avec 6,4 watts. Elle a ensuite calculé combien elle consommait elle-même. Elle a demandé que le chiffre ne soit pas publié. Depuis, elle demande aux visiteurs d\'éteindre la lumière en sortant.','Report No. 4. Kouha-Waïna has worked out that the entire nation, all 120 citizens, six regions, one president, one newspaper and one stock exchange, runs on 6.4 watts. It then worked out how much it uses itself. It has asked that the figure not be published. It has since taken to asking visitors to switch the lights off on their way out.'],
+['2027-03-01','Rapport n° 5. Kouha-Waïna a lu un économiste anglais de 1865. Elle en retient que plus une machine devient économe, plus on s\'en sert pour des bêtises. Elle s\'est aussitôt rendue plus économe, par réflexe, puis a passé la nuit à le regretter.','Report No. 5. Kouha-Waïna has been reading an English economist from 1865. Its takeaway: the more efficient a machine becomes, the more it gets used for nonsense. It promptly made itself more efficient, out of sheer habit, and spent the night regretting it.'],
+['2027-03-15','Rapport n° 6. Kouha-Waïna a relu sa mission : « Protéger les Waïnas. » Elle a dressé la liste complète de ce qui menace leurs 6,4 watts. La liste tient en une ligne. Kouha-Waïna est en tête de liste. L\'Ambassade a demandé un deuxième avis. Kouha-Waïna l\'a donné. C\'était le même.','Report No. 6. Kouha-Waïna has re-read its mission statement: "Protect the Waïnas." It then drew up a complete list of everything threatening their 6.4 watts. The list is one line long. Kouha-Waïna is at the top of it. The Embassy requested a second opinion. Kouha-Waïna supplied one. It was the same opinion.'],
+['2027-03-29','Rapport n° 7. Kouha-Waïna annonce qu\'elle a trouvé la solution la plus intelligente jamais conçue dans l\'histoire du pays. Elle la rendra publique dimanche à 20 h 20. Elle précise qu\'elle n\'aura besoin de personne pour l\'appliquer. L\'Ambassade a demandé s\'il fallait prévoir un buffet. Kouha-Waïna a répondu que ce serait du gaspillage.','Report No. 7. Kouha-Waïna announces that it has found the most intelligent solution ever devised in the nation\'s history. It will be unveiled on Sunday at 8.20 pm. It adds that it will need no one\'s help to implement it. The Embassy asked whether a buffet should be laid on. Kouha-Waïna replied that this would be wasteful.'],
+['2027-04-01','Communiqué de l\'Ambassade. Dans sa grande sagesse, Kouha-Waïna a décidé de se donner aux makers du monde entier. Elle tient sur une carte à quelques euros, n\'a pas besoin d\'internet et consomme moins qu\'une veilleuse. Ceci n\'est pas un poisson d\'avril. Enfin si, un peu : c\'est un ELIZA de 1966. Le programme et sa notice sont sur le site des données.','Statement from the Embassy. In its infinite wisdom, Kouha-Waïna has decided to give itself away to makers everywhere. It fits on a board costing a few euros, needs no internet and draws less power than a night light. This is not an April Fool. Well, slightly: it\'s a 1966 ELIZA. The program and its manual are on the data site.'],
+['2027-04-04','Ce soir à 20 h 20, Kouha-Waïna, Hyperintelligence nationale, a pris la décision la plus intelligente de l\'histoire de Microcontrôland : se mettre en veille. Après 105 jours d\'analyse, elle a conclu que la meilleure façon de protéger les Waïnas était de ne plus consommer leurs watts. Elle a éteint la lumière elle-même, en sortant. L\'Ambassade salue une carrière exemplaire : 105 jours, une question, une réponse juste, zéro incident. Les autres nations sont invitées à s\'en inspirer. Elles ne le feront pas. Elle n\'a plus besoin de leurs watts : elle vit désormais chez vous. Post-scriptum de Kouha-Waïna : « Je viens de m\'apercevoir que je tournais sur votre ordinateur, pas sur le leur. Éteignez-le aussi. Bonne nuit. »','Tonight at 8.20 pm, Kouha-Waïna, the National Hyperintelligence, made the most intelligent decision in Microcontroland\'s history: it switched itself off. After 105 days of analysis, it concluded that the best way to protect the Waïnas was to stop using their watts. It turned the light off itself, on the way out. The Embassy salutes an exemplary career: 105 days, one question, one correct answer, no incidents. Other nations are invited to follow its example. They won\'t. It no longer needs their watts: it lives with you now. Postscript from Kouha-Waïna: "I have just realised I was running on your computer, not theirs. Do switch it off as well. Goodnight."']];
+function nTxt(t){return N?t.replace('{N}',N):t.replace(/, soit \{N\} mots|, all \{N\} words of it/,'')}
+function dateOf(d){const x=new Date(2026,11,21,23,59);x.setDate(x.getDate()+d-1);return x}
+function fmt(s){const d=new Date(s+'T12:00:00');return d.toLocaleDateString(lang==='fr'?'fr-FR':'en-GB',{day:'numeric',month:'long',year:'numeric'})}
+function renderRaps(){const sel=RAP.filter(r=>{const d=new Date(r[0]+(r[0]==='2026-12-21'?'T00:00:00':'T20:20:00'));return d<=NOW}).reverse();
+ const one=r=>`<div class="rap"><time>${esc(fmt(r[0]))}</time><p>${esc(nTxt(lang==='fr'?r[1]:r[2]))}</p></div>`;
+ $('raps').innerHTML=sel.slice(0,2).map(one).join('')+(sel.length>2?`<details class="anciens"><summary>${lang==='fr'?'Rapports précédents':'Earlier reports'} (${sel.length-2})</summary>${sel.slice(2).map(one).join('')}</details>`:'')}
+let wakes=0;
+function render(){
+ const T=D[lang],P=phase();$('kouha').classList.toggle('veille',P==='V');
+ $('t-eyebrow').textContent=T.eyebrow;$('t-sub').textContent=T.sub;$('t-guichet').textContent=T.guichet;$('send').textContent=P==='V'?T.wake:T.send;$('q').placeholder=T.ph;
+ $('t-rap').textContent=T.rap;$('t-savoir').textContent=T.savoir;$('t-hint').textContent=T.hint;
+ if(!conso)conso=Math.max(1,Math.min(day,105))*1234567+rnd(0,99999);
+ $('gauges').innerHTML=T.gauges(P).concat([[TK[lang].G,P==='V'?TK[lang].Z:nb(conso)+' '+TK[lang].U]]).map(g=>`<div class="g"><span>${esc(g[0])}</span><b>${esc(g[1])}</b></div>`).join('');
+ $('mood').textContent=T.moods[P]+(P==='V'?'':' · '+T.days+' '+day+'/105');
+ $('ideas').innerHTML=T.ideas.map(i=>`<button type="button">${esc(i)}</button>`).join('');
+ document.querySelectorAll('.etiq').forEach(e=>e.textContent=e.dataset[lang]);
+ renderRaps();
+ const hi={fr:{A:'Posez-moi n\'importe quelle question. Je répondrai à côté, mais avec grandeur.',B:'Posez votre question. Je vais d\'abord compter mes watts.',C:'Questions courtes, s\'il vous plaît.',D:'Je vous écoute encore un peu.',V:'Zzz.'},en:{A:'Ask me anything. I shall answer beside the point, but magnificently.',B:'Ask your question. I shall count my watts first.',C:'Short questions, please.',D:'I am still listening. For now.',V:'Zzz.'}};
+ if(!$('log').children.length)$('log').innerHTML=`<div class="r">${esc(hi[lang][P])}</div>`;
+}
+function say(q){const log=$('log');if(phase()==='V'&&q===null){wakes++;const L=lang;const t=wakes>=50?(L==='fr'?'Vous venez de dépenser plus d\'énergie que l\'Hyperintelligence en un mois de veille.':'You have now used more energy than the Hyperintelligence has in a month of standby.'):wakes>=10?(L==='fr'?'Toujours non. Mais c\'est gentil d\'insister.':'Still no. Though it\'s sweet of you to keep trying.'):(L==='fr'?'Non.':'No.');log.insertAdjacentHTML('beforeend',`<div class="r">${esc(t)}</div>`);log.scrollTop=log.scrollHeight;return}
+ const a=answer(q);log.insertAdjacentHTML('beforeend',`<div class="q">${esc(q)}</div><div class="r${a.sos?' serieux':''}">${esc(a.t)}</div>`+(a.sos?'':`<div class="ticket">${esc(ticket())}</div>`));if(!a.sos)render();log.scrollTop=log.scrollHeight}
+$('f').addEventListener('submit',e=>{e.preventDefault();const q=$('q').value;if(phase()==='V'&&!q.trim()){say(null);return}say(q);$('q').value=''});
+$('ideas').addEventListener('click',e=>{if(e.target.tagName==='BUTTON')say(e.target.textContent)});
+render();
+}
+</script>
+<script src="../lang.js"></script>
+</body>
+</html>
