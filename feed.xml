@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Jour 74 — Microcontrôland bascule en démocratie fragile</title>
+    <link>https://branbriere.github.io/microcontroland/#jour-74</link>
+    <description>Sous le président Naïkaïth, le pays quitte le régime « Oligarchie ». La situation reste instable, ce que le palais appelle une stabilité dynamique.</description>
+    <pubDate>Mon, 21 Dec 2026 19:00:05 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-jour-74</guid>
+  </item>
+  <item>
     <title>Jour 73 — Naïkaïth élu avec 70 % : le sondage du matin lui en promettait 64</title>
     <link>https://branbriere.github.io/microcontroland/#jour-73</link>
     <description>Le nouveau président vient de la région Barrage, qui devient la capitale. Le sortant, Sita, est battu. La rue l'avait déjà chassé du palais. Il est revenu par la grande porte. C'est son passage nº 3 au pouvoir. Le sondeur annonce qu'il était prudent ; les électeurs, eux, étaient pressés.</description>
@@ -102,13 +109,6 @@
     <description>Sous le président Naïkaïth, le pays quitte le régime « Démocratie ». La situation reste instable.</description>
     <pubDate>Sat, 12 Dec 2026 19:00:03 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-jour-65</guid>
-  </item>
-  <item>
-    <title>Jour 64 — Naïkaïth élu président avec 42 % des voix</title>
-    <link>https://branbriere.github.io/microcontroland/#jour-64</link>
-    <description>Le nouveau président vient de la région Barrage, qui devient la capitale. Le sortant, Niwata, est battu.</description>
-    <pubDate>Fri, 11 Dec 2026 19:00:04 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-jour-64</guid>
   </item>
 </channel>
 </rss>
