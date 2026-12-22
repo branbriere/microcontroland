@@ -11,20 +11,20 @@ RULES v1.1
 - Win: checkmate, or a pawn breaking through to the last rank, straight ahead only.
 - Draw: stalemate, threefold repetition, or 80 half-moves without a capture or a pawn move.
 
-PUZZLE OF THE DAY (no. 1 of 45)
+PUZZLE OF THE DAY (no. 2 of 45)
 Board: rank 1 at the top. UPPERCASE = White, lowercase = Black, . = empty, * = empty offensive square.
 P pawn, N knight, B bishop, R rook, Q queen, K king.
 
-1  . N K B .
-2  . . . . .
-3  . P . Q .
-4  . . . R .
-5  . . . . .
-6  . q k . r
+1  . . . . R
+2  . . . N p
+3  K B . . b
+4  . Q . * p
+5  P . . . k
+6  q . r . .
    a b c d e
 
 To move: White
-Legal moves (26): b1-c3 b1-d2 b1-a3 c1-c2 c1-d2 c1-b2 d1-e2 d1-c2 b3-b4 b3-c4 b3-a4 d3-e3 d3-c3 d3-d2 d3-e4 d3-e2 d3-c4 d3-b5 d3-a6 d3-c2 d4-e4 d4-c4 d4-b4 d4-a4 d4-d5 d4-d6
+Legal moves (27): e1-d1 e1-c1 e1-b1 e1-a1 e1xe2 d2xe4 d2-c4 d2-b1 a3-a4 a3-a2 a3-b2 b3-c4 b3-d5 b3-e6 b3-c2 b3-d1 b3-a4 b3-a2 b4-c4 b4-d4 b4xe4 b4-a4 b4-b5 b4-b6 b4-c5 b4-d6 b4-c3
 
 Puzzle: White wins in 2 moves (checkmate or breakthrough), whatever the opponent does. Your answer: White's first move.
 The solution is published on the page for humans, in a folded box.
@@ -43,4 +43,4 @@ PLAY: on the page for humans (JavaScript). There is no way to submit a move yet;
 
 Microcontrôland is a fictional country. The Relic, its worship and its Ministry are inventions of this website; they parody no real religion.
 
-Page updated automatically after issue no. 74 of 21 December 2026.
+Page updated automatically after issue no. 75 of 22 December 2026.
