@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Jour 75 — Microcontrôland bascule en agitation révolutionnaire</title>
+    <link>https://branbriere.github.io/microcontroland/#jour-75</link>
+    <description>Sous le président Naïkaïth, le pays quitte le régime « Démocratie fragile ». La situation reste instable, ce que le palais appelle une stabilité dynamique.</description>
+    <pubDate>Tue, 22 Dec 2026 19:00:05 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-jour-75</guid>
+  </item>
+  <item>
     <title>Jour 74 — Microcontrôland bascule en démocratie fragile</title>
     <link>https://branbriere.github.io/microcontroland/#jour-74</link>
     <description>Sous le président Naïkaïth, le pays quitte le régime « Oligarchie ». La situation reste instable, ce que le palais appelle une stabilité dynamique.</description>
@@ -102,13 +109,6 @@
     <description>Révolte ! Le président Naïkaïth est renversé par 58 cerveaux rebelles (580 k hab)</description>
     <pubDate>Sat, 12 Dec 2026 21:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-depeche-1-1561</guid>
-  </item>
-  <item>
-    <title>Jour 65 — Microcontrôland bascule en démocratie fragile</title>
-    <link>https://branbriere.github.io/microcontroland/#jour-65</link>
-    <description>Sous le président Naïkaïth, le pays quitte le régime « Démocratie ». La situation reste instable.</description>
-    <pubDate>Sat, 12 Dec 2026 19:00:03 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-jour-65</guid>
   </item>
 </channel>
 </rss>

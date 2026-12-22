@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Day 75 — Microcontrôland slides into revolutionary unrest</title>
+    <link>https://branbriere.github.io/microcontroland/en/#jour-75</link>
+    <description>Under President Naïkaïth, the country leaves “Fragile democracy”. The situation remains unstable. This is described as stable.</description>
+    <pubDate>Tue, 22 Dec 2026 19:00:05 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-jour-75</guid>
+  </item>
+  <item>
     <title>Day 74 — Microcontrôland slides into fragile democracy</title>
     <link>https://branbriere.github.io/microcontroland/en/#jour-74</link>
     <description>Under President Naïkaïth, the country leaves “Oligarchy”. The situation remains unstable. This is described as stable.</description>
@@ -102,13 +109,6 @@
     <description>Revolt! President Naïkaïth toppled by 58 rebel brains (580k inhabitants)</description>
     <pubDate>Sat, 12 Dec 2026 21:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-depeche-1-1561</guid>
-  </item>
-  <item>
-    <title>Day 65 — Microcontrôland slides into fragile democracy</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-65</link>
-    <description>Under President Naïkaïth, the country leaves “Democracy”. The situation remains unstable. This is described as stable.</description>
-    <pubDate>Sat, 12 Dec 2026 19:00:03 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-65</guid>
   </item>
 </channel>
 </rss>
