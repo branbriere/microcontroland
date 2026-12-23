@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Jour 76 — Sita élu avec 90 % : le sondage du matin lui en promettait 75</title>
+    <link>https://branbriere.github.io/microcontroland/#jour-76</link>
+    <description>Le nouveau président vient de la région Champs, qui devient la capitale. Le sortant, Naïkaïth, est battu. Ancien ministre limogé, il tient sa revanche, servie froide. C'est son passage nº 3 au pouvoir. Le sondeur annonce qu'il était prudent ; les électeurs, eux, étaient pressés.</description>
+    <pubDate>Wed, 23 Dec 2026 19:00:05 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-jour-76</guid>
+  </item>
+  <item>
     <title>Jour 75 — Microcontrôland bascule en agitation révolutionnaire</title>
     <link>https://branbriere.github.io/microcontroland/#jour-75</link>
     <description>Sous le président Naïkaïth, le pays quitte le régime « Démocratie fragile ». La situation reste instable, ce que le palais appelle une stabilité dynamique.</description>
@@ -102,13 +109,6 @@
     <description>Élection post-révolution : Sita (Champs) élu avec 78 %</description>
     <pubDate>Sat, 12 Dec 2026 23:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-depeche-1-1563</guid>
-  </item>
-  <item>
-    <title>Dernière minute — Révolte ! Le président Naïkaïth est renversé par 58 cerveaux rebelles (580 k hab)</title>
-    <link>https://branbriere.github.io/microcontroland/</link>
-    <description>Révolte ! Le président Naïkaïth est renversé par 58 cerveaux rebelles (580 k hab)</description>
-    <pubDate>Sat, 12 Dec 2026 21:00:01 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-depeche-1-1561</guid>
   </item>
 </channel>
 </rss>
