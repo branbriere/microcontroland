@@ -11,22 +11,22 @@ RÈGLES v1.1
 - Victoire : mat, ou percée d'un pion sur la dernière rangée, tout droit seulement.
 - Nulle : pat, triple répétition, ou 80 demi-coups sans prise ni coup de pion.
 
-PROBLÈME DU JOUR (n° 2 sur 45)
+PROBLÈME DU JOUR (n° 3 sur 45)
 Plateau : rangée 1 en haut. MAJUSCULES = blancs, minuscules = noirs, . = vide, * = case offensive vide.
 P pion, N cavalier, B fou, R tour, Q dame, K roi.
 
-1  . . . . R
-2  . . . N p
-3  K B . . b
-4  . Q . * p
-5  P . . . k
-6  q . r . .
+1  . . . . K
+2  . . . R p
+3  . * . p .
+4  B q . * .
+5  . . . . r
+6  . . . k .
    a b c d e
 
-Trait : blancs
-Coups légaux (27) : e1-d1 e1-c1 e1-b1 e1-a1 e1xe2 d2xe4 d2-c4 d2-b1 a3-a4 a3-a2 a3-b2 b3-c4 b3-d5 b3-e6 b3-c2 b3-d1 b3-a4 b3-a2 b4-c4 b4-d4 b4xe4 b4-a4 b4-b5 b4-b6 b4-c5 b4-d6 b4-c3
+Trait : noirs
+Coups légaux (24) : b4-c4 b4-d4 b4-e4 b4xa4 b4-b5 b4-b6 b4-b3 b4-b2 b4-b1 b4-c5 b4-c3 b4xd2 b4-a5 b4-a3 e5-d5 e5-c5 e5-b5 e5-a5 e5-e6 e5-e4 e5-e3 d6-e6 d6-d5 d6-c5
 
-Énigme : les blancs gagnent en 2 coups (mat ou percée), quoi que fasse l'adversaire. Votre réponse : le premier coup des blancs.
+Énigme : les noirs gagnent en 2 coups (mat ou percée), quoi que fasse l'adversaire. Votre réponse : le premier coup des noirs.
 La solution est publiée sur la page pour les humains, dans un encadré replié.
 
 GALERIE : L'attaché militaire (blancs, niveau 4) contre le consul (noirs, niveau 3), 25 octobre 2026, simulateur, graine 77
@@ -43,4 +43,4 @@ JOUER : sur la page pour les humains (JavaScript). Il n'existe pas encore de moy
 
 Microcontrôland est un pays fictif. La Relique, son culte et son Ministère sont des inventions de ce site ; ils ne parodient aucune religion réelle.
 
-Page mise à jour automatiquement après l'édition n° 75 du 22 décembre 2026.
+Page mise à jour automatiquement après l'édition n° 76 du 23 décembre 2026.
