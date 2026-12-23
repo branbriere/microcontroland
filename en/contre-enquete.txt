@@ -454,6 +454,7 @@ The investigator's verdict : In five days the country showed two ways of falling
 The investigator's notebook
 One card per election, revolt, palace coup or power vacuum, recomputed every evening from the published raw files. Figures, nothing but figures: the jokes are kept for the files.
 
+- 23 December 2026, 7 pm · Election: Sita (Fields) elected with 90%, Naïkaïth defeated (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-23.json)
 - 20 December 2026, 5 pm · Election: Naïkaïth (Dam) elected with 70%, Sita defeated (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-20.json)
 - 17 December 2026, 3 pm · Post-revolution election: Sita (Fields) elected with 92% (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-17.json)
 - 17 December 2026, 1 pm · Revolt! President Naïkaïth toppled by 48 rebel brains (480k inhabitants) (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-17.json)
