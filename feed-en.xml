@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Day 78 — A quiet day in the Fields</title>
+    <link>https://branbriere.github.io/microcontroland/en/#jour-78</link>
+    <description>No drama. No coup. The country stands at 67% satisfaction, which will do.</description>
+    <pubDate>Fri, 25 Dec 2026 19:00:06 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-jour-78</guid>
+  </item>
+  <item>
     <title>Day 77 — Naïkaïth returns to government</title>
     <link>https://branbriere.github.io/microcontroland/en/#jour-77</link>
     <description>A former minister, Naïkaïth is back in a seat beside President Sita. The seat had been kept.</description>
@@ -102,13 +109,6 @@
     <description>At 03:00 the country slid into “Autocracy” under President Sita. At 18:00 it moved to “Oligarchy” under President Sita.</description>
     <pubDate>Mon, 14 Dec 2026 19:00:05 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-jour-67</guid>
-  </item>
-  <item>
-    <title>Day 66 — The street topples President Naïkaïth</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-66</link>
-    <description>58 rebel brains, about 580k inhabitants, have brought down the government. The revolt began in the Fields region. An election is being held at once, while the mood lasts.</description>
-    <pubDate>Sun, 13 Dec 2026 19:00:03 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-66</guid>
   </item>
 </channel>
 </rss>
