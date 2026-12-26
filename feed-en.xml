@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Day 79 — Epidemic in the Refineries region</title>
+    <link>https://branbriere.github.io/microcontroland/en/#jour-79</link>
+    <description>Output in the region is falling. Fear is spreading faster.</description>
+    <pubDate>Sat, 26 Dec 2026 19:00:06 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-jour-79</guid>
+  </item>
+  <item>
     <title>Day 78 — A quiet day in the Fields</title>
     <link>https://branbriere.github.io/microcontroland/en/#jour-78</link>
     <description>No drama. No coup. The country stands at 67% satisfaction, which will do.</description>
@@ -102,13 +109,6 @@
     <description>Pay below what they are used to, tempers above the line. The strikers will mint nothing and be paid nothing until further notice. Both sides call this a matter of principle.</description>
     <pubDate>Tue, 15 Dec 2026 19:00:04 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-jour-68</guid>
-  </item>
-  <item>
-    <title>Day 67 — Two shifts in one day: from “Fragile democracy” to “Oligarchy”</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-67</link>
-    <description>At 03:00 the country slid into “Autocracy” under President Sita. At 18:00 it moved to “Oligarchy” under President Sita.</description>
-    <pubDate>Mon, 14 Dec 2026 19:00:05 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-67</guid>
   </item>
 </channel>
 </rss>
