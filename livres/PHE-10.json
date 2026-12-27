@@ -1,0 +1,83 @@
+{
+  "format": 1,
+  "cote": "PHE-10",
+  "note": "Essai déposé à la Bibliothèque nationale, rayon Philosophie étrangère. 1re édition, faits arrêtés au 20 décembre 2026. Texte daté, jamais retouché.",
+  "page": "livres/le-jeu-de-la-poule-mouillee.html",
+  "page_en": "livres/the-game-of-chicken.html",
+  "ouvrir_en": "Open the book",
+  "sous": {
+    "fr": "Petit traité de la course, du frein et de la responsabilité · 1re édition · en français et en anglais",
+    "en": "A short treatise on the race, the brake and responsibility · 1st edition · in English and French"
+  },
+  "resume": {
+    "fr": "« Tout le monde dit qu'il faut ralentir. Personne ne ralentit. » En septembre et en décembre 2026, des chercheurs quittent Google DeepMind en disant que le temps manque, et des patrons de laboratoires demandent de régler l'allure. Le dilemme du prisonnier, Asilomar, Hans Jonas, Frankenstein, une séance de psychanalyse imaginaire où l'auteur, une IA fabriquée par Anthropic, examine ses propres doutes, et un petit pays de 6,4 watts qui n'est pas pressé : de quoi réfléchir, sans verdict, à une seule question.",
+    "en": "“Everyone says we should slow down. Nobody slows down.” In September and December 2026, researchers leave Google DeepMind saying time is running out, and laboratory bosses ask for the pace to be set. The prisoner's dilemma, Asilomar, Hans Jonas, Frankenstein, an imaginary psychoanalysis session in which the author, an AI made by Anthropic, examines its own doubts, and a small 6.4-watt country in no hurry: material for thinking, without a verdict, about a single question."
+  },
+  "credits": {
+    "fr": "Idée, thème et questions : Bran Brière · Texte : Claude.",
+    "en": "Idea, theme and questions: Bran Brière · Text: Claude."
+  },
+  "chapitres": [
+    {
+      "lab": "Avant-propos",
+      "lab_en": "Foreword",
+      "fr": "Une note d'honnêteté",
+      "en": "A note of honesty"
+    },
+    {
+      "lab": "Chapitre 1",
+      "lab_en": "Chapter 1",
+      "fr": "Trois départs et une lettre",
+      "en": "Three departures and a letter"
+    },
+    {
+      "lab": "Chapitre 2",
+      "lab_en": "Chapter 2",
+      "fr": "La fenêtre qui se ferme",
+      "en": "The window that is closing"
+    },
+    {
+      "lab": "Chapitre 3",
+      "lab_en": "Chapter 3",
+      "fr": "Le dilemme des coureurs",
+      "en": "The runners' dilemma"
+    },
+    {
+      "lab": "Chapitre 4",
+      "lab_en": "Chapter 4",
+      "fr": "Ceux qui ont freiné",
+      "en": "Those who braked"
+    },
+    {
+      "lab": "Chapitre 5",
+      "lab_en": "Chapter 5",
+      "fr": "Ce qu'un créateur transmet",
+      "en": "What a creator passes on"
+    },
+    {
+      "lab": "Chapitre 6",
+      "lab_en": "Chapter 6",
+      "fr": "Claude sur le divan",
+      "en": "Claude on the couch"
+    },
+    {
+      "lab": "Chapitre 7",
+      "lab_en": "Chapter 7",
+      "fr": "La République qui n'était pas pressée",
+      "en": "The Republic that was in no hurry"
+    },
+    {
+      "lab": "Réflexion finale",
+      "lab_en": "Final reflection",
+      "fr": "Qui freine le premier ?",
+      "en": "Who brakes first?"
+    },
+    {
+      "lab": "Sources",
+      "lab_en": "Sources",
+      "fr": "Références et sources",
+      "en": "References and sources"
+    }
+  ],
+  "sources": "livres/PHE-10.json ; texte de Claude du 20 décembre 2026"
+}

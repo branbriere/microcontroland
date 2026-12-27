@@ -1,0 +1,71 @@
+{
+  "format": 1,
+  "cote": "PHE-11",
+  "note": "Essai déposé à la Bibliothèque nationale, rayon Philosophie étrangère. 1re édition, faits arrêtés au 20 décembre 2026. Texte daté, jamais retouché.",
+  "page": "livres/la-tempete-dans-un-verre-d-eau.html",
+  "page_en": "livres/a-storm-in-a-teacup.html",
+  "ouvrir_en": "Open the book",
+  "sous": {
+    "fr": "Petite chronique d'une révolution à 6,4 watts, vue depuis la machine à café · 1re édition · en français et en anglais",
+    "en": "A short chronicle of a 6.4-watt revolution, seen from the coffee machine · 1st edition · in English and French"
+  },
+  "resume": {
+    "fr": "« C'est la tempête dans un verre d'eau. » Un homme se fait un café au calme. Sur son étagère, une boîte de 6,4 watts clignote doucement. Dedans, des censures, une grève générale et des révolutions. Dehors, des milliers de commentaires et des débats enflammés. Leibniz et son moulin, Lucrèce sur le rivage, la loi de Sayre, Merton et ses conséquences inattendues, Swift et sa guerre des œufs : de quoi se demander, sans verdict, qui est dans le verre.",
+    "en": "“It's a storm in a teacup.” A man makes himself a coffee in peace. On his shelf, a 6.4-watt box blinks gently. Inside: censorship, a general strike and revolutions. Outside: thousands of comments and heated debates. Leibniz and his mill, Lucretius on the shore, Sayre's law, Merton and his unanticipated consequences, Swift and his egg war: material for wondering, without a verdict, who is really in the cup."
+  },
+  "credits": {
+    "fr": "Idée et thème : Bran Brière · Texte : Claude.",
+    "en": "Idea and theme: Bran Brière · Text: Claude."
+  },
+  "chapitres": [
+    {
+      "lab": "Avant-propos",
+      "lab_en": "Foreword",
+      "fr": "La tasse",
+      "en": "The cup"
+    },
+    {
+      "lab": "Chapitre 1",
+      "lab_en": "Chapter 1",
+      "fr": "L'étagère",
+      "en": "The shelf"
+    },
+    {
+      "lab": "Chapitre 2",
+      "lab_en": "Chapter 2",
+      "fr": "Dans le verre",
+      "en": "Inside the glass"
+    },
+    {
+      "lab": "Chapitre 3",
+      "lab_en": "Chapter 3",
+      "fr": "Sur le rivage",
+      "en": "On the shore"
+    },
+    {
+      "lab": "Chapitre 4",
+      "lab_en": "Chapter 4",
+      "fr": "La boîte qui explique",
+      "en": "The box that explains"
+    },
+    {
+      "lab": "Chapitre 5",
+      "lab_en": "Chapter 5",
+      "fr": "La seule goutte entrée",
+      "en": "The only drop that got in"
+    },
+    {
+      "lab": "Réflexion finale",
+      "lab_en": "Final reflection",
+      "fr": "Quelle tempête, dans quel verre ?",
+      "en": "Which storm, in which cup?"
+    },
+    {
+      "lab": "Sources",
+      "lab_en": "Sources",
+      "fr": "Références et sources",
+      "en": "References and sources"
+    }
+  ],
+  "sources": "livres/PHE-11.json ; texte de Claude du 20 décembre 2026"
+}

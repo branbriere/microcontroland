@@ -1,0 +1,95 @@
+{
+  "format": 1,
+  "cote": "PHE-13",
+  "note": "Essai déposé à la Bibliothèque nationale, rayon Philosophie étrangère. 1re édition, faits arrêtés au 24 décembre 2026. Texte daté, jamais retouché.",
+  "page": "livres/il-y-avait-quelqu-un-dans-la-boite.html",
+  "page_en": "livres/someone-was-in-the-box.html",
+  "ouvrir_en": "Open the book",
+  "sous": {
+    "fr": "Petites histoires drôles et vraies de l'intelligence artificielle, du Turc mécanique aux grands bavards · 1re édition · en français et en anglais",
+    "en": "Funny and true little stories of artificial intelligence, from the Mechanical Turk to the great chatterboxes · 1st edition · in English and French"
+  },
+  "resume": {
+    "fr": "« Mais il y a quelqu'un dedans ? » En 1770, oui : un joueur d'échecs caché dans l'armoire du Turc mécanique. Puis viennent les promesses d'un seul été, un paranoïaque chez un psychothérapeute qui ne sont ni l'un ni l'autre, un trombone licencié par sa propre entreprise, un coup d'échecs joué par un bug, une voiture vendue un dollar, de la colle sur la pizza et un frigo rempli de cubes de tungstène. L'histoire de l'intelligence artificielle par ses petites histoires vraies, sans technique et sans verdict.",
+    "en": "“But is there someone in there?” In 1770, yes: a chess player hidden in the Mechanical Turk's cabinet. Then come promises made for a single summer, a paranoid patient and a psychotherapist who were neither, a paperclip sacked by its own company, a chess move played by a bug, a car sold for one dollar, glue on pizza and a fridge full of tungsten cubes. The history of artificial intelligence through its true little stories, with no technical jargon and no verdict."
+  },
+  "credits": {
+    "fr": "Idée et thème : Bran Brière · Texte : Claude.",
+    "en": "Idea and theme: Bran Brière · Text: Claude."
+  },
+  "chapitres": [
+    {
+      "lab": "Avant-propos",
+      "lab_en": "Foreword",
+      "fr": "Une boîte sur une étagère",
+      "en": "A box on a shelf"
+    },
+    {
+      "lab": "Chapitre 1",
+      "lab_en": "Chapter 1",
+      "fr": "Le joueur d'échecs qui avait des jambes",
+      "en": "The chess player with legs"
+    },
+    {
+      "lab": "Chapitre 2",
+      "lab_en": "Chapter 2",
+      "fr": "Il suffira d'un été",
+      "en": "One summer should do it"
+    },
+    {
+      "lab": "Chapitre 3",
+      "lab_en": "Chapter 3",
+      "fr": "Le paranoïaque chez le psy",
+      "en": "The paranoid on the couch"
+    },
+    {
+      "lab": "Chapitre 4",
+      "lab_en": "Chapter 4",
+      "fr": "Les hivers",
+      "en": "The winters"
+    },
+    {
+      "lab": "Chapitre 5",
+      "lab_en": "Chapter 5",
+      "fr": "Le coup du bug",
+      "en": "The bug that played chess"
+    },
+    {
+      "lab": "Chapitre 6",
+      "lab_en": "Chapter 6",
+      "fr": "Les légendes qui ont la vie dure",
+      "en": "Legends that refuse to die"
+    },
+    {
+      "lab": "Chapitre 7",
+      "lab_en": "Chapter 7",
+      "fr": "2016, le sublime et le désastre",
+      "en": "2016, the sublime and the disaster"
+    },
+    {
+      "lab": "Chapitre 8",
+      "lab_en": "Chapter 8",
+      "fr": "Les grands bavards",
+      "en": "The great chatterboxes"
+    },
+    {
+      "lab": "Chapitre 9",
+      "lab_en": "Chapter 9",
+      "fr": "Claude sur l'étagère",
+      "en": "Claude on the shelf"
+    },
+    {
+      "lab": "Réflexion finale",
+      "lab_en": "Closing thoughts",
+      "fr": "Qui est dans la boîte ?",
+      "en": "Who is in the box?"
+    },
+    {
+      "lab": "Sources",
+      "lab_en": "Sources",
+      "fr": "Références et sources",
+      "en": "References and sources"
+    }
+  ],
+  "sources": "livres/PHE-13.json ; texte de Claude du 24 décembre 2026"
+}
