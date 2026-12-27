@@ -34,6 +34,9 @@
       ministers: (n) => `${n} ministre${n > 1 ? 's' : ''}`, goal: 'Objectif atteint', res: 'Ressources',
       sat: 'Satisfaction', fear: 'Peur', anger: 'Colère', satN: (n) => `Satisfaction, ${n} dernières éditions.`,
       eco: 'L\'octet', ecoOct: 'Octets', ecoVal: 'Valeur', ecoJob: 'Chômeurs', ecoStrike: 'en grève', ecoGeneral: 'Grève générale en cours.',
+      parad: 'Le paradoxe du déficit', paradSub: 'Solde du jour (en % des ventes) et ce que le commerce a changé au revenu de la région.',
+      paradBal: 'Solde du jour', paradEff: 'Effet sur le revenu', paradAria: 'Solde et effet sur le revenu, par région',
+      paradNote: 'Un quart de ce que produit chaque région passe par le commerce ; le reste est partagé par le comptoir national. Une région en déficit reçoit donc plus qu\'elle n\'envoie : les barres se regardent en miroir.',
       trade: 'Marchés entre régions', tradeBal: 'Solde du jour', tradeYest: 'Hier', tradeRate: (r) => `Pour 1 octet ${r}`,
       tradeSur: 'excédent', tradeDef: 'déficit', tradeEven: 'équilibre',
       tradeTop: (a, b) => `Plus fort excédent : <b>${a}</b>. Plus fort déficit : <b>${b}</b>.`,
@@ -66,6 +69,9 @@
       ministers: (n) => `${n} minister${n > 1 ? 's' : ''}`, goal: 'Target reached', res: 'Resources',
       sat: 'Satisfaction', fear: 'Fear', anger: 'Anger', satN: (n) => `Satisfaction, last ${n} issues.`,
       eco: 'The byte', ecoOct: 'Bytes', ecoVal: 'Value', ecoJob: 'Jobless', ecoStrike: 'on strike', ecoGeneral: 'A general strike is under way.',
+      parad: 'The deficit paradox', paradSub: 'Today\'s balance (as a % of sales) and what trade did to each region\'s income.',
+      paradBal: 'Today\'s balance', paradEff: 'Effect on income', paradAria: 'Balance and effect on income, by region',
+      paradNote: 'A quarter of what each region produces goes through trade; the rest is shared by the national counter. A region in deficit therefore receives more than it sends: the bars mirror each other.',
       trade: 'Trade between regions', tradeBal: 'Today\'s balance', tradeYest: 'Yesterday', tradeRate: (r) => `Per 1 ${r} byte`,
       tradeSur: 'surplus', tradeDef: 'deficit', tradeEven: 'balanced',
       tradeTop: (a, b) => `Largest surplus: <b>${a}</b>. Largest deficit: <b>${b}</b>.`,
@@ -95,7 +101,7 @@
   };
   const PILL = { ok: ['OK', 'ok'], ferme: [{ fr: 'FERMÉE', en: 'CLOSED' }, 'wait'], attente: [{ fr: 'ATTENTE', en: 'PENDING' }, 'wait'], echec: [{ fr: 'ÉCHEC', en: 'FAILED' }, 'ko'] };
   // Rubriques des brèves (MAJ 1b-2), dans l'ordre du journal ; une rubrique vide n'apparaît pas.
-  const SECTIONS = [['politique', { fr: 'Politique', en: 'Politics' }], ['economie', { fr: 'Économie', en: 'Economy' }], ['societe', { fr: 'Société', en: 'Society' }],
+  const SECTIONS = [['politique', { fr: 'Politique', en: 'Politics' }], ['economie', { fr: 'Économie', en: 'Economy' }], ['enquete', { fr: 'Enquête', en: 'Investigations' }], ['societe', { fr: 'Société', en: 'Society' }], ['sciences', { fr: 'Sciences', en: 'Science' }],
     ['faits-divers', { fr: 'Faits divers', en: 'Incidents' }], ['ambassade', { fr: 'L\'Ambassade', en: 'The Embassy' }], ['chiffres', { fr: 'En chiffres', en: 'By the numbers' }],
     ['redaction', { fr: 'Vie du journal', en: 'Newsroom' }]];
   let archive = [];
@@ -128,6 +134,8 @@
   // Rubrique Arts (MAJ 1b-5) : le dessin 5×5 du soir, calculé par la passerelle avec la règle de la page « L'atelier »
   function artsHtml(e) {
     const a = e.arts;
+    // 0.12.1 « art du temps libre » : un soir sans créateur, l'atelier est vide (deux lignes du critique, pas de dessin)
+    if (a && a.atelierVide) return `<section class="arts"><span class="k2">${L.arts}</span><h3>${esc(a.titre)}</h3>${(T(a.critique) || []).map((p) => `<p>${esc(p)}</p>`).join('')}<p class="by">${esc(a.signature)} · <a href="atelier.html">${L.artsSee}</a></p></section>`;
     if (!a || !a.artiste || !/^[01]{25}$/.test(a.dessin || '')) return '';
     const who = L.artsCit(a.artiste.id, rn(a.artiste.region));
     const cells = [...a.dessin].map((c, k) => c === '1' ? `<rect x="${k % 5 + 0.06}" y="${Math.floor(k / 5) + 0.06}" width=".88" height=".88"/>` : '').join('');
@@ -169,6 +177,32 @@
         `<td class="num">${(ref.valeurOctet / r.valeurOctet).toLocaleString(loc, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</td></tr>`).join('')}
       </tbody></table>
       <p class="note">${hi.soldeCommercial > 0.5 && lo.soldeCommercial < -0.5 ? L.tradeTop(esc(rn(hi.region)) + ' (' + f1(hi.soldeCommercial) + ')', esc(rn(lo.region)) + ' (' + f1(lo.soldeCommercial) + ')') + ' ' : ''}${L.tradeNote}</p></section>`;
+  }
+
+  // Le paradoxe du déficit (0.12) : barres en miroir, solde du jour à gauche, effet sur le revenu à droite.
+  // Lu dans l'édition (economie.regions[].soldePct et .effetRevenu) ; absent avant la 0.12 ou commerce fermé.
+  function paradoxHtml(e) {
+    const x = e.economie;
+    if (!x || !x.commerce) return '';
+    const rs = (x.regions || []).filter((r) => r.soldePct != null && r.effetRevenu != null);
+    if (rs.length < 2) return '';
+    const loc = LANG === 'en' ? 'en-GB' : 'fr-FR';
+    const f = (v) => Number(v).toLocaleString(loc, { minimumFractionDigits: 1, maximumFractionDigits: 1, signDisplay: 'exceptZero' }) + (LANG === 'en' ? '%' : ' %');
+    const m1 = Math.max(1, ...rs.map((r) => Math.abs(r.soldePct))), m2 = Math.max(0.5, ...rs.map((r) => Math.abs(r.effetRevenu)));
+    // Encadré étroit (colonne de droite) : le nom de la région au-dessus, deux barres en dessous ; le chiffre
+    // s'écrit de l'autre côté de l'axe, pour ne jamais chevaucher la barre ni le nom.
+    const C1 = 80, C2 = 240, H = 70, T0 = 26, ROW = 38, B = T0 + ROW * rs.length;
+    const bar = (c, v, m, y) => {
+      const w = Math.max(1, Math.abs(v) / m * H), cls = v < 0 ? 'down' : 'up';
+      return `<rect class="${cls}" x="${(v < 0 ? c - w : c).toFixed(1)}" y="${y}" width="${w.toFixed(1)}" height="14"/>` +
+        `<text class="pn ${cls}" x="${v < 0 ? c + 4 : c - 4}" y="${y + 11}" text-anchor="${v < 0 ? 'start' : 'end'}">${esc(f(v))}</text>`;
+    };
+    let s = `<text class="ph" x="${C1}" y="11" text-anchor="middle">${L.paradBal}</text><text class="ph" x="${C2}" y="11" text-anchor="middle">${L.paradEff}</text>`;
+    s += `<line x1="${C1}" x2="${C1}" y1="18" y2="${B - 4}"/><line x1="${C2}" x2="${C2}" y1="18" y2="${B - 4}"/>`;
+    rs.forEach((r, i) => { const y = T0 + i * ROW; s += `<text class="pl" x="0" y="${y + 8}">${esc(rn(r.region))}</text>` + bar(C1, r.soldePct, m1, y + 14) + bar(C2, r.effetRevenu, m2, y + 14); });
+    return `<section class="box eco paradox"><h2>${L.parad}</h2><p class="note">${L.paradSub}</p>
+      <svg viewBox="0 0 320 ${B}" width="100%" role="img" aria-label="${L.paradAria}">${s}</svg>
+      <p class="note">${L.paradNote}</p></section>`;
   }
 
   async function tradePrev(e) {
@@ -303,6 +337,7 @@
         ${e.ages && window.MCL ? `<section class="box"><h2>${L.agesT}</h2>${window.MCL.frise(e)}</section>` : ''}
         ${ecoHtml(e)}
         ${tradeHtml(e)}
+        ${paradoxHtml(e)}
         <section class="box">
           <h2>${L.market}</h2>
           ${b.fermee ? `<p class="note" style="margin:0">${L.closed}</p>` : `

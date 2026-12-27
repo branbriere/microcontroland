@@ -356,3 +356,11 @@ nav.plan a.locked{color:var(--muted)}
 .ariane{font:12px var(--f-data);color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin:14px 0 0}
 .ariane a{color:var(--muted)}
 .mcta small{display:block;font:400 13px/1.35 var(--f-text);color:var(--muted);margin-top:2px}
+
+/* 0.12 : le paradoxe du déficit (barres en miroir) */
+.paradox svg{display:block;margin:6px 0;overflow:visible}
+.paradox rect.up{fill:var(--up)} .paradox rect.down{fill:var(--down)}
+.paradox text{font:11px/1 "Courier New",monospace;fill:var(--ink)}
+.paradox text.up{fill:var(--up)} .paradox text.down{fill:var(--down)}
+.paradox .pl{font:600 11px/1 Arial,sans-serif} .paradox .ph{font:600 9.5px/1 Arial,sans-serif;fill:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.paradox line{stroke:var(--ink)}
