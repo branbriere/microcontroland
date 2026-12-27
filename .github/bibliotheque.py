@@ -509,7 +509,7 @@ L = {
                    ["Le fonds le plus riche du pays.", "C'est la seule bibliothèque. {o} livres ouverts, {a} en attente."],
                    ["Prêt illimité, aucun retard possible.", "Chaque livre est une page du site : tous les lecteurs peuvent l'emprunter en même temps."]],
         "vrai": "Ce qui est vrai : ",
-        "chercher": "Chercher dans les livres (mot, nom, date…)", "exemple": "ex. Kiti, censure, doute, Barrage", "tous": "Tous les rayons",
+        "chercher": "Chercher dans les livres (mot, nom, date…)", "exemple": "ex. Kiti, censure, doute, Barrage", "tous": "Tous les rayons", "toucher": "Touchez un livre sur l'étagère pour ouvrir sa fiche.", "sur": "{n} livre(s) sur {t}", "attente_dos": "en attente",
         "trouve": "{n} livre(s) contiennent « {q} »", "rien": "Aucun passage ne contient « {q} ».",
         "ere": "Ère {n}", "en_cours": "en cours", "close": "terminée, fonds figé",
         "ouverte": "salle ouverte depuis l'âge de l'État civil ({d})", "fermee": "La salle de lecture de l'ère {n} ouvrira à l'âge de l'État civil.",
@@ -533,7 +533,7 @@ L = {
                    ["The richest collection in the country.", "It is the only library. {o} books open, {a} waiting."],
                    ["Unlimited loans, no late returns.", "Every book is a page of the website: all readers can borrow it at the same time."]],
         "vrai": "What is true: ",
-        "chercher": "Search the books (word, name, date…)", "exemple": "e.g. Kiti, censorship, doubt, Dam", "tous": "All sections",
+        "chercher": "Search the books (word, name, date…)", "exemple": "e.g. Kiti, censorship, doubt, Dam", "tous": "All sections", "toucher": "Tap a book on the shelf to open its card.", "sur": "{n} book(s) out of {t}", "attente_dos": "waiting",
         "trouve": "{n} book(s) contain “{q}”", "rien": "No passage contains “{q}”.",
         "ere": "Era {n}", "en_cours": "ongoing", "close": "ended, collection frozen",
         "ouverte": "reading room open since the Age of the Civil Registry ({d})", "fermee": "The reading room of era {n} will open at the Age of the Civil Registry.",
@@ -581,16 +581,36 @@ details.bn-livre[open] summary{border-bottom:1px solid var(--rule);margin-bottom
 .bn-dessin{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:8px 0}.bn-dessin svg{width:90px;height:90px}
 .bn-dessin svg .fond{fill:var(--rule);opacity:.35}.bn-dessin svg rect:not(.fond){fill:var(--ink)}
 .bn-livre mark{background:var(--warn);color:var(--sheet);padding:0 1px}
+.bn-puces button i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:6px;vertical-align:0}
+.bn-meuble{display:none}
+.bn-js .bn-meuble{display:block;margin:12px 0 6px;padding:14px 12px 0;background:linear-gradient(#2a1c12,#22170f);border:6px solid #5a3b22;border-radius:4px;box-shadow:inset 0 0 24px rgba(0,0,0,.5)}
+.bn-etagere{display:flex;flex-wrap:wrap;gap:0 3px;background:repeating-linear-gradient(to bottom,transparent 0 184px,#7a5232 184px,#5e3e24 196px,#3a2616 196px 200px)}
+.bn-dos{all:unset;box-sizing:border-box;cursor:pointer;width:var(--l,44px);height:var(--h,170px);margin:calc(184px - var(--h,170px)) 0 16px;background:linear-gradient(90deg,rgba(255,255,255,.14),transparent 18%,transparent 80%,rgba(0,0,0,.28)),var(--c);filter:brightness(var(--b,1));color:#f6ecd9;border-radius:3px 3px 1px 1px;box-shadow:inset 0 -10px 0 rgba(0,0,0,.18),inset 0 8px 0 rgba(255,255,255,.08),1px 0 0 rgba(0,0,0,.35);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:10px 0 14px;transition:transform .18s;position:relative}
+.bn-dos:hover,.bn-dos:focus-visible{transform:translateY(-6px)}.bn-dos:focus-visible{outline:2px solid #e3b04a;outline-offset:2px}
+.bn-dos[aria-expanded="true"]{transform:translateY(-14px);box-shadow:0 0 0 2px #e3b04a,inset 0 -10px 0 rgba(0,0,0,.18)}
+.bn-dos .t{writing-mode:vertical-rl;transform:rotate(180deg);font:600 13px/1.15 var(--f-text);max-height:calc(var(--h,170px) - 46px);max-width:calc(var(--l,44px) - 8px);overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2}
+.bn-dos .c{position:absolute;top:8px;left:0;right:0;text-align:center;font:600 8.5px var(--f-data);letter-spacing:.02em;opacity:.8}
+.bn-dos.att{background:repeating-linear-gradient(45deg,rgba(255,255,255,.06) 0 6px,transparent 6px 12px),var(--c);opacity:.55;filter:saturate(.4)}
+.bn-dos.att .t{font-style:italic;font-weight:400}
+.bn-dos[hidden]{display:none}
+.bn-astuce{display:none;font-style:italic;color:var(--muted);margin:10px 0 4px}.bn-js .bn-astuce{display:block}
+.bn-js .bn-fiches .bn-rayon>h3,.bn-js .bn-fiches .bn-livre,.bn-js .bn-fiches .bn-attente{display:none}
+.bn-js .bn-fiches .choisi{display:block}.bn-js .bn-fiches .bn-rayon.titre>h3{display:flex}
+.bn-js .bn-fiches details.bn-livre.choisi>summary{list-style:none}
+@media (max-width:480px){.bn-dos{width:calc(var(--l,44px) - 6px)}.bn-dos .t{font-size:13px}}
 </style>"""
 
 SCRIPT = """<script>
 (function(){
   var box=document.getElementById('bn-cherche'); if(!box) return; box.hidden=false;
-  var q=document.getElementById('bn-q'), out=document.getElementById('bn-res'), filtre='';
-  var livres=[].slice.call(document.querySelectorAll('.bn-livre,.bn-attente'));
+  document.documentElement.classList.add('bn-js');
+  var q=document.getElementById('bn-q'), out=document.getElementById('bn-res'), filtre='', choix=null;
   var T=JSON.parse(box.getAttribute('data-t'));
+  var livres=[].slice.call(document.querySelectorAll('.bn-livre,.bn-attente'));
+  var dos=[].slice.call(document.querySelectorAll('.bn-dos'));
   function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'');}
-  livres.forEach(function(l){l._txt=norm(l.textContent);l._open=l.open;});
+  livres.forEach(function(l){l._txt=norm(l.textContent);});
+  function fiche(d){return document.getElementById(d.getAttribute('aria-controls'));}
   function nettoie(){[].slice.call(document.querySelectorAll('.bn-livre mark')).forEach(function(m){m.replaceWith(document.createTextNode(m.textContent));});
     [].slice.call(document.querySelectorAll('.bn-livre')).forEach(function(l){l.normalize();});}
   function surligne(el,k){var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,null),ns=[],n;while((n=w.nextNode()))ns.push(n);
@@ -598,14 +618,26 @@ SCRIPT = """<script>
       while(i>=0){f.appendChild(document.createTextNode(s.slice(a,i)));var m=document.createElement('mark');m.textContent=s.slice(i,i+k.length);f.appendChild(m);a=i+k.length;i=ns2.indexOf(k,a);}
       f.appendChild(document.createTextNode(s.slice(a)));t.parentNode.replaceChild(f,t);});}
   function go(){
-    nettoie(); var k=norm(q.value.trim()), n=0;
-    [].slice.call(document.querySelectorAll('.bn-rayon')).forEach(function(r){r.hidden=!!filtre&&r.getAttribute('data-rayon')!==filtre;});
-    livres.forEach(function(l){var ok=k.length<2||l._txt.indexOf(k)>=0; l.hidden=!ok; if(l.tagName==='DETAILS'){l.open=k.length>=2&&ok?true:l._open; if(k.length>=2&&ok){n++;surligne(l,k);}}});
-    out.textContent=k.length<2?'':(n?T.trouve.replace('{n}',n):T.rien).replace('{q}',q.value.trim());
+    nettoie(); var k=norm(q.value.trim()), cherche=k.length>=2, n=0, vus=0;
+    livres.forEach(function(l){l.classList.remove('choisi');});
+    [].slice.call(document.querySelectorAll('.bn-fiches .bn-rayon')).forEach(function(r){r.classList.toggle('titre',cherche);r.hidden=false;});
+    dos.forEach(function(d){var l=fiche(d), ok=(!filtre||d.getAttribute('data-rayon')===filtre)&&(!cherche||l._txt.indexOf(k)>=0);
+      d.hidden=!ok; if(ok)vus++; d.setAttribute('aria-expanded','false');
+      if(cherche&&ok){l.classList.add('choisi'); if(l.tagName==='DETAILS'){l.open=true;n++;surligne(l,k);}}});
+    if(cherche){[].slice.call(document.querySelectorAll('.bn-fiches .bn-rayon')).forEach(function(r){r.hidden=!r.querySelector('.choisi');});}
+    else if(choix&&!choix.hidden){var l=fiche(choix); l.classList.add('choisi'); if(l.tagName==='DETAILS')l.open=true; choix.setAttribute('aria-expanded','true');}
+    out.textContent=cherche?(n?T.trouve.replace('{n}',n):T.rien).replace('{q}',q.value.trim()):T.sur.replace('{n}',vus).replace('{t}',dos.length);
   }
+  dos.forEach(function(d){d.addEventListener('click',function(){
+    if(q.value.trim().length>=2){q.value='';}
+    choix=(choix===d)?null:d; go();
+    if(choix){var l=fiche(d); l.scrollIntoView({behavior:'smooth',block:'nearest'});}
+  });});
   q.addEventListener('input',go);
   [].slice.call(document.querySelectorAll('.bn-puces button')).forEach(function(b){b.addEventListener('click',function(){filtre=b.getAttribute('data-r');
     [].slice.call(document.querySelectorAll('.bn-puces button')).forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});go();});});
+  if(location.hash){var h=document.getElementById(location.hash.slice(1)), d=h&&document.querySelector('.bn-dos[aria-controls="'+h.id+'"]'); if(d)choix=d;}
+  go();
 })();
 </script>"""
 
@@ -652,6 +684,30 @@ def bloc_html(b, lg):
     return f"<p>{e(texte(b, lg))}</p>"
 
 
+CUIRS = ["#8b3a2e", "#9a6a1c", "#2f5d50", "#3c4f7a", "#6b3f6e", "#7a4a2a", "#5a6b2e", "#a0522d", "#2e5f73", "#7d2f45", "#4d5a63", "#8a5a3c"]
+
+
+def cuir(rayons, k):
+    ids = [x for x, _ in rayons]
+    return CUIRS[(ids.index(k) if k in ids else 0) % len(CUIRS)]
+
+
+def dos_html(ere, b, lg, rayons):
+    """Le dos d'un livre sur l'étagère : hauteur et épaisseur tirées de la cote (stables d'un soir à l'autre)."""
+    Tl = L[lg]
+    cote = str(b["cote"])
+    s = sum(ord(ch) * (i + 1) for i, ch in enumerate(cote))
+    h = 150 + s % 31
+    n = 0 if b.get("attente") else (b.get("nbChapitres") or len(b.get("chapitres") or []))
+    larg = 40 + min(16, 2 * n)
+    tit = texte(b["titre"], lg)
+    att = b.get("attente")
+    lib = f'{tit} ({Tl["attente_dos"]})' if att else tit
+    return (f'<button type="button" class="bn-dos{" att" if att else ""}" data-rayon="{e(b["rayon"])}" aria-controls="ere{ere}-{e(cote)}" aria-expanded="false" '
+            f'title="{e(lib)}" aria-label="{e(cote + " · " + lib)}" style="--c:{cuir(rayons, b["rayon"])};--h:{h}px;--l:{larg}px;--b:{0.86 + (s % 7) * 0.05:.2f}">'
+            f'<span class="c">{e(cote)}</span><span class="t">{e(tit)}</span></button>')
+
+
 def livre_html(ere, b, lg):
     Tl = L[lg]
     tit = texte(b["titre"], lg)
@@ -678,9 +734,9 @@ def page(eres, cat, latest, lg):
     if tous:
         corps.append('<div class="bn-regles">' + "".join(f'<div><p class="j">{e(j)}</p><p class="v">{e(Tl["vrai"])}{e(v.format(o=o, a=len(tous) - o))}</p></div>'
                                                         for j, v in Tl["regles"]) + "</div>")
-        t = json.dumps({"trouve": Tl["trouve"], "rien": Tl["rien"]}, ensure_ascii=False)
+        t = json.dumps({"trouve": Tl["trouve"], "rien": Tl["rien"], "sur": Tl["sur"]}, ensure_ascii=False)
         puces = f'<button type="button" aria-pressed="true" data-r="">{e(Tl["tous"])}</button>' + "".join(
-            f'<button type="button" aria-pressed="false" data-r="{e(k)}">{e(n)}</button>' for k, n in rayons)
+            f'<button type="button" aria-pressed="false" data-r="{e(k)}"><i style="--c:{cuir(rayons, k)}"></i>{e(n)}</button>' for k, n in rayons)
         corps.append(f'<div class="bn-cherche" id="bn-cherche" role="search" hidden data-t="{e(t)}"><label for="bn-q">{e(Tl["chercher"])}</label>'
                      f'<input id="bn-q" type="search" placeholder="{e(Tl["exemple"])}" autocomplete="off"><div class="bn-puces">{puces}</div>'
                      f'<div class="bn-compte" id="bn-res" aria-live="polite"></div></div>')
@@ -690,6 +746,9 @@ def page(eres, cat, latest, lg):
             corps.append(f'<p class="bn-ere"><b>{e(Tl["ere"].format(n=x["ere"]))}</b>{e(etat)}</p><p>{e(Tl["fermee"].format(n=x["ere"]))}</p>')
             continue
         corps.append(f'<p class="bn-ere"><b>{e(Tl["ere"].format(n=x["ere"]))}</b>{e(etat)} · {e(Tl["ouverte"].format(d=date_longue(x.get("ouverture"), lg)))}</p>')
+        rang = [b for k, _ in rayons for b in x["livres"] if b["rayon"] == k]
+        corps.append('<div class="bn-meuble"><div class="bn-etagere">' + "".join(dos_html(x["ere"], b, lg, rayons) for b in rang)
+                     + f'</div></div><p class="bn-astuce">{e(Tl["toucher"])}</p><div class="bn-fiches">')
         for k, n in rayons:
             bs = [b for b in x["livres"] if b["rayon"] == k]
             if not bs:
@@ -697,6 +756,7 @@ def page(eres, cat, latest, lg):
             ok = sum(1 for b in bs if not b.get("attente"))
             corps.append(f'<section class="bn-rayon" data-rayon="{e(k)}"><h3>{e(n)}<small>{e(Tl["ouverts"].format(o=ok, t=len(bs)))}</small></h3>'
                          + "".join(livre_html(x["ere"], b, lg) for b in bs) + "</section>")
+        corps.append("</div>")
     maj = Tl["maj_le"].format(n=latest.get("day", "?"), d=date_longue(str(latest.get("date", "")), lg))
     pied = Tl["pied"].format(cat=f'<a href="{pre}bibliotheque-catalogue.json">bibliotheque-catalogue.json</a>',
                              idx=f'<a href="{pre}bibliotheque-index.json">bibliotheque-index.json</a>')
