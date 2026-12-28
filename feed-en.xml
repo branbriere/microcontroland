@@ -6,6 +6,27 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Breaking — Post-revolution election: Soubaïnath (City) elected with 52%</title>
+    <link>https://branbriere.github.io/microcontroland/en/</link>
+    <description>Post-revolution election: Soubaïnath (City) elected with 52%</description>
+    <pubDate>Sun, 27 Dec 2026 23:00:02 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-depeche-1-1923</guid>
+  </item>
+  <item>
+    <title>Breaking — Revolt! President Sousou toppled by 48 rebel brains (480k inhabitants)</title>
+    <link>https://branbriere.github.io/microcontroland/en/</link>
+    <description>Revolt! President Sousou toppled by 48 rebel brains (480k inhabitants)</description>
+    <pubDate>Sun, 27 Dec 2026 21:00:04 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-depeche-1-1921</guid>
+  </item>
+  <item>
+    <title>Day 80 — Sousou elected president with 51% of the vote</title>
+    <link>https://branbriere.github.io/microcontroland/en/#jour-80</link>
+    <description>The new president comes from the Harbour region, which becomes the capital. The outgoing president, Sita, has been defeated, and has noticed.</description>
+    <pubDate>Sun, 27 Dec 2026 19:00:03 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-jour-80</guid>
+  </item>
+  <item>
     <title>Day 79 — Epidemic in the Refineries region</title>
     <link>https://branbriere.github.io/microcontroland/en/#jour-79</link>
     <description>Output in the region is falling. Fear is spreading faster.</description>
@@ -88,27 +109,6 @@
     <description>Post-revolution election: Sita (Fields) elected with 92%</description>
     <pubDate>Thu, 17 Dec 2026 14:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-depeche-1-1674</guid>
-  </item>
-  <item>
-    <title>Breaking — Revolt! President Naïkaïth toppled by 48 rebel brains (480k inhabitants)</title>
-    <link>https://branbriere.github.io/microcontroland/en/</link>
-    <description>Revolt! President Naïkaïth toppled by 48 rebel brains (480k inhabitants)</description>
-    <pubDate>Thu, 17 Dec 2026 12:00:01 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-depeche-1-1672</guid>
-  </item>
-  <item>
-    <title>Day 69 — Two shifts in one day: from “Oligarchy” to “Revolutionary unrest”</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-69</link>
-    <description>At 21:00 the country slid into “Revolutionary unrest” under President Sita. At 19:00 it moved to “Revolutionary unrest” under President Naïkaïth.</description>
-    <pubDate>Wed, 16 Dec 2026 19:00:03 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-69</guid>
-  </item>
-  <item>
-    <title>Day 68 — Strike in the Fields region: 8 citizens in 20 put down their sums</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-68</link>
-    <description>Pay below what they are used to, tempers above the line. The strikers will mint nothing and be paid nothing until further notice. Both sides call this a matter of principle.</description>
-    <pubDate>Tue, 15 Dec 2026 19:00:04 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-68</guid>
   </item>
 </channel>
 </rss>
