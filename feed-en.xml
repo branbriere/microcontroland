@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Day 81 — The street topples President Sousou</title>
+    <link>https://branbriere.github.io/microcontroland/en/#jour-81</link>
+    <description>48 rebel brains, about 480k inhabitants, have brought down the government. The revolt began in the Refineries region. An election is being held at once, while the mood lasts.</description>
+    <pubDate>Mon, 28 Dec 2026 19:00:10 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-jour-81</guid>
+  </item>
+  <item>
     <title>Breaking — Post-revolution election: Soubaïnath (City) elected with 52%</title>
     <link>https://branbriere.github.io/microcontroland/en/</link>
     <description>Post-revolution election: Soubaïnath (City) elected with 52%</description>
@@ -102,13 +109,6 @@
     <description>48 rebel brains, about 480k inhabitants, have brought down the government. The revolt began in the Mines region. An election is being held at once, while the mood lasts.</description>
     <pubDate>Thu, 17 Dec 2026 19:00:03 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-jour-70</guid>
-  </item>
-  <item>
-    <title>Breaking — Post-revolution election: Sita (Fields) elected with 92%</title>
-    <link>https://branbriere.github.io/microcontroland/en/</link>
-    <description>Post-revolution election: Sita (Fields) elected with 92%</description>
-    <pubDate>Thu, 17 Dec 2026 14:00:01 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-depeche-1-1674</guid>
   </item>
 </channel>
 </rss>
