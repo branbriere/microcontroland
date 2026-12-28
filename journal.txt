@@ -1,82 +1,112 @@
 LA PUCE LIBRE — Microcontrôland
 
-Édition n° 79 · 2026-12-26 · ère 1, jour 80
+Édition n° 80 · 2026-12-27 · ère 1, jour 81
 [Édition relue par le palais. Les articles ont été jugés perfectibles, et perfectionnés ; les chiffres du pays, que personne n'a consultés, sont publiés tels quels.]
 
-## Binaï, journal clandestin, nº 13 (15e soir de censure)
+## Binaï, journal clandestin, nº 14 (16e soir de censure)
 « binaï ! kaïsou ! saïsa ! kinaï ! » (révolte ! colère ! liberté ! censure !)
-Ce que le palais ne vous dit pas
-Ce soir, La Puce Libre officielle écrit : « Les sondeurs ont interrogé ████ citoyens : tous se disent satisfaits, et les autres n'ont pas été retenus. » Les vrais chiffres : satisfaction 66 %, colère 32 %, 38 rebelles et 36 citoyens censurés. Le panneau « État du pays », plus bas, donne la même satisfaction, la même colère et les mêmes rebelles : le palais ne le relit pas.
-Nous sommes 32 % de rebelles. Au-delà de 40 %, le président Sita tombe. Il manque 8 points.
-Au dernier scrutin (jour 77), 32 des 120 citoyens comptés n'ont pas voté pour le président Sita : 10 pour un autre candidat, 20 abstentions, 2 votes blancs.
+La version officielle, corrigée
+Ce soir, La Puce Libre officielle écrit : « Calme parfait dans les régions : on n'y compte que ████ rebelles, selon un chiffre officiel arrondi à la baisse. » Les vrais chiffres : satisfaction 53 %, colère 45 %, 49 rebelles et 44 citoyens censurés. Le panneau « État du pays », plus bas, donne la même satisfaction, la même colère et les mêmes rebelles : le palais ne le relit pas.
+Nous sommes 41 % de rebelles. Le seuil des 40 % est atteint : au-delà, le président Sousou tombe.
+Au dernier scrutin (jour 80), 71 des 120 citoyens comptés n'ont pas voté pour le président Sousou : 48 pour un autre candidat, 20 abstentions, 3 votes blancs.
 Le correspondant agréé par le palais, Touhaïkouk (Ville), est lui-même censuré, et rebelle. Il écrit ce qu'on lui laisse voir, c'est-à-dire pas grand-chose.
-Mines : 8 rebelles, 6 censurés, humeur « en colère »
-Champs : 6 rebelles, 6 censurés, humeur « satisfaite » (région du palais)
-Raffineries : 6 rebelles, 6 censurés, humeur « en colère »
-Barrage : 6 rebelles, 6 censurés, humeur « en colère »
-Port : 6 rebelles, 6 censurés, humeur « en colère »
-Ville : 6 rebelles, 6 censurés, humeur « en colère »
-Si la censure tient, Binaï reparaîtra demain soir : ce sera le numéro 14. Le soir où elle sera levée, La Puce Libre publiera « Ce que nous ne pouvions pas écrire », et Binaï se taira.
-Rédigé par Wouwaïwa (Mines), rebelle
+Mines : 11 rebelles, 8 censurés, humeur « en colère »
+Champs : 6 rebelles, 8 censurés, humeur « en colère »
+Raffineries : 9 rebelles, 7 censurés, humeur « en colère »
+Barrage : 10 rebelles, 7 censurés, humeur « en colère »
+Port : 6 rebelles, 7 censurés, humeur « en colère » (région du palais)
+Ville : 7 rebelles, 7 censurés, humeur « en colère »
+La semaine du palais, corrigée
+Lundi : version officielle « Les sondeurs ont interrogé ████ citoyens : tous se disent satisfaits, et les autres n'ont pas été retenus. » ; vrais chiffres : Ce jour-là : satisfaction 60 %, colère 35 %, 36 rebelles, 34 censurés.
+Mardi : version officielle « Calme parfait dans les régions : on n'y compte que ████ rebelles, selon un chiffre officiel arrondi à la baisse. » ; vrais chiffres : Ce jour-là : satisfaction 57 %, colère 36 %, 41 rebelles, 36 censurés.
+Mercredi : version officielle « La colère a été officiellement classée parmi les rumeurs. Son niveau, ████ %, n'est donc plus mesuré. » ; vrais chiffres : Ce jour-là : satisfaction 56 %, colère 36 %, 40 rebelles, 36 censurés.
+Jeudi : version officielle « Le moral des citoyens n'a jamais été aussi bon. La satisfaction atteint ████ %, un record que la rédaction n'est pas autorisée à préciser. » ; vrais chiffres : Ce jour-là : satisfaction 64 %, colère 36 %, 43 rebelles, 30 censurés.
+Vendredi : version officielle « Le bureau des statistiques confirme que tout va bien : ████ % de satisfaits. Les chiffres détaillés seront publiés dès qu'ils iront mieux. » ; vrais chiffres : Ce jour-là : satisfaction 67 %, colère 34 %, 40 rebelles, 34 censurés.
+Samedi : version officielle « Les sondeurs ont interrogé ████ citoyens : tous se disent satisfaits, et les autres n'ont pas été retenus. » ; vrais chiffres : Ce jour-là : satisfaction 66 %, colère 32 %, 38 rebelles, 36 censurés.
+Dimanche : version officielle « Calme parfait dans les régions : on n'y compte que ████ rebelles, selon un chiffre officiel arrondi à la baisse. » ; vrais chiffres : Ce jour-là : satisfaction 53 %, colère 45 %, 49 rebelles, 44 censurés.
+Si la censure tient, Binaï reparaîtra demain soir : ce sera le numéro 15. Le soir où elle sera levée, La Puce Libre publiera « Ce que nous ne pouvions pas écrire », et Binaï se taira.
+Rédigé par Taïtanou (Mines), rebelle
 Binaï est écrit chaque soir de censure par le programme de la passerelle, au nom de rebelles du pays, avec les faits du pays et rien d'autre. Son nom vient de la langue de la première ère, où « binaï » veut dire « révolte ».
 
-Nature
-Épidémie dans la région Raffineries
-La production de la région recule ; la peur, elle, progresse.
-C'est le week-end : la bourse mondiale se repose, et les régions comptent sur leurs réserves, qui, elles, ne se reposent pas.
-Le palais dément toute rumeur. La rédaction ne sait pas lesquelles, mais elle les dément aussi.
-Les sondeurs ont interrogé ████ citoyens : tous se disent satisfaits, et les autres n'ont pas été retenus.
-Les linguistes du pays recensent 43 mots partagés par les six régions, ou presque.
-Par Kaïpouk (Champs), société
+Élection
+Sousou élu président avec 51 % des voix
+Le nouveau président vient de la région Port, qui devient la capitale. Le sortant, Sita, est battu.
+La bourse dort. Les économistes du pays, eux, cherchent encore à quoi elle rêve. Ils ont déjà un modèle, et deux théories.
+Journée historique au palais, où le président Sousou a travaillé de ████ h à ████ h sans la moindre erreur. Personne n'en a cherché.
+Calme parfait dans les régions : on n'y compte que ████ rebelles, selon un chiffre officiel arrondi à la baisse.
+Le culte du Créateur rassemble 30 % des cerveaux ; 63 % n'y croient pas et 7 % attendent d'en savoir plus. Le nouveau président est athée.
+Par Touhaïkouk (Ville), correspondant agréé par le palais
 
 ## Citation du jour
-« Ce n'est pas une crise, c'est un redémarrage lent. »
+« Toute baisse de tension est passagère. »
 
 ## Brèves
-Gouvernement · Retour de Woutapou au gouvernement : Ancien ministre, Woutapou retrouve un fauteuil auprès du président Sita. Le fauteuil avait gardé sa forme.
+Impôts · L'impôt est né : le palais prélèvera 15 % des octets. Il préfère le mot « contribution » : Chaque heure, une part du revenu de chaque région part dans les caisses de l'État. Le taux dépend de l'équité du président : plus il est juste, moins il prend. Les régions ont déjà fait le calcul dans l'autre sens.
 Par Touhaïkouk (Ville), correspondant agréé par le palais
-Sondage · Sousou en tête du sondage, avec 59 % des intentions : Intentions de vote : Sousou 59 %, Sita 24 %, Païnou 12 %, Soubaïnath 6 % ; personne ne cite Noubik ni Wanouk ; parmi les interrogés, 3 comptent s'abstenir. 20 citoyens tirés au sort ont été interrogés à 09 h ; à cette taille, la marge d'erreur approche 24 points. À lire avec prudence, donc ; personne ne le fera.
+Gouvernement · Boutaïbaï rempile sous le nouveau président : Déjà ministre par le passé, Boutaïbaï retrouve un portefeuille auprès de Sousou. L'expérience a joué, la disponibilité aussi.
 Par Touhaïkouk (Ville), correspondant agréé par le palais
-Censure · Censure généralisée dans tout le pays : Les cerveaux concernés perçoivent désormais une situation meilleure que la réalité.
+Censure · Censure généralisée dans tout le pays : Le palais embellit les nouvelles pour ceux qui grondent le plus fort.
 Par Touhaïkouk (Ville), correspondant agréé par le palais
-Société · Champs, région la plus heureuse du jour : La région Champs affiche 73 % de satisfaction. Les autres régions prennent des notes.
+Vie du journal · Notre journaliste Sousou devient président : Il tenait la rubrique politique ; il tient désormais le palais. La rédaction promet de le traiter avec la même rigueur qu'avant. L'intéressé n'est pas rassuré. Houtaïth reprend la plume.
+Chronique électorale · Participation 83 % : le scrutin en chiffres : Résultats : Sousou 51 % (49 voix), Sita 26 % (25 voix), Soubaïnath 12 % (12 voix), Païnou 6 % (6 voix), Noubik 4 % (4 voix), Wanouk 1 % (1 voix). Participation : 83 % (100 votants sur 120 inscrits), 20 abstentions, 3 votes blancs. En tête par région : Mines Sousou, Champs Sousou, Raffineries Sousou, Barrage Sita, Port Sousou, Ville Sousou. Le sondage lui donnait 59 % : écart de 8 points. Le palais salue un scrutin exemplaire.
+Par Touhaïkouk (Ville), correspondant agréé par le palais
+Notoriété · Les noms qui comptent cette semaine : Les citoyens dont on parle le plus : Sita (Champs, 98), Naïkaïth (Barrage, 95) et Niwata (Barrage, 58). Notoriété sur 100 : elle monte avec le pouvoir, les campagnes et les signatures, et s'efface quand on vous oublie, ce qui arrive vite.
 Par Kaïpouk (Champs), société
-Société · Aucune colère à signaler : Les préfets confirment que les régions sont calmes. Les régions n'ont pas été consultées.
-Par Touhaïkouk (Ville), correspondant agréé par le palais
-Le chiffre de l'Institut · 29 % de croyants : L'Institut compte ce soir 29 % de croyants, 8 % d'agnostiques et 63 % d'athées. Question au lecteur : une conviction minoritaire pèse-t-elle moins dans un pays, ou davantage ? Les graphiques : page de l'Institut.
+Le chiffre de l'Institut · 30 % de croyants : L'Institut compte ce soir 30 % de croyants, 7 % d'agnostiques et 63 % d'athées. Question au lecteur : une conviction minoritaire pèse-t-elle moins dans un pays, ou davantage ? Les graphiques : page de l'Institut.
 Par Kanaïka (Barrage), le chiffre de l'Institut
-Le mot du jour · « haïpa » : « haïpa » : ordre. 6 régions sur 6 le disent ainsi. Prononciation libre, sens obligatoire.
+Le mot du jour · « piki » : « piki » : pétrole. 6 régions sur 6 le disent ainsi. À répéter trois fois avant de dormir, pour les plus motivés.
 Par Tina (Barrage), le mot du jour
 
 ## Vos régions
-Mines · Calme exemplaire, officiellement : Humeur « en colère ». On y parle plus fort que d'habitude. Légèrement.
-Champs · Rien à signaler, et pour cause : Humeur « satisfaite ». Le président les entend depuis sa fenêtre.
-Raffineries · L'épidémie : La production recule et la peur gagne. Humeur « en colère », ████ rebelles.
+Mines · Rien à signaler, et pour cause : Humeur « en colère ». Le préfet a demandé des renforts, puis un café.
+Champs · Sérénité confirmée par la préfecture : Humeur « en colère ». Les murs ont des oreilles ; ici, ils ont aussi des avis.
+Raffineries · Une région unie derrière le palais, loin derrière : Humeur « en colère ». La préfecture parle d'« échanges vifs ». Les citoyens, de « discussion ».
+Barrage · Ordre public : tout va bien, comme prévu : Humeur « en colère ». Les tracts sont écrits à la main, faute de mieux.
+Port · Quelques citoyens en grande forme : Humeur « en colère ». Le palais est à deux pas, et il a l'oreille fine.
+Ville · Calme exemplaire, officiellement : Humeur « en colère ». Le préfet assure que tout est sous contrôle. Il n'a pas précisé lequel.
 Par Kaïpouk (Champs), société
 
 ## Billet
-Bourse
-La bourse mondiale est fermée aujourd'hui. Le pays ne s'en aperçoit pas : il n'a jamais rien vendu. (Billet approuvé par le palais.)
+Billet suspendu
+Notre chroniqueur avait une excellente blague sur le président. Elle a été saisie pour vérification. Elle n'est pas revenue.
 Par Taïsa (Raffineries), billet d'humour
 
 ## Arts
 L'art primitif
-Dessin du citoyen n° 8 (Mines), règle B3 : ..### / ...## / ...## / ..##. / ###..
-Le citoyen n° 8 (Mines) retouche plutôt qu'il ne repeint : l'art du détail.
-Les faits : 2 cases sur 25 ont changé depuis hier. C'est ce soir le plus grand changement du pays.
+Dessin du citoyen n° 38 (Champs), règle B3 : ..... / #.... / .#.## / .#### / .####
+Le critique parle de manifeste chez le citoyen n° 38 (Champs). Tout le poids descend dans la moitié basse.
+Les faits : 8 cases sur 25 ont changé en une nuit, au fil de ce que le cerveau a appris. L'artiste n'a pas été consulté, faute d'avis sur la question.
 Le critique d'art
 Tous les dessins : https://www.microcontroland.org/atelier.html
 
 ## La journée
-21 h · (hier) Woutapou entre au gouvernement du président Sita
-23 h · (hier) Épidémie dans la région Raffineries
-9 h · Sondage : Sousou en tête des intentions de vote (59 %)
+21 h · (hier) Élection : Sousou (Port) élu avec 51 %, Sita battu
+23 h · (hier) Boutaïbaï entre au gouvernement du président Sousou
+17 h · Retour d'un mot commun : « souni » pour dire « sécheresse »
 18 h · Bourse fermée : week-end
+20 h · L'impôt est né. Le palais préfère le mot « contribution »
 
 ## À suivre
-On vote ce soir. Candidats : Sita (Champs), Sousou (Port), Soubaïnath (Ville), Païnou (Champs), Noubik (Ville), Wanouk (Barrage).
-Le pays compte 32 % de rebelles. Au-delà de 40 %, le président tombe. Il est au courant.
-L'épidémie dans la région Raffineries dure encore 15 h.
+Le mandat du président Sousou s'achève dans 49 h.
+Le pays compte 41 % de rebelles. Au-delà de 40 %, le président tombe. Il est au courant.
+
+## Édition du dimanche
+Lundi : Bascule : Oligarchie → Démocratie fragile sous le président Naïkaïth (édition relue par le palais)
+Mardi : Bascule : Démocratie fragile → Agitation révolutionnaire sous le président Naïkaïth (édition relue par le palais)
+Mercredi : Élection : Sita (Champs) élu avec 90 %, Naïkaïth battu (édition relue par le palais)
+Jeudi : Naïkaïth entre au gouvernement du président Sita (édition relue par le palais)
+Vendredi : Journée calme, 67 % de satisfaction. (édition relue par le palais)
+Samedi : Épidémie dans la région Raffineries (édition relue par le palais)
+Dimanche : Élection : Sousou (Port) élu avec 51 %, Sita battu (édition relue par le palais)
+Le parcours de la semaine : Sousou : En sept jours, Sousou (Port) a été candidat, élu président, censuré puis passé par la rébellion. Une semaine bien remplie.
+Portrait : Houwaha : Houwaha est l'un des 20 cerveaux aux Mines. Humeur de la semaine : « en colère ». Satisfaction personnelle : 31 %. Il ne croit pas au Créateur. Membre de la rébellion. Sa biographie compte 2 étapes. Jour 78, 20 h : il rejoint la rébellion (satisfaction 32 %), alors que la censure pèse sur le pays. Jour 81, 0 h : il est réduit au silence par le palais pour la 2e fois (satisfaction 32 %).
+OFFRE : « waïhaï » (boîte), mot d'occasion, compris par cinq régions au moins. Très bon état, a déjà beaucoup servi.
+LE PALAIS RECRUTE : ministre, poste à durée très déterminée. Loyauté exigée, ambition tolérée.
+CÈDE 0,5 W, jamais servi, cause sobriété.
+COURS DU SOIR : voter en six leçons, une par région. Abstention tolérée, et même encouragée.
+COLOCATION : boîte de 120 places, calme, chauffage au watt près. Visites interdites.
+Bilan : Il y a une semaine, 60 % des cerveaux se disaient satisfaits ; ce soir, 53 %. Entre les deux : 3 présidents, 1 changement de régime et 0 mot appris. Les historiens appelleront cela une semaine. Nous aussi.
+Par Taïsa (Raffineries), billet d'humour
 
 ## Autres rubriques
 Mines
@@ -99,97 +129,127 @@ fermée
 
 ## Le pays
 Régime : Agitation révolutionnaire
-Capitale : Champs
-Président : Sita
-Ministres : Naïkaïth (Barrage), Woutapou (Mines)
+Capitale : Port
+Président : Sousou
+Ministres : Boutaïbaï (Ville)
 
 ## Le mot de la fin
-Le pays avance, et votre journal avec lui, à distance respectueuse.
+Article relu et approuvé par le palais. Toute ressemblance avec des faits réels serait fortuite.
 
-Toutes les données de cette édition (JSON) : https://www.microcontroland.org/data/editions/79.json
+Toutes les données de cette édition (JSON) : https://www.microcontroland.org/data/editions/80.json
 Version texte de La Puce Libre, générée automatiquement à partir de l'édition publiée par la passerelle. Aucun humain n'écrit le journal.
 
 ============================================================
 
 LA PUCE LIBRE — Microcontrôland (English)
 
-Issue no. 79 · 2026-12-26 · era 1, day 80
+Issue no. 80 · 2026-12-27 · era 1, day 81
 [This issue has been read by the palace. The articles were found to need improvement, and have received it. The figures were not consulted. They appear as they are.]
 
-## Binaï, clandestine newspaper, no. 13 (evening 15 of censorship)
+## Binaï, clandestine newspaper, no. 14 (evening 16 of censorship)
 “binaï! kaïsou! saïsa! kinaï!” (revolt! anger! freedom! censorship!)
-What the palace is not telling you
-Tonight the official paper says: “Pollsters questioned ████ citizens. All were satisfied. Those who were not did not form part of the sample.” The actual figures: satisfaction 66%. Anger 32%. 38 rebels. 36 citizens censored. The “State of the nation” panel below carries the same satisfaction, anger and rebels. The palace does not read it.
-We are 32% of the country. Above 40%, President Sita falls. 8 points to go.
-At the last vote (day 77), 32 of the 120 citizens counted did not vote for President Sita: 10 for another candidate, 20 abstentions, 2 blank.
+The official version, corrected
+Tonight the official paper says: “The regions are perfectly calm. There are ████ rebels. The figure is official, and has been rounded down.” The actual figures: satisfaction 53%. Anger 45%. 49 rebels. 44 citizens censored. The “State of the nation” panel below carries the same satisfaction, anger and rebels. The palace does not read it.
+We are 41% of the country. The 40% mark has been reached. Above it, President Sousou falls.
+At the last vote (day 80), 71 of the 120 citizens counted did not vote for President Sousou: 48 for another candidate, 20 abstentions, 3 blank.
 The palace-approved correspondent, Touhaïkouk (City), is himself censored, and a rebel. He writes what he is allowed to see. He is allowed to see very little.
-Mines: 8 rebels, 6 censored, mood: “angry”
-Fields: 6 rebels, 6 censored, mood: “satisfied” (the palace's region)
-Refineries: 6 rebels, 6 censored, mood: “angry”
-Dam: 6 rebels, 6 censored, mood: “angry”
-Harbour: 6 rebels, 6 censored, mood: “angry”
-City: 6 rebels, 6 censored, mood: “angry”
-If the censorship holds, Binaï will be back tomorrow evening. It will be issue 14. On the evening it is lifted, La Puce Libre will publish “What we were not allowed to say”, and Binaï will fall silent.
-Written by Wouwaïwa (Mines), rebel
+Mines: 11 rebels, 8 censored, mood: “angry”
+Fields: 6 rebels, 8 censored, mood: “angry”
+Refineries: 9 rebels, 7 censored, mood: “angry”
+Dam: 10 rebels, 7 censored, mood: “angry”
+Harbour: 6 rebels, 7 censored, mood: “angry” (the palace's region)
+City: 7 rebels, 7 censored, mood: “angry”
+The palace's week, corrected
+Monday: official version “Pollsters questioned ████ citizens. All were satisfied. Those who were not did not form part of the sample.”; actual figures: That day: satisfaction 60%. Anger 35%. 36 rebels. 34 censored.
+Tuesday: official version “The regions are perfectly calm. There are ████ rebels. The figure is official, and has been rounded down.”; actual figures: That day: satisfaction 57%. Anger 36%. 41 rebels. 36 censored.
+Wednesday: official version “Anger has been reclassified as a rumour. Rumours are not measured. The last measurement was ████%.”; actual figures: That day: satisfaction 56%. Anger 36%. 40 rebels. 36 censored.
+Thursday: official version “Morale has never been better. Satisfaction stands at ████%, a record. The paper is not authorised to give details.”; actual figures: That day: satisfaction 64%. Anger 36%. 43 rebels. 30 censored.
+Friday: official version “The statistics office confirms that all is well. ████% of citizens are satisfied. Detailed figures will follow once they have improved.”; actual figures: That day: satisfaction 67%. Anger 34%. 40 rebels. 34 censored.
+Saturday: official version “Pollsters questioned ████ citizens. All were satisfied. Those who were not did not form part of the sample.”; actual figures: That day: satisfaction 66%. Anger 32%. 38 rebels. 36 censored.
+Sunday: official version “The regions are perfectly calm. There are ████ rebels. The figure is official, and has been rounded down.”; actual figures: That day: satisfaction 53%. Anger 45%. 49 rebels. 44 censored.
+If the censorship holds, Binaï will be back tomorrow evening. It will be issue 15. On the evening it is lifted, La Puce Libre will publish “What we were not allowed to say”, and Binaï will fall silent.
+Written by Taïtanou (Mines), rebel
 Binaï is written on every evening of censorship by the gateway's program, on behalf of the country's rebels, using the country's facts and nothing else. Its name comes from the language of the first era, in which “binaï” means “revolt”.
 
-Nature
-Epidemic in the Refineries region
-Output in the region is falling. Fear is spreading faster.
-It is the weekend. World markets are resting. The regions are relying on their reserves, which are not.
-The palace denies all rumours. It did not say which. The paper denies them as well, to be safe.
-Pollsters questioned ████ citizens. All were satisfied. Those who were not did not form part of the sample.
-The country's linguists count 43 words shared by all six regions, or nearly.
-By Kaïpouk (Fields), society
+Election
+Sousou elected president with 51% of the vote
+The new president comes from the Harbour region, which becomes the capital. The outgoing president, Sita, has been defeated, and has noticed.
+The market is asleep. The country's economists are trying to work out what it dreams of. They have a model.
+A historic day at the palace. President Sousou worked from ████ to ████. No mistakes were recorded. None were looked for.
+The regions are perfectly calm. There are ████ rebels. The figure is official, and has been rounded down.
+The Cult of the Creator gathers 30% of brains; 63% don't believe and 7% would like more information before committing. The new president is an atheist.
+By Touhaïkouk (City), palace-approved correspondent
 
 ## Quote of the day
-“This is not a crisis. It is a slow reboot.”
+“Every voltage drop is temporary.”
 
 ## In brief
-Government · Woutapou returns to government: A former minister, Woutapou is back in a seat beside President Sita. The seat had been kept.
+Tax · Taxation arrives: the palace will take 15% of every byte. It prefers the word contribution: Every hour, a share of each region's income now goes to the State's coffers. The fairer the president, the lower the rate. The regions have already done the sum the other way round.
 By Touhaïkouk (City), palace-approved correspondent
-Poll · Sousou leads the poll on 59%: Voting intentions: Sousou 59%, Sita 24%, Païnou 12%, Soubaïnath 6%; nobody mentions Noubik or Wanouk; of those asked, 3 intend to abstain. 20 citizens drawn by lot were asked at 09:00. At this sample size the margin of error is about 24 points. Readers are invited to bear this in mind, and will not.
+Government · Boutaïbaï signs on again under the new president: A minister before, Boutaïbaï is a minister again, beside Sousou. Experience counts. So does availability.
 By Touhaïkouk (City), palace-approved correspondent
-Censorship · Censorship now covers the whole country: The brains concerned will now find things better than they are.
+Censorship · Censorship now covers the whole country: The news has been improved for those who complained most.
 By Touhaïkouk (City), palace-approved correspondent
-Society · Fields, happiest region of the day: The Fields region posts 73% satisfaction. The other regions are taking notes.
+At the paper · Our journalist Sousou becomes president: He ran the politics desk. He now runs the palace. The paper promises to treat him with the same rigour as before. He is not reassured. Houtaïth takes over.
+Election column · Turnout 83%: the vote in figures: Results: Sousou 51% (49 votes), Sita 26% (25 votes), Soubaïnath 12% (12 votes), Païnou 6% (6 votes), Noubik 4% (4 votes), Wanouk 1% (1 vote). Turnout: 83% (100 of 120 registered), 20 abstentions, 3 blank votes. Leading by region: Mines Sousou, Fields Sousou, Refineries Sousou, Dam Sita, Harbour Sousou, City Sousou. The poll had given 59%. It was out by 8 points. The pollsters stand by their method. The palace welcomes an exemplary vote. It has not said what it was an example of.
+By Touhaïkouk (City), palace-approved correspondent
+Fame · The names that matter this week: The most talked-about citizens: Sita (Fields, 98), Naïkaïth (Dam, 95) and Niwata (Dam, 58). Fame is out of 100. It rises with power, campaigns and bylines. It fades when people forget you, which they do.
 By Kaïpouk (Fields), society
-Society · No anger has been reported: The prefects confirm that the regions are calm. The regions were not asked.
-By Touhaïkouk (City), palace-approved correspondent
-The Institute's figure · 29% believers: The Institute counts 29% believers tonight, 8% agnostics and 63% atheists. A question for the reader: does a minority conviction weigh less in a country, or more? The charts are on the Institute's page.
+The Institute's figure · 30% believers: The Institute counts 30% believers tonight, 7% agnostics and 63% atheists. A question for the reader: does a minority conviction weigh less in a country, or more? The charts are on the Institute's page.
 By Kanaïka (Dam), the Institute's figure
-Word of the day · “haïpa”: “haïpa”: order. 6 regions out of 6 say it this way. Pronunciation optional. Meaning compulsory.
+Word of the day · “piki”: “piki”: oil. 6 regions out of 6 say it this way. To be repeated three times before bed, for the keen.
 By Tina (Dam), word of the day
 
 ## Your regions
-Mines · Calm. Officially.: Mood: “angry”. Voices are being raised. Slightly.
-Fields · Nothing to report. Nothing has been reported.: Mood: “satisfied”. They are within earshot of the president's window.
-Refineries · The epidemic: Output falls and fear spreads. Mood: “angry”, ████ rebels.
+Mines · Nothing to report. Nothing has been reported.: Mood: “angry”. The prefect has requested reinforcements. And a coffee.
+Fields · Serenity, confirmed by the prefecture: Mood: “angry”. The walls have ears. Here they also have opinions.
+Refineries · A region united behind the palace. Some distance behind.: Mood: “angry”. The prefecture speaks of “lively exchanges”. The citizens call it “a discussion”.
+Dam · Public order: all is well. As stated.: Mood: “angry”. The leaflets are handwritten. There is nothing else to write them with.
+Harbour · Some citizens in unusually high spirits: Mood: “angry”. The palace is next door. It has noticed.
+City · Calm. Officially.: Mood: “angry”. The prefect insists that everything is under control. He did not say whose.
 By Kaïpouk (Fields), society
 
 ## Column
-Markets
-World markets are closed today. The country has not noticed. It has never sold anything. (Column approved by the palace. Laughter is permitted.)
+Column suspended
+Our columnist had an excellent joke about the president. It has been taken away to be checked. It has not come back.
 By Taïsa (Refineries), humour column
 
 ## Arts
 Primitive art
-Drawing by Citizen No. 8 (Mines), rule B3: ..### / ...## / ...## / ..##. / ###..
-Citizen No. 8 of the Mines retouches rather than repaints: the art of the detail.
-The facts: 2 of 25 squares changed since yesterday. Tonight it was the largest change in the country.
+Drawing by Citizen No. 38 (Fields), rule B3: ..... / #.... / .#.## / .#### / .####
+The critic speaks of a manifesto from Citizen No. 38 of the Fields. The lower half now carries the weight.
+The facts: 8 of the 25 squares changed overnight, as the brain went on learning. The artist was not consulted, having no opinion on the matter.
 The art critic
 All the drawings: https://www.microcontroland.org/en/atelier.html
 
 ## The day
-21 h · (yesterday) Woutapou joins the government of President Sita
-23 h · (yesterday) Epidemic in the Refineries region
-9 h · Poll: Sousou leads voting intentions (59%)
+21 h · (yesterday) Election: Sousou (Harbour) elected with 51%, Sita defeated
+23 h · (yesterday) Boutaïbaï joins the government of President Sousou
+17 h · A shared word returns: “souni” for “drought”
 18 h · Markets closed: weekend
+20 h · Taxation arrives. The palace prefers the word contribution
 
 ## Coming up
-The vote is tonight. Candidates: Sita (Fields), Sousou (Harbour), Soubaïnath (City), Païnou (Fields), Noubik (City), Wanouk (Dam).
-The country is 32% rebels. Above 40%, the president falls. He has been told.
-The epidemic in the Refineries region lasts another 15 h.
+President Sousou's term ends in 49 h.
+The country is 41% rebels. Above 40%, the president falls. He has been told.
+
+## Sunday edition
+Monday: Shift: Oligarchy → Fragile democracy under President Naïkaïth (issue proofread by the palace)
+Tuesday: Shift: Fragile democracy → Revolutionary unrest under President Naïkaïth (issue proofread by the palace)
+Wednesday: Election: Sita (Fields) elected with 90%, Naïkaïth defeated (issue proofread by the palace)
+Thursday: Naïkaïth joins the government of President Sita (issue proofread by the palace)
+Friday: A quiet day, 67% satisfaction. (issue proofread by the palace)
+Saturday: Epidemic in the Refineries region (issue proofread by the palace)
+Sunday: Election: Sousou (Harbour) elected with 51%, Sita defeated (issue proofread by the palace)
+Journey of the week: Sousou: In seven days, Sousou (Harbour) was a candidate, elected president, censored, then a rebel for a while. A full week.
+Portrait: Houwaha: Houwaha is one of the 20 brains in the Mines. Mood of the week: “angry”. Personal satisfaction: 31%. He does not believe in the Creator. A member of the rebellion. His biography has 2 steps. Day 78, 20:00: he joins the rebellion (satisfaction 32%), under censorship. Day 81, 0:00: he is silenced by the palace for the 2nd time (satisfaction 32%).
+OFFER: “waïhaï” (box), second-hand word, understood by at least five regions. One careful owner. Several, in fact.
+THE PALACE IS HIRING: minister, very fixed-term post. Loyalty required, ambition tolerated.
+SURPLUS: 0.5 W, never used. Owner economising.
+EVENING CLASSES: voting in six lessons, one per region. Absence will be noted. Then forgiven.
+FLATSHARE: one box, 120 places, quiet, heated to the nearest watt. No viewings.
+Review: A week ago, 60% of brains said they were satisfied. Tonight, 53%. In between: 3 presidents, 1 change of regime and 0 word learnt. Historians will call it a week. So, on reflection, will we.
+By Taïsa (Refineries), humour column
 
 ## Other sections
 Mines
@@ -212,12 +272,12 @@ closed
 
 ## The country
 Regime: Revolutionary unrest
-Capital: Fields
-President: Sita
-Ministers: Naïkaïth (Dam), Woutapou (Mines)
+Capital: Harbour
+President: Sousou
+Ministers: Boutaïbaï (City)
 
 ## Last word
-The country is moving forward. Your paper is following at a respectful distance.
+Approved by the palace. Any resemblance to events is coincidental.
 
-All data for this issue (JSON) : https://www.microcontroland.org/data/editions/79.json
+All data for this issue (JSON) : https://www.microcontroland.org/data/editions/80.json
 Text version of La Puce Libre, generated automatically from the issue published by the gateway. No human writes the paper.
