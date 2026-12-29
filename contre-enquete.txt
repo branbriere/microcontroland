@@ -454,6 +454,8 @@ Verdict de l'enquêteur : En cinq jours, le pays a montré deux façons de tombe
 Le carnet de l'enquêteur
 Une fiche par élection, révolte, coup de palais ou vacance du pouvoir, recalculée chaque soir à partir des fichiers bruts publiés. Les chiffres, rien que les chiffres : l'humour est réservé aux dossiers.
 
+- 29 décembre 2026, 3 h · Élection post-révolution : Wahaï (Mines) élu avec 69 % (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-29.json)
+- 29 décembre 2026, 1 h · Révolte ! Le président Soubaïnath est renversé par 73 cerveaux rebelles (730 k hab) (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-29.json)
 - 28 décembre 2026, 0 h · Élection post-révolution : Soubaïnath (Ville) élu avec 52 % (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-28.json)
 - 27 décembre 2026, 22 h · Révolte ! Le président Sousou est renversé par 48 cerveaux rebelles (480 k hab) (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-28.json)
 - 26 décembre 2026, 21 h · Élection : Sousou (Port) élu avec 51 %, Sita battu (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-27.json)
