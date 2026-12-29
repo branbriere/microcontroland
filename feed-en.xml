@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Breaking — Revolt! President Soubaïnath toppled by 73 rebel brains (730k inhabitants)</title>
+    <link>https://branbriere.github.io/microcontroland/en/</link>
+    <description>Revolt! President Soubaïnath toppled by 73 rebel brains (730k inhabitants)</description>
+    <pubDate>Tue, 29 Dec 2026 00:00:02 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-depeche-1-1948</guid>
+  </item>
+  <item>
     <title>Day 81 — The street topples President Sousou</title>
     <link>https://branbriere.github.io/microcontroland/en/#jour-81</link>
     <description>48 rebel brains, about 480k inhabitants, have brought down the government. The revolt began in the Refineries region. An election is being held at once, while the mood lasts.</description>
@@ -102,13 +109,6 @@
     <description>Each evening, one word that at least three regions say the same way, with its meaning and the number of regions in agreement. No word returns until the others have had their turn. The national dictionary is short, but it is fair.</description>
     <pubDate>Fri, 18 Dec 2026 19:00:06 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-jour-71</guid>
-  </item>
-  <item>
-    <title>Day 70 — The street topples President Naïkaïth</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-70</link>
-    <description>48 rebel brains, about 480k inhabitants, have brought down the government. The revolt began in the Mines region. An election is being held at once, while the mood lasts.</description>
-    <pubDate>Thu, 17 Dec 2026 19:00:03 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-70</guid>
   </item>
 </channel>
 </rss>
