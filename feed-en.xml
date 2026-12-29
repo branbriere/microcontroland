@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Breaking — Post-revolution election: Wahaï (Mines) elected with 69%</title>
+    <link>https://branbriere.github.io/microcontroland/en/</link>
+    <description>Post-revolution election: Wahaï (Mines) elected with 69%</description>
+    <pubDate>Tue, 29 Dec 2026 02:00:01 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-depeche-1-1950</guid>
+  </item>
+  <item>
     <title>Breaking — Revolt! President Soubaïnath toppled by 73 rebel brains (730k inhabitants)</title>
     <link>https://branbriere.github.io/microcontroland/en/</link>
     <description>Revolt! President Soubaïnath toppled by 73 rebel brains (730k inhabitants)</description>
@@ -102,13 +109,6 @@
     <description>Signal received from outside: someone answered in our language</description>
     <pubDate>Fri, 18 Dec 2026 20:00:01 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-depeche-1-1703</guid>
-  </item>
-  <item>
-    <title>Day 71 — La Puce Libre will print a word of the day. The regions are expected to know it already</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-71</link>
-    <description>Each evening, one word that at least three regions say the same way, with its meaning and the number of regions in agreement. No word returns until the others have had their turn. The national dictionary is short, but it is fair.</description>
-    <pubDate>Fri, 18 Dec 2026 19:00:06 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-71</guid>
   </item>
 </channel>
 </rss>
