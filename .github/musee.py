@@ -48,6 +48,16 @@ données : premier soir de l'atelier, des sculptures, du chant ; ouverture de l'
 quels (Bran, 1/12/2026 : « on garde ce qui est déjà créé ») et gardent toutes les œuvres ; le mois fini, la galerie repart à zéro. Bloc « nouveautes » de musee.json : copie des œuvres déjà calculées par les autres
 salles, rien de recalculé ; il ne compte pas dans le nombre d'œuvres (ce sont les mêmes).
 
+Version 1.4.2 (27 décembre 2026, demande de Bran du 27/12/2026) : les PORTEFEUILLES des ministres sur la plaque du
+gouvernement, dès que le firmware 0.12.1 ouvre la délégation (nouveauté F_DELEGATE, édition du 7 janvier 2027 au plus tôt).
+Source : le fichier brut quotidien du dépôt de données (donnees/ere-001/quotidien/AAAA-MM-JJ.json), comme l'atelier :
+événements « D » (sous 0 = X devient ministre de…, sous 1 = le président reprend le portefeuille, b = 3 = tout perdu après
+le scandale) et, pour le contrôle, etat.portefeuilles (masque PF_BYTES 1, PF_BRIDGES 2, PF_LUCK 4, mcl_protocol.h) à
+l'heure de l'édition. Les soirs déjà lus sont gardés dans musee.json (bloc « portefeuilles ») et jamais relus. Tant que le
+brut ne publie pas etat.portefeuilles, rien ne change : « honorifique ». Les mandats finis avant l'ouverture restent
+honorifiques. Fonctions affichées = les trois portefeuilles du firmware (Octets publics : impôts et subventions ; Ponts :
+embargo et blocus ; Chance : loterie), « ministre d'État » quand un ministre tient les trois, sinon « sans portefeuille ».
+
   python3 .github/musee.py <racine du site>
 Retouche du 2 décembre 2026 (décision de Bran) : la phrase « les Waïnas ne sont ni vivants ni conscients » est retirée du pied de page ; elle est dite une seule fois, dans la FAQ de la page « Le projet » (projet.html#vivants).
 """
@@ -56,10 +66,12 @@ import importlib.util
 import json
 import re
 import sys
+import time
+import urllib.request
 from datetime import date, timedelta
 from pathlib import Path
 
-VERSION = "1.4.1"
+VERSION = "1.4.2"
 MEMOIRE = 2          # index de l'âge de la Mémoire dans ages.etapes : âge d'ouverture d'une aile (Bran, 28 oct. 2026)
 BASE = "https://www.microcontroland.org/"
 DONNEES = "https://donnees.microcontroland.org/"
@@ -302,6 +314,151 @@ def gouvernements(racine, mandats):
     return tout
 
 
+# ---------------------------------------------------------------- les portefeuilles (1.4.2, Bran 27/12/2026)
+SOURCE_BRUT = "https://raw.githubusercontent.com/branbriere/microcontroland-data/main/"   # même source que l'atelier
+DEBUT_ETAT = "2026-12-27"   # premier soir du firmware 0.12.1 « l'État » : aucun brut plus ancien n'a de portefeuilles
+PF_BITS = (1, 2, 4)         # PF_BYTES, PF_BRIDGES, PF_LUCK (mcl_protocol.h), dans l'ordre de portfolio() (mcl_writer.h)
+
+
+def brut_du_soir(source, ere, jour):
+    chemin = f"donnees/ere-{ere:03d}/quotidien/{jour}.json"
+    if source.startswith("http"):
+        req = urllib.request.Request(source + chemin + "?t=" + str(int(time.time())), headers={"User-Agent": "microcontroland-musee"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.loads(r.read())
+    return json.loads((Path(source) / chemin).read_text(encoding="utf-8"))
+
+
+def soirs_portefeuilles(ancien, eds, ere, source):
+    """Un relevé par soir publié depuis DEBUT_ETAT : délégation ouverte ou non, événements « D », masques à l'édition.
+    Les soirs déjà lus (bloc « portefeuilles » de l'ancien musee.json) ne sont jamais relus ; un soir illisible
+    (réseau, brut pas encore poussé) est simplement retenté le lendemain."""
+    garde = {s["date"]: s for s in ((ancien.get("portefeuilles") or {}).get("soirs") or []) if s.get("ere") == ere}
+    for d in eds:
+        j = d.get("date")
+        if not j or j < DEBUT_ETAT or j in garde:
+            continue
+        try:
+            b = brut_du_soir(source, ere, j)
+        except Exception as err:   # réseau, fichier absent : jamais de plantage du musée
+            print(f"Portefeuilles : brut du {j} illisible ({err})", file=sys.stderr)
+            continue
+        if b.get("date") != j or b.get("ere") != ere:
+            continue
+        pf = (b.get("etat") or {}).get("portefeuilles")
+        s = {"ere": ere, "date": j, "ouvert": pf is not None}
+        if pf is not None:
+            s["evts"] = [[x["tick"], x["heure"], x.get("sous", 0), x["a"], x["b"]] for x in b.get("evenements") or [] if x.get("type") == "D"]
+            s["fin"] = {str(m["ministre"]): m["pf"] for m in pf}
+        garde[j] = s
+    return [garde[k] for k in sorted(garde)]
+
+
+def portefeuilles(soirs, gouv, mandats):
+    """Pour chaque ministre de chaque mandat, ses portefeuilles avec dates. Contrôle : chaque soir, les portefeuilles
+    reconstitués doivent être ceux du brut (etat.portefeuilles). Renvoie (ouverture, par_mandat, ecarts)."""
+    ouverts = [s for s in soirs if s["ouvert"]]
+    if not ouverts:
+        return None, None, []
+    ouverture = ouverts[0]["date"]
+    evts = []
+    for s in ouverts:
+        for t, h, sous, a, b in s["evts"]:
+            j = (date.fromisoformat(s["date"]) - timedelta(days=1)).isoformat() if h > 20 else s["date"]   # après 20 h : la veille
+            evts.append({"tick": t, "date": j, "heure": h, "sous": sous, "id": a, "p": b})
+    evts.sort(key=lambda x: x["tick"])
+    par_mandat, ecarts = [], []
+    for i, m in enumerate(mandats):
+        ministres = gouv[i] if gouv and i < len(gouv) and gouv[i] is not None else []
+        fin_m = (m["fin"]["date"], m["fin"]["heure"] or 0) if m.get("fin") else None
+        if fin_m and fin_m < (ouverture, 20):   # mandat fini avant l'ouverture : honorifique, inchangé
+            par_mandat.append(None)
+            continue
+        deb_m = (m["debut"]["date"], m["debut"]["heure"] or 0)
+        tenus = {r["id"]: [] for r in ministres}   # id -> [{"p", "debut", "fin", "genre"}]
+        actif = {}                                  # p -> (id, entrée de tenus)
+
+        def finir(p, quand, genre):
+            if p in actif:
+                e = actif.pop(p)[1]
+                e["fin"], e["genre"] = quand, genre
+        for x in evts:
+            k = (x["date"], x["heure"])
+            if k < deb_m or (fin_m and k >= fin_m) or x["id"] not in tenus:
+                continue
+            quand = {"date": x["date"], "heure": x["heure"]}
+            if x["sous"] == 0 and 0 <= x["p"] < 3:   # un portefeuille inconnu (MAJ future) est ignoré, jamais affiché de travers
+                finir(x["p"], quand, "passe")   # un outil n'est jamais tenu par deux personnes : l'ancien titulaire le perd en silence
+                e = {"p": x["p"], "debut": quand, "fin": None, "genre": None}
+                tenus[x["id"]].append(e)
+                actif[x["p"]] = (x["id"], e)
+            elif x["sous"] == 1 and x["p"] == 3:
+                for p in [p for p, (cid, _) in actif.items() if cid == x["id"]]:
+                    finir(p, quand, "scandale")
+            elif x["sous"] == 1 and 0 <= x["p"] < 3 and x["p"] in actif and actif[x["p"]][0] == x["id"]:
+                finir(x["p"], quand, "repris")
+        # un ministre qui quitte le gouvernement (ou tombe avec lui) rend ses portefeuilles au président (mcl_country.cpp)
+        for r in ministres:
+            if r["fin"]:
+                d_r, f_r = (r["debut"]["date"], r["debut"]["heure"]), (r["fin"]["date"], r["fin"]["heure"])
+                for e in tenus[r["id"]]:   # un même ministre peut entrer deux fois : seulement les portefeuilles de ce passage
+                    if d_r <= (e["debut"]["date"], e["debut"]["heure"]) < f_r and (e["fin"] is None or (e["fin"]["date"], e["fin"]["heure"]) > f_r):
+                        e["fin"], e["genre"] = {"date": r["fin"]["date"], "heure": r["fin"]["heure"]}, "depart"
+        par_mandat.append({"ouverture": ouverture, "tenus": tenus})
+        # contrôle soir par soir, pour le mandat en cours seulement (le brut ne garde que le gouvernement du soir)
+        if not m.get("fin"):
+            for s in ouverts:
+                if (s["date"], 20) < deb_m:
+                    continue
+                attendu = {}
+                for cid, liste in tenus.items():
+                    for e in liste:
+                        if (e["debut"]["date"], e["debut"]["heure"]) <= (s["date"], 20) and (e["fin"] is None or (e["fin"]["date"], e["fin"]["heure"]) > (s["date"], 20)):
+                            attendu[str(cid)] = attendu.get(str(cid), 0) | PF_BITS[e["p"]]
+                publie = {k: v & 7 for k, v in s["fin"].items() if v & 7}   # seuls les trois portefeuilles de la 0.12.1
+                if attendu != publie:
+                    ecarts.append({"date": s["date"], "attendu": attendu, "publie": publie})
+    return ouverture, par_mandat, ecarts
+
+
+PF_TXT = {
+    "fr": {"noms": ["ministre des Octets publics (impôts)", "ministre des Ponts (embargo)", "ministre de la Chance (loterie)"],
+           "etat": " · ministre d'État (les trois portefeuilles)",
+           "depuis": "{f} depuis le {d1}",
+           "du_au": "{f} du {d1} au {d2}{fin}",
+           "fins": {"repris": ", repris par le président", "scandale": ", perdu après le scandale", "passe": ", confié à un autre", "depart": ""},
+           "sans": "  ↳ sans portefeuille",
+           "sous": "Fonctions : portefeuilles confiés par le président depuis le {d}",
+           "humour": ["Le président délègue : les ministres décident, et portent le chapeau, ce qui était le but.",
+                      "Ministre des Octets publics : le seul ministère où l'on compte vraiment.",
+                      "Ministre des Ponts : chargé de les ouvrir, et surtout de les fermer.",
+                      "Ministre de la Chance : nommé au mérite, selon le palais.",
+                      "Sans portefeuille : les mains libres, et les poches aussi."],
+           "vrai": "Depuis le {d} (firmware 0.12.1), chaque jour à midi, un président qui veut des ministres confie chacun des trois portefeuilles "
+                   "au ministre le plus loyal : Octets publics (taux de l'impôt, subventions), Ponts (embargo, blocus), Chance (loterie). "
+                   "Ce ministre en décide avec son propre cerveau de président, sans rien apprendre. Le président garde la censure, la répression, "
+                   "l'équité, le revenu minimum, la banque centrale, les nominations et les limogeages ; l'agence pour l'emploi marche seule : "
+                   "il n'y a pas de ministre du Travail. Portefeuilles, dates et heures : fichier brut quotidien du dépôt de données, contrôlé chaque soir."},
+    "en": {"noms": ["Minister of Public Bytes (taxes)", "Minister of Bridges (embargo)", "Minister of Luck (lottery)"],
+           "etat": " · Minister of State (all three portfolios)",
+           "depuis": "{f} since {d1}",
+           "du_au": "{f} from {d1} to {d2}{fin}",
+           "fins": {"repris": ", taken back by the president", "scandale": ", lost after the scandal", "passe": ", handed to another", "depart": ""},
+           "sans": "  ↳ without portfolio",
+           "sous": "Offices: portfolios handed out by the president since {d}",
+           "humour": ["The president delegates: ministers now decide, and take the blame, which was the point.",
+                      "Minister of Public Bytes: the only ministry where anything actually counts.",
+                      "Minister of Bridges: in charge of opening them, and mostly of closing them.",
+                      "Minister of Luck: appointed on merit, according to the palace.",
+                      "Without portfolio: hands free, pockets too."],
+           "vrai": "Since {d} (firmware 0.12.1), every day at noon, a president who wants ministers hands each of the three portfolios "
+                   "to the most loyal minister: Public Bytes (tax rate, subsidies), Bridges (embargo, blockade), Luck (lottery). "
+                   "That minister decides with their own presidential brain, without learning anything. The president keeps censorship, repression, "
+                   "fairness, the minimum income, the central bank, appointments and dismissals; the employment agency runs by itself: "
+                   "there is no Minister of Labour. Portfolios, dates and times: the daily raw file in the data repository, checked every evening."},
+}
+
+
 GV = {
     "fr": {
         "titre": "Gouvernement de {nom}",
@@ -319,6 +476,9 @@ GV = {
         "vrai": "À ce jour, le firmware ne confie aucune tâche aux ministres : ils entrent au gouvernement, en sortent ou sont limogés ; "
                 "leur charisme apaise un peu la colère du pays et ils votent volontiers pour le président sortant. "
                 "Noms, dates et heures : rubrique Gouvernement des éditions publiées de La Puce Libre, contrôlée chaque soir contre le relevé du gouvernement.",
+        "vrai_passe": "Pendant ce mandat, le firmware ne confiait aucune tâche aux ministres : ils entraient au gouvernement, en sortaient ou étaient limogés ; "
+                      "leur charisme apaisait un peu la colère du pays et ils votaient volontiers pour le président sortant. Les portefeuilles sont venus après. "
+                      "Noms, dates et heures : rubrique Gouvernement des éditions publiées de La Puce Libre, contrôlée chaque soir contre le relevé du gouvernement.",
         "txt": "Gouvernement",
     },
     "en": {
@@ -337,14 +497,18 @@ GV = {
         "vrai": "To this day, the firmware gives ministers no task at all: they join the government, leave it or get sacked; "
                 "their charisma soothes the country's anger a little, and they tend to vote for the sitting president. "
                 "Names, dates and times: the Government column of the published editions of La Puce Libre, checked every evening against the government roll.",
+        "vrai_passe": "During this term, the firmware gave ministers no task at all: they joined the government, left it or got sacked; "
+                      "their charisma soothed the country's anger a little, and they tended to vote for the sitting president. Portfolios came later. "
+                      "Names, dates and times: the Government column of the published editions of La Puce Libre, checked every evening against the government roll.",
         "txt": "Government",
     },
 }
 
 
-def plaque_gouvernement(G, m, i, ministres, lg):
-    """La plaque posée sous le portrait : une ligne par ministre, puis la fonction (honorifique), puis ce qui est vrai."""
-    X, H = GV[lg], G.L[lg]["h"]
+def plaque_gouvernement(G, m, i, ministres, lg, pf=None, ouverture=None):
+    """La plaque posée sous le portrait : une ligne par ministre, puis la fonction (honorifique, ou les portefeuilles
+    dès que la délégation est ouverte, 1.4.2), puis ce qui est vrai."""
+    X, H, P = GV[lg], G.L[lg]["h"], PF_TXT[lg]
     nom = m["nom"] or (f"No. {m['id']}" if lg == "en" else f"n° {m['id']}")
     lignes = []
     for r in ministres:
@@ -352,14 +516,37 @@ def plaque_gouvernement(G, m, i, ministres, lg):
         tag = (X["ancien"] if r["ancien_president"] else "") + (X["futur"] if r["futur_president"] else "")
         if r.get("deja_sous"):
             tag += X["deja"].format(p=", ".join(dict.fromkeys(r["deja_sous"])))
+        sous_lignes = []
+        if pf:
+            d_r = (r["debut"]["date"], r["debut"]["heure"])
+            f_r = (r["fin"]["date"], r["fin"]["heure"]) if r["fin"] else None
+            siens = [e for e in pf["tenus"].get(r["id"], []) if d_r <= (e["debut"]["date"], e["debut"]["heure"]) and (f_r is None or (e["debut"]["date"], e["debut"]["heure"]) < f_r)]
+            if {e["p"] for e in siens if e["fin"] is None or e["genre"] == "depart"} == {0, 1, 2}:   # les trois tenus jusqu'au bout
+                tag += P["etat"]
+            morceaux = []
+            for e in siens:   # une seule sous-ligne par ministre : la plaque 3D ne grandit que d'une ligne
+                f, d1 = P["noms"][e["p"]], G.date_courte(e["debut"]["date"], lg)
+                if e["fin"]:
+                    morceaux.append(P["du_au"].format(f=f, d1=d1, d2=G.date_courte(e["fin"]["date"], lg), fin=P["fins"].get(e["genre"], "")))
+                else:
+                    morceaux.append(P["depuis"].format(f=f, d1=d1))
+            if morceaux:
+                sous_lignes.append("  ↳ " + (" ; " if lg == "fr" else "; ").join(morceaux))
+            if not siens and (f_r is None or f_r > (pf["ouverture"], 20)):   # en fonction après l'ouverture, sans rien recevoir
+                sous_lignes.append(P["sans"])
         d1, h1 = G.date_courte(r["debut"]["date"], lg), H(r["debut"]["heure"])
         if r["fin"]:
             lignes.append(X["du_au"].format(nom=r["nom"], r=rg, d1=d1, h1=h1, d2=G.date_courte(r["fin"]["date"], lg), h2=H(r["fin"]["heure"]),
                                             fin=X["fins"].get(r["fin"]["genre"], "")) + tag)
         else:
             lignes.append(X["depuis"].format(nom=r["nom"], r=rg, d1=d1, h1=h1) + tag)
+        lignes += sous_lignes
+    if pf:
+        d = G.date_courte(pf["ouverture"], lg)
+        return {"titre": X["titre"].format(nom=nom), "sous": P["sous"].format(d=d), "lignes": lignes or [X["seul"]],
+                "humour": P["humour"][i % len(P["humour"])], "vrai": P["vrai"].format(d=d)}
     return {"titre": X["titre"].format(nom=nom), "sous": X["sous"], "lignes": lignes or [X["seul"]],
-            "humour": X["humour"][i % len(X["humour"])], "vrai": X["vrai"]}
+            "humour": X["humour"][i % len(X["humour"])], "vrai": X["vrai_passe"] if ouverture else X["vrai"]}
 
 
 def salles_portraits(entree, ere, ctx):
@@ -380,7 +567,9 @@ def salles_portraits(entree, ere, ctx):
         })
         if i < len(gv) and gv[i] is not None:
             oeuvres[-1]["ministres"] = [{"id": r["id"], "nom": r["nom"], "region": r["region"], "debut": r["debut"], "fin": r["fin"]} for r in gv[i]]
-            oeuvres[-1]["gouvernement"] = {lg: plaque_gouvernement(G, m, i, gv[i], lg) for lg in ("en", "fr")}
+            pm = ctx.get("portefeuilles")
+            pf = pm[i] if pm and i < len(pm) else None
+            oeuvres[-1]["gouvernement"] = {lg: plaque_gouvernement(G, m, i, gv[i], lg, pf, ctx.get("ouverture_pf")) for lg in ("en", "fr")}
     salle = {"id": entree["id"], "type": "portraits", "titre": entree["titre"], "lien": entree.get("lien"),
              "verifier": entree.get("verifier", []), "oeuvres": oeuvres}
     en_fonction = next((o for o, m in zip(oeuvres, ms) if not m["fin"] and o["poids"]), None)
@@ -824,7 +1013,7 @@ def nouveautes(courante, ctx):
     return {"mois": mois, "date": der, "edition": ed, "arts": arts}
 
 
-def construire(racine):
+def construire(racine, source=SOURCE_BRUT):
     latest = lire(racine / "data" / "latest.json", {})
     catalogue = lire(racine / "musee-catalogue.json", {"salles": [], "annexes": []})
     ancien = lire(racine / "musee.json", {}) if (racine / "musee.json").exists() else {}
@@ -839,6 +1028,13 @@ def construire(racine):
            "chant": lire(racine / "chant.json", None) if (racine / "chant.json").exists() else None}
     gal = ctx["galerie"]
     ctx["gouvernements"] = gouvernements(racine, gal["mandats"]) if gal and gal.get("mandats") and (racine / "data" / "editions").is_dir() else None
+    # 1.4.2 : portefeuilles, lus dans le brut quotidien dès DEBUT_ETAT (rien tant que la délégation n'est pas ouverte)
+    eds = sorted({d for d in ((lire(f, {}) or {}).get("date") for f in (racine / "data" / "editions").glob("*.json")) if d}) if (racine / "data" / "editions").is_dir() else []
+    soirs = soirs_portefeuilles(ancien, [{"date": d} for d in eds], ere, source)
+    ouverture, pm, ecarts = portefeuilles(soirs, ctx["gouvernements"], gal["mandats"]) if gal and gal.get("mandats") else (None, None, [])
+    ctx["portefeuilles"], ctx["ouverture_pf"] = pm, ouverture
+    for x in ecarts:
+        print(f"Portefeuilles : écart le {x['date']} (reconstitué {x['attendu']}, brut {x['publie']})", file=sys.stderr)
     ailes = []
     # Ailes des ères passées : recopiées telles quelles de l'ancien musee.json, jamais recalculées (figées).
     for a in ancien.get("plan", []):
@@ -870,6 +1066,9 @@ def construire(racine):
         M["nouveautes"] = N
     M["reclame"] = reclame_hall(M)
     M["architecte"] = ARCHITECTE
+    if soirs:
+        M["portefeuilles"] = {"source": "donnees/ere-NNN/quotidien/AAAA-MM-JJ.json (evenements D, etat.portefeuilles)", "ouverture": ouverture,
+                              "ecarts": ecarts, "soirs": soirs}
     dessins = next((x["dessins"] for x in courante["salles"] if x["type"] == "dessins"), None)
     M["fin"] = cartel_fin(len(dessins) if dessins else 120)
     F = fenetres(catalogue, racine)
@@ -1168,9 +1367,9 @@ def page(M, latest, lg, G, A):
 """
 
 
-def mettre_a_jour(racine):
+def mettre_a_jour(racine, source=SOURCE_BRUT):
     latest = lire(racine / "data" / "latest.json", {})
-    M = construire(racine)
+    M = construire(racine, source)
     G, A = module(racine, "galerie"), module(racine, "atelier")
     (racine / "musee.json").write_text(json.dumps(M, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     (racine / "musee.html").write_text(page(M, latest, "fr", G, A), encoding="utf-8")
@@ -1183,7 +1382,9 @@ def mettre_a_jour(racine):
 
 def main():
     args = sys.argv[1:]
-    mettre_a_jour(Path(args[0] if args else "."))
+    source = args.pop(args.index("--source") + 1) if "--source" in args else SOURCE_BRUT   # essais : un dossier local
+    args = [a for a in args if a != "--source"]
+    mettre_a_jour(Path(args[0] if args else "."), source)
 
 
 if __name__ == "__main__":
