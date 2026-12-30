@@ -6,6 +6,13 @@
   <description>Le quotidien de Microcontrôland, écrit chaque soir par la passerelle.</description>
   <language>fr</language>
   <item>
+    <title>Jour 83 — Microcontrôland bascule en démocratie fragile</title>
+    <link>https://branbriere.github.io/microcontroland/#jour-83</link>
+    <description>Sous le président Wahaï, le pays quitte le régime « Autocratie ». La situation reste instable, ce que le palais appelle une stabilité dynamique.</description>
+    <pubDate>Wed, 30 Dec 2026 19:00:07 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-fr-jour-83</guid>
+  </item>
+  <item>
     <title>Jour 82 — La rue renverse le président Soubaïnath</title>
     <link>https://branbriere.github.io/microcontroland/#jour-82</link>
     <description>73 cerveaux rebelles, soit 730 k hab, ont fait tomber le pouvoir. Le foyer de la révolte : la région Barrage. Une élection est organisée dans la foulée.</description>
@@ -102,13 +109,6 @@
     <description>Le nouveau président vient de la région Barrage, qui devient la capitale. Le sortant, Sita, est battu. La rue l'avait déjà chassé du palais. Il est revenu par la grande porte. C'est son passage nº 3 au pouvoir. Le sondeur annonce qu'il était prudent ; les électeurs, eux, étaient pressés.</description>
     <pubDate>Sun, 20 Dec 2026 19:00:05 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-fr-jour-73</guid>
-  </item>
-  <item>
-    <title>Jour 72 — Deux bascules en un jour : de « Démocratie fragile » à « Oligarchie »</title>
-    <link>https://branbriere.github.io/microcontroland/#jour-72</link>
-    <description>À 23 h, le pays a basculé en « Agitation révolutionnaire » sous le président Sita. À 18 h, il est passé en « Oligarchie » sous le président Sita.</description>
-    <pubDate>Sat, 19 Dec 2026 19:00:05 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-fr-jour-72</guid>
   </item>
 </channel>
 </rss>
