@@ -1,9 +1,10 @@
 // Qui fait quoi : l'organigramme du pays, redessiné chaque soir à partir de la dernière édition (data/latest.json).
 // Chaque étage s'allume seulement quand son système existe dans l'édition : rien n'est inventé, rien n'est annoncé en avance.
-//  · gouvernement : président, capitale, ministres (fonction déléguée quand l'édition publie « fonction », firmware 0.12) ;
+//  · gouvernement : président, capitale, ministres (fonction déléguée quand l'édition publie « fonction » : plus tard) ;
 //  · religion : foi du pays (en service), grand prêtre quand l'édition publie un bloc « temple » ouvert (MAJ 3) ;
-//  · bords politiques : quand l'édition publie « partis » (0.12 ; la Tranche avec la MAJ 3) ;
-//  · contre-pouvoirs : presse (en service), ministres délégués (0.12), Temple (MAJ 3), juge (MAJ 7).
+//  · bords politiques : quand l'édition publie « partis » (Face et Pile : à venir ; la Tranche avec la MAJ 3) ;
+//  · contre-pouvoirs : presse (en service), ministres délégués (à venir), Temple (MAJ 3), juge (MAJ 7).
+// 28/12/2026 (Bran) : la 0.12 est installée, les étiquettes « 0.12 » deviennent « à venir » ; aucune date promise.
 // Changements du soir : comparaison avec l'édition de la veille (data/editions/<jour-1>.json), si elle existe.
 (function () {
   const M = window.MCL; if (!M) return;
@@ -18,14 +19,14 @@
     keeps: en ? 'keeps: censorship, repression, postponing the election, choosing ministers' : 'garde : censure, répression, report de l\'élection, choix des ministres',
     since: en ? 'in power for ' : 'au pouvoir depuis ',
     min: en ? 'Minister' : 'Ministre', noPort: en ? 'without portfolio' : 'sans portefeuille',
-    noPortWhy: en ? 'portfolios arrive with firmware 0.12' : 'les portefeuilles arrivent avec le firmware 0.12',
+    noPortWhy: en ? 'no portfolio published' : 'aucun portefeuille publié',
     free: en ? 'Empty seat' : 'Siège libre', freeSub: en ? '3 ministers at most' : '3 ministres au plus',
     alone: en ? 'The president governs alone.' : 'Le président gouverne seul.',
   };
-  const FONCTION = {   // fonctions prévues (délégation, firmware 0.12) ; une fonction inconnue s'affiche telle que l'édition la donne
-    octets: en ? 'Minister for Public Bytes' : 'Ministre des Octets publics',
-    ponts: en ? 'Minister for Bridges' : 'Ministre des Ponts',
-    chance: en ? 'Minister for Luck' : 'Ministre de la Chance',
+  const FONCTION = {   // fonctions de la délégation (firmware 0.12.1, mêmes noms que le journal, mcl_writer.h) ; une fonction inconnue s'affiche telle que l'édition la donne
+    octets: en ? 'Minister of Public Bytes' : 'Ministre des Octets publics',
+    ponts: en ? 'Minister of Bridges' : 'Ministre des Ponts',
+    chance: en ? 'Minister of Luck' : 'Ministre de la Chance',
     etat: en ? 'Minister of State' : 'Ministre d\'État',
   };
   const tag = (t, cls) => `<span class="o-tag${cls ? ' ' + cls : ''}">${t}</span>`;
@@ -42,7 +43,8 @@
     const mins = s.ministresNoms || [];
     const cells = mins.map((m) => {
       const f = m.fonction ? (FONCTION[m.fonction] || esc(m.fonction)) : `${W.min} ${W.noPort}`;
-      const dom = m.portefeuilles ? esc(m.portefeuilles) : W.noPortWhy;
+      const pfx = m.portefeuilles && typeof m.portefeuilles === 'object' ? (en ? m.portefeuilles.en : m.portefeuilles.fr) : m.portefeuilles;   // firmware 0.12.3 : {fr, en}
+      const dom = pfx ? esc(pfx) : W.noPortWhy;
       const isNew = pm && !pm.includes(m.id) && !presNew;
       return `<div class="o-node"><span class="o-role">${f}</span><span class="o-name">${nameOf(m)}</span>` +
         `<span class="o-sub">${en ? 'region' : 'région'} ${esc(M.rn(m.region))}</span><span class="o-port">${dom}</span>${isNew ? `<span>${tag(W.fresh, 'new')}</span>` : ''}</div>`;
@@ -78,9 +80,9 @@
            : `<span>${tag(quand, 'soon')}</span>`) + '</div>';
     };
     return `<div class="o-row">` +
-      side('face', en ? 'Heads' : 'Face', en ? 'the president\'s party' : 'le parti du président', '0.12') +
+      side('face', en ? 'Heads' : 'Face', en ? 'the president\'s party' : 'le parti du président', W.soon) +
       side('tranche', en ? 'Edge' : 'Tranche', en ? 'the Temple' : 'le Temple', en ? 'update 3' : 'MAJ 3') +
-      side('pile', en ? 'Tails' : 'Pile', en ? 'the opposition' : 'l\'opposition', '0.12') + '</div>' +
+      side('pile', en ? 'Tails' : 'Pile', en ? 'the opposition' : 'l\'opposition', W.soon) + '</div>' +
       (p ? '' : `<p class="o-note">${en ? 'The two faces and the edge of the byte coin. Parties do not exist yet.' : 'Les deux côtés et la tranche de la pièce d\'octet. Les partis n\'existent pas encore.'}</p>`);
   }
 
@@ -94,7 +96,7 @@
       cell(en ? 'Press' : 'Presse', 'La Puce Libre',
         c ? (en ? `under censorship tonight; ${e.binai ? 'Binaï publishes anyway' : 'the palace rereads the articles'}` : `sous censure ce soir ; ${e.binai ? 'Binaï publie quand même' : 'le palais relit les articles'}`)
           : (en ? `free tonight · ${red} journalists, all citizens` : `libre ce soir · ${red} journalistes, tous citoyens`), true) +
-      cell(en ? 'Delegated ministers' : 'Ministres délégués', '', en ? 'decide differently from the president in their field' : 'décident autrement que le président dans leur domaine', delegue, '0.12') +
+      cell(en ? 'Delegated ministers' : 'Ministres délégués', '', en ? 'decide differently from the president in their field' : 'décident autrement que le président dans leur domaine', delegue, W.soon) +
       cell(en ? 'Temple' : 'Temple', '', en ? 'the high priest and his laws' : 'le grand prêtre et ses lois', t, en ? 'update 3' : 'MAJ 3') +
       cell(en ? 'Judge' : 'Juge', '', en ? 'corruption, smuggling, disputes' : 'corruption, contrebande, litiges', false, en ? 'update 7' : 'MAJ 7') + '</div>';
   }
