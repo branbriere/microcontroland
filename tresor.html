@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Trésor public — Microcontrôland</title>
+<meta name="description" content="Le Trésor public de Microcontrôland : taux de l&#x27;impôt, caisses de l&#x27;État, recettes et dépenses, calculés chaque soir à partir des données brutes publiées.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Puce Libre — Microcontrôland">
+<meta property="og:title" content="Trésor public — Microcontrôland">
+<meta property="og:description" content="Le Trésor public de Microcontrôland : taux de l&#x27;impôt, caisses de l&#x27;État, recettes et dépenses, calculés chaque soir à partir des données brutes publiées.">
+<link rel="alternate" hreflang="fr" href="https://www.microcontroland.org/tresor.html">
+<link rel="alternate" hreflang="en" href="https://www.microcontroland.org/en/tresor.html">
+<link rel="alternate" hreflang="x-default" href="https://www.microcontroland.org/tresor.html">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre" href="feed.xml">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre (English)" hreflang="en" href="feed-en.xml">
+<link rel="alternate" type="application/json" href="economie.json">
+<link rel="stylesheet" href="style.css">
+<script src="mesure.js" defer></script>
+<style>
+.bq-slogan{font:600 13px var(--f-data);color:var(--muted);margin:4px 0 14px}
+.bq-carte{border:1px solid var(--rule);background:var(--sheet);padding:12px 14px;margin:0 0 18px}
+.bq-carte h2{margin-top:0}
+.bq-mode{border-left:4px solid var(--neutral);padding:6px 0 6px 12px;margin:10px 0}
+.bq-mode.ordres{border-left-color:var(--down)}
+.bq-mode b{font-size:1.15em}
+.bq-tuiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0 18px}
+.bq-tuile{border:1px solid var(--rule);background:var(--sheet);padding:10px 12px}
+.bq-tuile b{display:block;font:700 26px var(--f-data);line-height:1.1}
+.bq-tuile span{font:12.5px var(--f-data);color:var(--muted)}
+.bq-carte svg{width:100%;height:auto;display:block;margin:8px 0;font-family:var(--f-data)}
+.bq-carte text{fill:var(--ink);font-size:13px}.bq-carte text.mu{fill:var(--muted)}
+.bq-carte line.ax{stroke:var(--rule)}.bq-carte line.zero{stroke:var(--ink);stroke-width:1}
+.bq-ligne{stroke:var(--warn);fill:none;stroke-width:2.2}.bq-point{fill:var(--warn)}
+.bq-barre,.k0{fill:var(--warn);background:var(--warn)}.bq-indep{fill:var(--neutral);opacity:.45}.bq-ordres{fill:var(--down)}
+.k1{fill:var(--mask);background:var(--mask)}.k2{fill:var(--neutral);background:var(--neutral)}.k3{fill:var(--down);background:var(--down)}.k4{fill:var(--up);background:var(--up)}
+.bq-leg{display:flex;flex-wrap:wrap;gap:6px 16px;font:12.5px var(--f-data);color:var(--muted);margin:4px 0}
+.bq-leg i{display:inline-block;width:11px;height:11px;margin-right:5px;vertical-align:-1px}
+.bq-com{list-style:none;padding:0;margin:0}
+.bq-com li{border-bottom:1px dotted var(--rule);padding:6px 0}
+.bq-com small{color:var(--muted);font-family:var(--f-data)}
+.bq-q{font-style:italic}
+.bq-table{border-collapse:collapse;width:100%;font:13px var(--f-data)}
+.bq-table td,.bq-table th{border-bottom:1px dotted var(--rule);padding:5px 6px;text-align:left}
+.bq-table td.n,.bq-table th.n{text-align:right}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div class="top"><span>Quotidien officieux de la République</span><span>Trésor public</span></div>
+    <div class="title"><a href="./">La Puce <span>Libre</span></a></div>
+    <p class="tag">Le seul journal de Microcontrôland, écrit chaque soir par la passerelle</p>
+  </header>
+  <nav class="main" aria-label="Navigation">
+    <a href="./">Le journal</a>
+    <a href="archives.html">Archives</a>
+    <a href="histoire.html">Histoire</a>
+    <a href="langue.html">La langue</a>
+    <a href="citoyen.html">Mon citoyen</a>
+    <a href="ambassade.html">L&#x27;ambassade</a>
+    <a href="tourisme.html">Le tourisme</a>
+    <a href="temple.html">Le Temple</a>
+    <a href="recherche.html">Recherche</a>
+    <a href="projet.html">Le projet</a>
+    <a href="feed.xml">Flux RSS</a>
+  </nav>
+
+  <div class="prose">
+    <p class="compte">Institutions · Économie</p>
+    <h1>Trésor public</h1>
+    <p class="chapo">Le Trésor public de Microcontrôland encaisse l&#x27;impôt et paie ce que le palais décide de donner. Il compte en unités de revenu : le journal les convertit en octets au cours du jour.</p>
+    <p class="bq-slogan">L&#x27;impôt, chaque heure.<br>La générosité, à midi, si le palais s&#x27;en souvient.</p><p class="compte">Situation au soir du 30 décembre 2026, édition n° 83.</p><div class="bq-tuiles"><div class="bq-tuile"><b>11 %</b><span>taux de l&#x27;impôt ce soir</span></div><div class="bq-tuile"><b>509</b><span>dans les caisses (u.)</span></div><div class="bq-tuile"><b>160</b><span>impôt encaissé aujourd&#x27;hui (u.)</span></div><div class="bq-tuile"><b>0</b><span>reversé aujourd&#x27;hui (u.)</span></div></div><p>Aucune subvention en cours.</p><section class="bq-carte" id="caisses"><h2>Les caisses de l&#x27;État</h2><p>Ce qu&#x27;il reste dans les caisses chaque soir, en unités de revenu.</p><svg viewBox="0 0 520 200" role="img"><line class="ax" x1="46" y1="170.0" x2="510" y2="170.0"/><text x="0" y="174.0" class="mu">0</text><line class="ax" x1="46" y1="91.0" x2="510" y2="91.0"/><text x="0" y="95.0" class="mu">500</text><line class="ax" x1="46" y1="12.0" x2="510" y2="12.0"/><text x="0" y="16.0" class="mu">1 000</text><polyline class="bq-ligne" points="46.0,170.0 200.7,145.8 355.3,118.6 510.0,89.6"/><circle class="bq-point" cx="510.0" cy="89.6" r="3.5"/><text x="46.0" y="190" text-anchor="start" class="mu">27/12</text><text x="355.3" y="190" text-anchor="middle" class="mu">29/12</text><text x="510.0" y="190" text-anchor="end" class="mu">30/12</text></svg></section><section class="bq-carte" id="flux"><h2>Ce qui entre, ce qui sort</h2><p>Chaque jour, de minuit à 20 h : au-dessus, ce que l&#x27;État encaisse ; en dessous, ce qu&#x27;il reverse.</p><svg viewBox="0 0 520 230" role="img"><line class="ax" x1="46" y1="14" x2="510" y2="14"/><text x="0" y="18" class="mu">200</text><line class="ax" x1="46" y1="206" x2="510" y2="206"/><text x="0" y="210" class="mu">−200</text><rect class="k0" x="179.4" y="73.5" width="81.2" height="36.5"><title>28/12 : 76,1</title></rect><rect class="k0" x="295.4" y="32.6" width="81.2" height="77.4"><title>29/12 : 161,2</title></rect><rect class="k0" x="411.4" y="33.4" width="81.2" height="76.6"><title>30/12 : 159,6</title></rect><line class="zero" x1="46" y1="110" x2="510" y2="110"/><text x="0" y="114" class="mu">0</text><text x="46.0" y="228" text-anchor="start" class="mu">27/12</text><text x="336.0" y="228" text-anchor="middle" class="mu">29/12</text><text x="510.0" y="228" text-anchor="end" class="mu">30/12</text></svg><p class="bq-leg"><span><i class="k0"></i>impôt</span><span><i class="k1"></i>blocus</span><span><i class="k2"></i>subventions</span></p><p>Rien reversé depuis la naissance du Trésor. Les caisses se remplissent ; les régions attendent.</p></section><section class="bq-carte" id="taux"><h2>Le taux de l&#x27;impôt</h2><p>Taux fixé chaque jour à midi, en %.</p><svg viewBox="0 0 520 200" role="img"><line class="ax" x1="46" y1="170.0" x2="510" y2="170.0"/><text x="0" y="174.0" class="mu">0</text><line class="ax" x1="46" y1="91.0" x2="510" y2="91.0"/><text x="0" y="95.0" class="mu">12,5</text><line class="ax" x1="46" y1="12.0" x2="510" y2="12.0"/><text x="0" y="16.0" class="mu">25</text><polyline class="bq-ligne" points="46.0,75.2 200.7,75.2 355.3,100.5 510.0,100.5"/><circle class="bq-point" cx="510.0" cy="100.5" r="3.5"/><text x="46.0" y="190" text-anchor="start" class="mu">27/12</text><text x="355.3" y="190" text-anchor="middle" class="mu">29/12</text><text x="510.0" y="190" text-anchor="end" class="mu">30/12</text></svg></section><section class="bq-carte" id="communiques"><h2>Les décisions du palais</h2><ul class="bq-com"><li>Impôt : le taux redescend à 11 %<br><small>29 décembre 2026</small></li></ul></section><section class="bq-carte" id="regles"><h2>Comment ça marche</h2><ul><li>Chaque heure, l&#x27;État prend une part du revenu de chaque région. Le taux est fixé chaque jour à midi : environ 5 % pour un président juste, jusqu&#x27;à 20 % pour un président injuste, 5 points de plus quand les caisses sont vides, toujours entre 5 et 25 %.</li><li>Sans président, pas d&#x27;impôt : les caisses sont gelées jusqu&#x27;au prochain.</li><li>Chaque jour à midi, le palais peut reverser une part des caisses à une région : d&#x27;abord la plus ancienne en grève, sinon la plus pauvre si elle est bien sous la moyenne. Plus le président est juste, plus il donne.</li><li>Une région sous blocus ne touche que 70 % de sa part : le reste entre dans les caisses.</li></ul><p class="bq-q"><b>Question au lecteur :</b> Un impôt bas fait-il un président juste, ou seulement un président qui n&#x27;a besoin de rien ?</p></section><p>Vérifier : <a href="https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-30.json">le fichier brut</a> du soir et <a href="economie.json">economie.json</a> (tous les soirs).</p>
+    <p><small>Chiffres lus dans le fichier brut de chaque soir. Les sommes « du jour » vont de minuit à l&#x27;édition de 20 h, comme dans le journal. Aucun chiffre n&#x27;est retouché.</small></p>
+    <p><small>Page mise à jour automatiquement après l&#x27;édition n° 83 du 30 décembre 2026.</small></p>
+  </div>
+
+  <footer class="site">
+    <span><a href="./">Lire la dernière édition</a></span>
+    <span><a href="en/tresor.html">English</a></span>
+    <span><a href="mentions.html">Mentions légales</a></span>
+  </footer>
+</div>
+
+<script src="reglages.js"></script>
+<script src="commun.js"></script>
+<script src="lang.js"></script>
+</body>
+</html>

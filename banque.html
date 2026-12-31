@@ -16,7 +16,7 @@
 <link rel="alternate" hreflang="x-default" href="https://www.microcontroland.org/banque.html">
 <link rel="alternate" type="application/rss+xml" title="La Puce Libre" href="feed.xml">
 <link rel="alternate" type="application/rss+xml" title="La Puce Libre (English)" hreflang="en" href="feed-en.xml">
-<link rel="alternate" type="application/json" href="banque.json">
+<link rel="alternate" type="application/json" href="economie.json">
 <link rel="stylesheet" href="style.css">
 <script src="mesure.js" defer></script>
 <style>
@@ -32,15 +32,19 @@
 .bq-tuile span{font:12.5px var(--f-data);color:var(--muted)}
 .bq-carte svg{width:100%;height:auto;display:block;margin:8px 0;font-family:var(--f-data)}
 .bq-carte text{fill:var(--ink);font-size:13px}.bq-carte text.mu{fill:var(--muted)}
-.bq-carte line.ax{stroke:var(--rule)}
+.bq-carte line.ax{stroke:var(--rule)}.bq-carte line.zero{stroke:var(--ink);stroke-width:1}
 .bq-ligne{stroke:var(--warn);fill:none;stroke-width:2.2}.bq-point{fill:var(--warn)}
-.bq-barre{fill:var(--warn)}.bq-indep{fill:var(--neutral);opacity:.45}.bq-ordres{fill:var(--down)}
+.bq-barre,.k0{fill:var(--warn);background:var(--warn)}.bq-indep{fill:var(--neutral);opacity:.45}.bq-ordres{fill:var(--down)}
+.k1{fill:var(--mask);background:var(--mask)}.k2{fill:var(--neutral);background:var(--neutral)}.k3{fill:var(--down);background:var(--down)}.k4{fill:var(--up);background:var(--up)}
 .bq-leg{display:flex;flex-wrap:wrap;gap:6px 16px;font:12.5px var(--f-data);color:var(--muted);margin:4px 0}
 .bq-leg i{display:inline-block;width:11px;height:11px;margin-right:5px;vertical-align:-1px}
 .bq-com{list-style:none;padding:0;margin:0}
 .bq-com li{border-bottom:1px dotted var(--rule);padding:6px 0}
 .bq-com small{color:var(--muted);font-family:var(--f-data)}
 .bq-q{font-style:italic}
+.bq-table{border-collapse:collapse;width:100%;font:13px var(--f-data)}
+.bq-table td,.bq-table th{border-bottom:1px dotted var(--rule);padding:5px 6px;text-align:left}
+.bq-table td.n,.bq-table th.n{text-align:right}
 </style>
 </head>
 <body>
@@ -69,7 +73,7 @@
     <h1>Banque centrale</h1>
     <p class="chapo">La Banque centrale de Microcontrôland gère l&#x27;octet national. Son gouverneur est un citoyen tiré au sort. Il n&#x27;a aucun pouvoir, et il le dit. Tout dépend de l&#x27;humeur du palais.</p>
     <p class="bq-slogan">Elle imprime quand on le lui demande.<br>Elle refuse quand on ne lui demande rien.</p><p>⏳ La Banque centrale n&#x27;existe pas encore. En attente d&#x27;évolution de la civilisation.</p>
-    <p><small>Chiffres lus dans le fichier brut de chaque soir (etat.banque, etat.jour.imprime et communiqués « B »). Aucun chiffre n&#x27;est retouché.</small></p>
+    <p><small>Chiffres lus dans le fichier brut de chaque soir. Les sommes « du jour » vont de minuit à l&#x27;édition de 20 h, comme dans le journal. Aucun chiffre n&#x27;est retouché.</small></p>
     <p><small>Page mise à jour automatiquement après l&#x27;édition n° 83 du 30 décembre 2026.</small></p>
   </div>
 

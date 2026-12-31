@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Public Treasury — Microcontrôland</title>
+<meta name="description" content="The Public Treasury of Microcontrôland: tax rate, State coffers, income and spending, computed every evening from the published raw data.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Puce Libre — Microcontrôland">
+<meta property="og:title" content="Public Treasury — Microcontrôland">
+<meta property="og:description" content="The Public Treasury of Microcontrôland: tax rate, State coffers, income and spending, computed every evening from the published raw data.">
+<link rel="alternate" hreflang="fr" href="https://www.microcontroland.org/tresor.html">
+<link rel="alternate" hreflang="en" href="https://www.microcontroland.org/en/tresor.html">
+<link rel="alternate" hreflang="x-default" href="https://www.microcontroland.org/tresor.html">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre" href="../feed-en.xml">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre (français)" hreflang="fr" href="../feed.xml">
+<link rel="alternate" type="application/json" href="../economie.json">
+<link rel="stylesheet" href="../style.css">
+<script src="../mesure.js" defer></script>
+<style>
+.bq-slogan{font:600 13px var(--f-data);color:var(--muted);margin:4px 0 14px}
+.bq-carte{border:1px solid var(--rule);background:var(--sheet);padding:12px 14px;margin:0 0 18px}
+.bq-carte h2{margin-top:0}
+.bq-mode{border-left:4px solid var(--neutral);padding:6px 0 6px 12px;margin:10px 0}
+.bq-mode.ordres{border-left-color:var(--down)}
+.bq-mode b{font-size:1.15em}
+.bq-tuiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0 18px}
+.bq-tuile{border:1px solid var(--rule);background:var(--sheet);padding:10px 12px}
+.bq-tuile b{display:block;font:700 26px var(--f-data);line-height:1.1}
+.bq-tuile span{font:12.5px var(--f-data);color:var(--muted)}
+.bq-carte svg{width:100%;height:auto;display:block;margin:8px 0;font-family:var(--f-data)}
+.bq-carte text{fill:var(--ink);font-size:13px}.bq-carte text.mu{fill:var(--muted)}
+.bq-carte line.ax{stroke:var(--rule)}.bq-carte line.zero{stroke:var(--ink);stroke-width:1}
+.bq-ligne{stroke:var(--warn);fill:none;stroke-width:2.2}.bq-point{fill:var(--warn)}
+.bq-barre,.k0{fill:var(--warn);background:var(--warn)}.bq-indep{fill:var(--neutral);opacity:.45}.bq-ordres{fill:var(--down)}
+.k1{fill:var(--mask);background:var(--mask)}.k2{fill:var(--neutral);background:var(--neutral)}.k3{fill:var(--down);background:var(--down)}.k4{fill:var(--up);background:var(--up)}
+.bq-leg{display:flex;flex-wrap:wrap;gap:6px 16px;font:12.5px var(--f-data);color:var(--muted);margin:4px 0}
+.bq-leg i{display:inline-block;width:11px;height:11px;margin-right:5px;vertical-align:-1px}
+.bq-com{list-style:none;padding:0;margin:0}
+.bq-com li{border-bottom:1px dotted var(--rule);padding:6px 0}
+.bq-com small{color:var(--muted);font-family:var(--f-data)}
+.bq-q{font-style:italic}
+.bq-table{border-collapse:collapse;width:100%;font:13px var(--f-data)}
+.bq-table td,.bq-table th{border-bottom:1px dotted var(--rule);padding:5px 6px;text-align:left}
+.bq-table td.n,.bq-table th.n{text-align:right}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div class="top"><span>Unofficial daily of the Republic</span><span>Public Treasury</span></div>
+    <div class="title"><a href="./">La Puce <span>Libre</span></a></div>
+    <p class="tag">The only newspaper in Microcontrôland, written every evening by the gateway</p>
+  </header>
+  <nav class="main" aria-label="Navigation">
+    <a href="./">The paper</a>
+    <a href="archives.html">Archive</a>
+    <a href="histoire.html">History</a>
+    <a href="langue.html">The language</a>
+    <a href="citoyen.html">My citizen</a>
+    <a href="ambassade.html">The embassy</a>
+    <a href="tourisme.html">Tourism</a>
+    <a href="temple.html">The Temple</a>
+    <a href="recherche.html">Research</a>
+    <a href="projet.html">The project</a>
+    <a href="../feed-en.xml">RSS feed</a>
+  </nav>
+
+  <div class="prose">
+    <p class="compte">Institutions · Economy</p>
+    <h1>Public Treasury</h1>
+    <p class="chapo">The Public Treasury of Microcontrôland collects tax and pays out whatever the palace decides to give. It counts in income units; the paper converts them into bytes at the day&#x27;s rate.</p>
+    <p class="bq-slogan">Tax, every hour.<br>Generosity, at noon, if the palace remembers.</p><p class="compte">As of the evening of 30 December 2026, issue no. 83.</p><div class="bq-tuiles"><div class="bq-tuile"><b>11%</b><span>tax rate tonight</span></div><div class="bq-tuile"><b>509</b><span>in the coffers (u.)</span></div><div class="bq-tuile"><b>160</b><span>tax collected today (u.)</span></div><div class="bq-tuile"><b>0</b><span>paid out today (u.)</span></div></div><p>No subsidy at present.</p><section class="bq-carte" id="caisses"><h2>The State coffers</h2><p>What is left in the coffers each evening, in income units.</p><svg viewBox="0 0 520 200" role="img"><line class="ax" x1="46" y1="170.0" x2="510" y2="170.0"/><text x="0" y="174.0" class="mu">0</text><line class="ax" x1="46" y1="91.0" x2="510" y2="91.0"/><text x="0" y="95.0" class="mu">500</text><line class="ax" x1="46" y1="12.0" x2="510" y2="12.0"/><text x="0" y="16.0" class="mu">1,000</text><polyline class="bq-ligne" points="46.0,170.0 200.7,145.8 355.3,118.6 510.0,89.6"/><circle class="bq-point" cx="510.0" cy="89.6" r="3.5"/><text x="46.0" y="190" text-anchor="start" class="mu">27 Dec</text><text x="355.3" y="190" text-anchor="middle" class="mu">29 Dec</text><text x="510.0" y="190" text-anchor="end" class="mu">30 Dec</text></svg></section><section class="bq-carte" id="flux"><h2>What comes in, what goes out</h2><p>Each day, midnight to 8 pm: above the line, what the State collects; below it, what it pays out.</p><svg viewBox="0 0 520 230" role="img"><line class="ax" x1="46" y1="14" x2="510" y2="14"/><text x="0" y="18" class="mu">200</text><line class="ax" x1="46" y1="206" x2="510" y2="206"/><text x="0" y="210" class="mu">−200</text><rect class="k0" x="179.4" y="73.5" width="81.2" height="36.5"><title>28 Dec : 76.1</title></rect><rect class="k0" x="295.4" y="32.6" width="81.2" height="77.4"><title>29 Dec : 161.2</title></rect><rect class="k0" x="411.4" y="33.4" width="81.2" height="76.6"><title>30 Dec : 159.6</title></rect><line class="zero" x1="46" y1="110" x2="510" y2="110"/><text x="0" y="114" class="mu">0</text><text x="46.0" y="228" text-anchor="start" class="mu">27 Dec</text><text x="336.0" y="228" text-anchor="middle" class="mu">29 Dec</text><text x="510.0" y="228" text-anchor="end" class="mu">30 Dec</text></svg><p class="bq-leg"><span><i class="k0"></i>tax</span><span><i class="k1"></i>blockade</span><span><i class="k2"></i>subsidies</span></p><p>Nothing paid out since the Treasury was born. The coffers fill up; the regions wait.</p></section><section class="bq-carte" id="taux"><h2>The tax rate</h2><p>Rate set every day at noon, in %.</p><svg viewBox="0 0 520 200" role="img"><line class="ax" x1="46" y1="170.0" x2="510" y2="170.0"/><text x="0" y="174.0" class="mu">0</text><line class="ax" x1="46" y1="91.0" x2="510" y2="91.0"/><text x="0" y="95.0" class="mu">12.5</text><line class="ax" x1="46" y1="12.0" x2="510" y2="12.0"/><text x="0" y="16.0" class="mu">25</text><polyline class="bq-ligne" points="46.0,75.2 200.7,75.2 355.3,100.5 510.0,100.5"/><circle class="bq-point" cx="510.0" cy="100.5" r="3.5"/><text x="46.0" y="190" text-anchor="start" class="mu">27 Dec</text><text x="355.3" y="190" text-anchor="middle" class="mu">29 Dec</text><text x="510.0" y="190" text-anchor="end" class="mu">30 Dec</text></svg></section><section class="bq-carte" id="communiques"><h2>The palace&#x27;s decisions</h2><ul class="bq-com"><li>Tax falls to 11%<br><small>29 December 2026</small></li></ul></section><section class="bq-carte" id="regles"><h2>How it works</h2><ul><li>Every hour, the State takes a share of each region&#x27;s income. The rate is set every day at noon: about 5% under a fair president, up to 20% under an unfair one, 5 points more when the coffers are empty, always between 5 and 25%.</li><li>With no president there is no tax: the coffers are frozen until the next one.</li><li>Every day at noon, the palace may hand part of the coffers to one region: first the one longest on strike, otherwise the poorest if it is well below average. The fairer the president, the more it gives.</li><li>A region under blockade receives only 70% of its share: the rest goes into the coffers.</li></ul><p class="bq-q"><b>Question for the reader:</b> Does low tax make a president fair, or merely one who needs nothing?</p></section><p>Check: tonight's <a href="https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-30.json">raw file</a> and <a href="../economie.json">economie.json</a> (every evening).</p>
+    <p><small>Figures read from each evening&#x27;s raw file. Daily amounts run from midnight to the 8 pm issue, as in the paper. No figure is altered.</small></p>
+    <p><small>Page updated automatically after issue no. 83 of 30 December 2026.</small></p>
+  </div>
+
+  <footer class="site">
+    <span><a href="./">Read the latest issue</a></span>
+    <span><a href="../tresor.html">Français</a></span>
+    <span><a href="mentions.html">Legal notice</a></span>
+  </footer>
+</div>
+<script>window.MCL_BASE = "../";</script>
+<script src="../reglages.js"></script>
+<script src="../commun.js"></script>
+<script src="../lang.js"></script>
+</body>
+</html>
