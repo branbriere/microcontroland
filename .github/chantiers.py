@@ -173,12 +173,26 @@ def discours(langue):
     return pris
 
 
-def construire(reg_json, latest, langue, eds):
-    """Calcule l'état réel de chaque édifice ce soir (un « fermé » dont l'âge est atteint passe en service)."""
+def construire(reg_json, latest, langue, eds, ouvertures=None):
+    """Calcule l'état réel de chaque édifice ce soir (un « fermé » dont l'âge est atteint passe en service).
+    Une institution munie de « naissance » (clé de ouvertures.json, écrit par .github/economie.py) passe en service
+    le soir où le pays l'ouvre vraiment, jamais avant (audit des déblocages ; ajout du 31/12/2026)."""
     etapes = (latest.get("ages") or {}).get("etapes") or []
+    ouvertures = ouvertures or {}
     sortie = []
     for it in reg_json.get("institutions", []):
         it = dict(it)
+        if it.get("naissance") and it["etat"] != "service":
+            d = ouvertures.get(it["naissance"])
+            if d:
+                it["etat"], it["ouvre"] = "service", edition_du(eds, d) or {"date": d}
+                it.pop("maj", None)
+                if it.get("service"):
+                    it["fr"], it["en"] = it["service"]["fr"], it["service"]["en"]
+                    if it["service"].get("verifier"):
+                        it["verifier"] = it["service"]["verifier"]
+            sortie.append(it)
+            continue
         if it["etat"] == "ferme":
             k = it.get("age", 0)
             if len(etapes) > k and etapes[k].get("ouvert"):
@@ -335,7 +349,8 @@ def main():
     latest = lire(racine / "data" / "latest.json", {})
     langue = lire(racine / "data" / "langue.json", {})
     eds = editions(racine)
-    items = construire(registre, latest, langue, eds)
+    ouv = lire(racine / "ouvertures.json", {}) if (racine / "ouvertures.json").exists() else {}
+    items = construire(registre, latest, langue, eds, ouv)
     (racine / "chantiers.html").write_text(page(items, latest, langue, "fr"), encoding="utf-8")
     (racine / "en").mkdir(exist_ok=True)
     (racine / "en" / "chantiers.html").write_text(page(items, latest, langue, "en"), encoding="utf-8")
