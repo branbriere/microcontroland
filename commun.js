@@ -54,6 +54,7 @@
     instG: [
       ['Diplomacy', [['ambassade.html', 'The Embassy', 'Denials, letters, visa'], ['guichet.html', 'The Ambassador\'s counter', 'Put your question'], ['douane.html', 'Digital customs', 'Today\'s visa refusals']]],
       ['Knowledge and culture', [['tourisme.html', 'Tourist Office', 'Sights, words, leaflet'], ['vu-d-ailleurs.html', 'Seen from abroad', 'What the world says about us'], ['bibliotheque.html', 'National Library', 'The country\'s books'], ['institut.html', 'Polling Institute', 'The country in charts'], ['temple.html', 'The Temple', 'Opens with religion'], ['recherche.html', 'Research Centre', 'Extraterritorial, for researchers']]],
+      ['Economy', [['tresor.html', 'Public Treasury', 'Taxes, coffers, subsidies', 'tresor'], ['banque.html', 'Central Bank', 'The byte, printed or refused', 'banque'], ['agence.html', 'Job Agency', 'Workers crossing the bridges', 'agence']]],
       ['National treasures', [['relique.html', 'Hall of the Relic', 'The national game'], ['oeil.html', 'The quantum generator', 'The Eye, a national treasure'], ['hyperintelligence.html', 'Kouha-Waïna', 'The Hyperintelligence, a gift from the Creator'], [null, 'The Creator\'s Book', 'Soon at the museum, level −6']]],
     ],
     all: 'All institutions', allS: 'the Republic Under Construction', cta: 'Ask the Ambassador a question', ctaS: 'Answers in diplomatic cant, based on tonight\'s paper', also: 'Also', rss: 'RSS feed', soon: 'coming',
@@ -64,6 +65,7 @@
     instG: [
       ['Diplomatie', [['ambassade.html', 'L\'Ambassade', 'Démentis, courrier, visa'], ['guichet.html', 'Le guichet de l\'Ambassadeur', 'Posez votre question'], ['douane.html', 'La douane numérique', 'Les refus de visa du jour']]],
       ['Savoir et culture', [['tourisme.html', 'Office du tourisme', 'Sites, mots utiles, dépliant'], ['vu-d-ailleurs.html', 'Vu d\'ailleurs', 'Ce que le monde dit de nous'], ['bibliotheque.html', 'Bibliothèque nationale', 'Les livres du pays'], ['institut.html', 'Institut de sondage', 'Le pays en graphiques'], ['temple.html', 'Le Temple', 'Ouvre avec la religion'], ['recherche.html', 'Centre de recherche', 'Extraterritorial, pour les chercheurs']]],
+      ['Économie', [['tresor.html', 'Trésor public', 'Impôts, caisses, subventions', 'tresor'], ['banque.html', 'Banque centrale', 'L\'octet, imprimé ou refusé', 'banque'], ['agence.html', 'Agence pour l\'emploi', 'Les travailleurs qui passent les ponts', 'agence']]],
       ['Trésors nationaux', [['relique.html', 'La Salle de la Relique', 'Le jeu national'], ['oeil.html', 'Le générateur quantique', 'L\'Œil, trésor national'], ['hyperintelligence.html', 'Kouha-Waïna', 'L\'Hyperintelligence, cadeau du Créateur'], [null, 'Le Livre du Créateur', 'Bientôt au musée, niveau −6']]],
     ],
     all: 'Toutes les institutions', allS: 'la République en chantier', cta: 'Poser une question à l\'Ambassadeur', ctaS: 'Réponse en langue de bois, d\'après le journal du soir', also: 'Et aussi', rss: 'Flux RSS', soon: 'à venir',
@@ -76,7 +78,16 @@
   const groupe = (titre, items) => `<div class="mgrp"><h3>${esc(titre)}</h3>${items.map(lien).join('')}</div>`;
   const ext = (h, t) => `<a href="${h}" class="ext" rel="noopener">${esc(t)}<span aria-hidden="true"> ↗</span></a>`;
   const ouvert = (k) => M.instG.some(([, it]) => it.some(([h]) => h === k)) ? 'inst' : M.paysL.some(([h]) => h === k) ? 'pays' : '';
+  // Institutions qui naissent dans le pays (0.12 « l'État ») : un lien muni d'une clé (4e case) n'apparaît que si
+  // ouvertures.json, écrit chaque soir par .github/economie.py, donne une date d'ouverture pour cette clé (audit des déblocages).
+  // Le dernier état connu est gardé dans le navigateur pour éviter un menu qui saute ; le fichier fait foi.
+  const OUV_CLE = 'mcl-ouvertures';
+  let OUV = {};
+  try { OUV = JSON.parse(localStorage.getItem(OUV_CLE) || '{}') || {}; } catch (err) { OUV = {}; }
+  const INST_TOUT = M.instG;
+  const filtrer = () => { M.instG = INST_TOUT.map(([g, it]) => [g, it.filter((x) => !x[3] || OUV[x[3]])]).filter(([, it]) => it.length); };
   const nav = document.querySelector('nav.main');
+  function construireMenu() {
   if (nav) {
     const ici = ouvert(PAGE);
     nav.classList.add('m2');
@@ -107,11 +118,16 @@
       const o = b.getAttribute('aria-expanded') !== 'true';
       fermer(b); b.setAttribute('aria-expanded', String(o)); p.hidden = !o;
     }));
-    document.addEventListener('click', (ev) => { if (!nav.contains(ev.target)) fermer(); });
-    document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') fermer(); });
+    window.MCL_FERMER_MENU = fermer;
+    if (!window.MCL_MENU_ECOUTE) {
+      window.MCL_MENU_ECOUTE = true;
+      document.addEventListener('click', (ev) => { if (!nav.contains(ev.target)) window.MCL_FERMER_MENU(); });
+      document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape') window.MCL_FERMER_MENU(); });
+    }
   }
 
   // Fil d'Ariane sur les pages d'institution : « Institutions › Douane » ; le premier mot ouvre le menu.
+  document.querySelectorAll('p.ariane').forEach((x) => x.remove());
   if (nav && ouvert(PAGE) === 'inst') {
     const it = M.instG.flatMap(([, l]) => l).find(([h]) => h === PAGE);
     const f = document.createElement('p');
@@ -127,9 +143,10 @@
 
   // Plan du site en pied de page (tout ce qui n'est pas dans la barre).
   const pied = document.querySelector('footer.site');
+  document.querySelectorAll('nav.plan[data-mcl]').forEach((x) => x.remove());
   if (pied && !document.querySelector('nav.plan')) {
     const plan = document.createElement('nav');
-    plan.className = 'plan'; plan.setAttribute('aria-label', M.plan);
+    plan.className = 'plan'; plan.setAttribute('aria-label', M.plan); plan.dataset.mcl = '1';
     const cols = [
       [M.pays, [['./', M.journal]].concat(M.paysL)],
       [M.inst, M.instG.flatMap(([, it]) => it).filter(([h]) => h).concat([['musee.html', M.musee]])],
@@ -137,6 +154,7 @@
     ];
     plan.innerHTML = cols.map(([t, l]) => `<div><h3>${esc(t)}</h3>${l.map(([h, x]) => `<a href="${h}">${esc(x)}</a>`).join('')}${t === M.also ? ext(DATA_SITE, M.data) + ext(X_URL, M.x) : ''}</div>`).join('');
     pied.before(plan);
+  }
   }
 
   // Anciens liens de l'Ambassade : #douane et #guichet mènent aux nouvelles pages.
@@ -146,6 +164,7 @@
   }
 
   // Page anglaise posée à la racine (decouvrir.html) : les liens du menu visent les pages de en/.
+  function retoucherMenu(tous) {
   if (EN && !/\/en\//.test(location.pathname)) document.querySelectorAll('nav.main a, nav.plan a').forEach((a) => {
     const h = a.getAttribute('href');
     if (!h || /^(https?:|#|mailto:)/.test(h)) return;
@@ -153,20 +172,32 @@
   });
 
   // Les liens gardent le mode (?essai ou ?demo) d'une page à l'autre.
-  if (MODE) document.querySelectorAll('a[href]').forEach((a) => {
+  if (MODE) document.querySelectorAll(tous ? 'a[href]' : 'nav.main a[href], nav.plan a[href]').forEach((a) => {
     const h = a.getAttribute('href');
     if (/^(\.\/|\.\.\/|[\w./-]+\.html)$/.test(h) && !/^https?:/.test(h)) a.setAttribute('href', h + '?' + MODE);
   });
+  }
   if (MODE) { const p = document.createElement('p'); p.className = 'stale'; p.setAttribute('role', 'status'); p.textContent = MODE === 'demo' ? L.demo : L.essai; const nav = document.querySelector('nav.main'); if (nav) nav.after(p); }
 
   // Dans le menu, les rubriques encore fermées sont marquées d'un sablier.
   const PAGE_AGE = { 'langue.html': 1, 'histoire.html': 2, 'citoyen.html': 3, 'tourisme.html': 4, 'recherche.html': 5 };
-  latest().then((e) => {
+  const marquer = () => latest().then((e) => {
     document.querySelectorAll('nav.main a, nav.plan a').forEach((a) => {
       const f = (a.getAttribute('href') || '').split('?')[0].replace(/^en\//, '');
       if (PAGE_AGE[f] > ageOf(e)) { a.classList.add('locked'); a.title = L.locked; }
       if (f === 'temple.html' && !(e && e.temple && e.temple.ouvert)) { a.classList.add('locked'); a.title = L.temple; }   // Temple : prévu (MAJ 3), un tiers de croyants
     });
+  }).catch(() => {});
+
+  filtrer(); construireMenu(); retoucherMenu(true); marquer();
+  // Le fichier des ouvertures : si une institution vient de naître (ou l'inverse), le menu est reconstruit.
+  fetch(BASE + 'ouvertures.json', { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).then((o) => {
+    if (!o || typeof o !== 'object') return;
+    const n = {}; Object.keys(o).forEach((k) => { if (o[k]) n[k] = true; });
+    if (JSON.stringify(n) === JSON.stringify(OUV)) return;
+    OUV = n;
+    try { localStorage.setItem(OUV_CLE, JSON.stringify(n)); } catch (err) { /* navigation privée */ }
+    filtrer(); construireMenu(); retoucherMenu(false); marquer();
   }).catch(() => {});
 
   window.MCL = { LANG, BASE, DATA, MODE, T, esc, get, latest, rn, fmtDate, frise, wait, ageOf, REGION, L };

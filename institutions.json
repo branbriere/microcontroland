@@ -203,6 +203,7 @@
   },
   {
    "id": "tresor",
+   "naissance": "tresor",
    "etat": "prevu",
    "maj": 2,
    "age": 2,
@@ -213,7 +214,8 @@
    "en": [
     "Treasury",
     "The president's taxes and subsidies."
-   ]
+   ],
+   "service": {"fr": ["Trésor public", "Chaque heure, l'impôt prend une part du revenu des régions ; le palais en reverse une partie en subventions. Plus le président est juste, plus le taux est bas. Page « Trésor public »."], "en": ["Public Treasury", "Every hour, tax takes a share of the regions' income; the palace hands part of it back as subsidies. The fairer the president, the lower the rate. See the Public Treasury page."], "verifier": "economie.json"}
   },
   {
    "id": "mairies",
@@ -231,20 +233,23 @@
   },
   {
    "id": "banque",
+   "naissance": "banque",
    "etat": "prevu",
    "maj": 2,
    "age": 3,
    "fr": [
     "Banque centrale et monnaie",
-    "L'octet devient monnaie ; un gouverneur, indépendant ou aux ordres, en crée ou en détruit. L'octet n'a aucune valeur réelle."
+    "L'octet devient monnaie ; un gouverneur, indépendant ou aux ordres, en imprime ou refuse d'en imprimer. L'octet n'a aucune valeur réelle."
    ],
    "en": [
     "Central bank and currency",
-    "The byte becomes money; a governor, independent or obedient, creates or destroys it. The byte has no real value."
-   ]
+    "The byte becomes money; a governor, independent or obedient, prints it or refuses to. The byte has no real value."
+   ],
+   "service": {"fr": ["Banque centrale et monnaie", "Les octets des six régions deviennent un octet national. Le gouverneur, un citoyen tiré au sort, n'a aucun pouvoir : si le palais réprime fort, la Banque imprime quand les caisses sont vides ; sinon, elle refuse. L'octet n'a aucune valeur réelle. Page « Banque centrale »."], "en": ["Central bank and currency", "The six regions' bytes become one national byte. The governor, a citizen chosen by lot, has no power: if the palace is highly repressive, the Bank prints when the coffers are empty; otherwise it refuses. The byte has no real value. See the Central Bank page."], "verifier": "economie.json"}
   },
   {
    "id": "emploi",
+   "naissance": "agence",
    "etat": "prevu",
    "maj": 2,
    "age": 3,
@@ -255,7 +260,8 @@
    "en": [
     "Employment agency",
     "Shares out work between the regions."
-   ]
+   ],
+   "service": {"fr": ["Agence pour l'emploi", "Les postes en trop d'une région vont aux sans-emploi des autres, deux travailleurs par heure au plus. Page « Agence pour l'emploi »."], "en": ["Employment agency", "Surplus jobs in one region go to the jobless of the others, two workers an hour at most. See the Job Agency page."], "verifier": "economie.json"}
   },
   {
    "id": "loterie",
