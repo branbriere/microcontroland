@@ -231,18 +231,17 @@
   },
   {
    "id": "banque",
-   "etat": "service",
-   "depuis": "2027-01-01",
+   "etat": "prevu",
+   "maj": 2,
    "age": 3,
    "fr": [
     "Banque centrale et monnaie",
-    "Les octets des six régions deviennent un octet national. Le gouverneur, un citoyen tiré au sort, n'a aucun pouvoir : si le palais réprime fort, la Banque imprime quand les caisses sont vides ; sinon, elle refuse. L'octet n'a aucune valeur réelle. Page « Banque centrale »."
+    "L'octet devient monnaie ; un gouverneur, indépendant ou aux ordres, en crée ou en détruit. L'octet n'a aucune valeur réelle."
    ],
    "en": [
     "Central bank and currency",
-    "The six regions' bytes become one national byte. The governor, a citizen chosen by lot, has no power: if the palace is highly repressive, the Bank prints when the coffers are empty; otherwise it refuses. The byte has no real value. See the Central Bank page."
-   ],
-   "verifier": "banque.json"
+    "The byte becomes money; a governor, independent or obedient, creates or destroys it. The byte has no real value."
+   ]
   },
   {
    "id": "emploi",
