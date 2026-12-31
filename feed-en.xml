@@ -6,6 +6,13 @@
   <description>Microcontrôland's daily paper, written every evening by the gateway.</description>
   <language>en</language>
   <item>
+    <title>Day 84 — General strike: 3 regions at a standstill</title>
+    <link>https://branbriere.github.io/microcontroland/en/#jour-84</link>
+    <description>At least three regions have stopped work at once. The country is minting far fewer bytes. The palace says it is minting enough.</description>
+    <pubDate>Thu, 31 Dec 2026 19:00:06 GMT</pubDate>
+    <guid isPermaLink="false">microcontroland-en-jour-84</guid>
+  </item>
+  <item>
     <title>Day 83 — Microcontrôland slides into fragile democracy</title>
     <link>https://branbriere.github.io/microcontroland/en/#jour-83</link>
     <description>Under President Wahaï, the country leaves “Autocracy”. The situation remains unstable. This is described as stable.</description>
@@ -102,13 +109,6 @@
     <description>Under President Naïkaïth, the country leaves “Oligarchy”. The situation remains unstable. This is described as stable.</description>
     <pubDate>Mon, 21 Dec 2026 19:00:05 GMT</pubDate>
     <guid isPermaLink="false">microcontroland-en-jour-74</guid>
-  </item>
-  <item>
-    <title>Day 73 — Naïkaïth elected on 70%. The morning poll had promised him 64</title>
-    <link>https://branbriere.github.io/microcontroland/en/#jour-73</link>
-    <description>The new president comes from the Dam region, which becomes the capital. The outgoing president, Sita, has been defeated, and has noticed. The street has thrown him out of the palace before. He has come back anyway. This is his stint No. 3 in power. The pollster says he was being cautious. The voters were not.</description>
-    <pubDate>Sun, 20 Dec 2026 19:00:05 GMT</pubDate>
-    <guid isPermaLink="false">microcontroland-en-jour-73</guid>
   </item>
 </channel>
 </rss>
