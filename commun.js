@@ -52,10 +52,10 @@
     journal: 'The paper', pays: 'The country', inst: 'Institutions', musee: 'The Museum', amb: 'The Embassy', tour: 'Tourism', proj: 'The project', data: 'The data', menu: 'Menu', close: 'Close',
     paysL: [['archives.html', 'Archive'], ['histoire.html', 'History'], ['langue.html', 'The language'], ['citoyen.html', 'My citizen'], ['contre-enquete.html', 'Counter-investigations'], ['organigramme.html', 'Who does what']],
     instG: [
-      ['Diplomacy', [['ambassade.html', 'The Embassy', 'Denials, letters, visa'], ['guichet.html', 'The Ambassador\'s counter', 'Put your question'], ['douane.html', 'Digital customs', 'Today\'s visa refusals']]],
-      ['Knowledge and culture', [['tourisme.html', 'Tourist Office', 'Sights, words, leaflet'], ['vu-d-ailleurs.html', 'Seen from abroad', 'What the world says about us'], ['bibliotheque.html', 'National Library', 'The country\'s books'], ['institut.html', 'Polling Institute', 'The country in charts'], ['temple.html', 'The Temple', 'Opens with religion'], ['recherche.html', 'Research Centre', 'Extraterritorial, for researchers']]],
-      ['Economy', [['tresor.html', 'Public Treasury', 'Taxes, coffers, subsidies', 'tresor'], ['banque.html', 'Central Bank', 'The byte, printed or refused', 'banque'], ['agence.html', 'Job Agency', 'Workers crossing the bridges', 'agence']]],
-      ['National treasures', [['relique.html', 'Hall of the Relic', 'The national game'], ['oeil.html', 'The quantum generator', 'The Eye, a national treasure'], ['hyperintelligence.html', 'Kouha-Waïna', 'The Hyperintelligence, a gift from the Creator'], [null, 'The Creator\'s Book', 'Soon at the museum, level −6']]],
+      ['Diplomacy', [['ambassade.html', 'The Embassy', 'Denials, letters, visa'], ['guichet.html', 'The Ambassador\'s counter', 'Put your question'], ['douane.html', 'Digital customs', 'Today\'s visa refusals']], 0],
+      ['Economy', [['tresor.html', 'Public Treasury', 'Taxes, coffers, subsidies', 'tresor'], ['banque.html', 'Central Bank', 'The byte, printed or refused', 'banque'], ['agence.html', 'Job Agency', 'Workers crossing the bridges', 'agence']], 0],
+      ['Knowledge and culture', [['tourisme.html', 'Tourist Office', 'Sights, words, leaflet'], ['vu-d-ailleurs.html', 'Seen from abroad', 'What the world says about us'], ['bibliotheque.html', 'National Library', 'The country\'s books'], ['institut.html', 'Polling Institute', 'The country in charts'], ['temple.html', 'The Temple', 'Opens with religion'], ['recherche.html', 'Research Centre', 'Extraterritorial, for researchers']], 1],
+      ['National treasures', [['relique.html', 'Hall of the Relic', 'The national game'], ['oeil.html', 'The quantum generator', 'The Eye, a national treasure'], ['hyperintelligence.html', 'Kouha-Waïna', 'The Hyperintelligence, a gift from the Creator'], [null, 'The Creator\'s Book', 'Soon at the museum, level −6']], 2],
     ],
     all: 'All institutions', allS: 'the Republic Under Construction', cta: 'Ask the Ambassador a question', ctaS: 'Answers in diplomatic cant, based on tonight\'s paper', also: 'Also', rss: 'RSS feed', soon: 'coming',
     plan: 'Site map', versions: 'The version log', mentions: 'Legal notice', regles: 'The rules of the world', x: 'The Embassy on X', decouvrir: 'The country in 5 minutes',
@@ -63,10 +63,10 @@
     journal: 'Le journal', pays: 'Le pays', inst: 'Institutions', musee: 'Le Musée', amb: 'L\'Ambassade', tour: 'Le tourisme', proj: 'Le projet', data: 'Les données', menu: 'Menu', close: 'Fermer',
     paysL: [['archives.html', 'Archives'], ['histoire.html', 'Histoire'], ['langue.html', 'La langue'], ['citoyen.html', 'Mon citoyen'], ['contre-enquete.html', 'Contre-enquêtes'], ['organigramme.html', 'Qui fait quoi']],
     instG: [
-      ['Diplomatie', [['ambassade.html', 'L\'Ambassade', 'Démentis, courrier, visa'], ['guichet.html', 'Le guichet de l\'Ambassadeur', 'Posez votre question'], ['douane.html', 'La douane numérique', 'Les refus de visa du jour']]],
-      ['Savoir et culture', [['tourisme.html', 'Office du tourisme', 'Sites, mots utiles, dépliant'], ['vu-d-ailleurs.html', 'Vu d\'ailleurs', 'Ce que le monde dit de nous'], ['bibliotheque.html', 'Bibliothèque nationale', 'Les livres du pays'], ['institut.html', 'Institut de sondage', 'Le pays en graphiques'], ['temple.html', 'Le Temple', 'Ouvre avec la religion'], ['recherche.html', 'Centre de recherche', 'Extraterritorial, pour les chercheurs']]],
-      ['Économie', [['tresor.html', 'Trésor public', 'Impôts, caisses, subventions', 'tresor'], ['banque.html', 'Banque centrale', 'L\'octet, imprimé ou refusé', 'banque'], ['agence.html', 'Agence pour l\'emploi', 'Les travailleurs qui passent les ponts', 'agence']]],
-      ['Trésors nationaux', [['relique.html', 'La Salle de la Relique', 'Le jeu national'], ['oeil.html', 'Le générateur quantique', 'L\'Œil, trésor national'], ['hyperintelligence.html', 'Kouha-Waïna', 'L\'Hyperintelligence, cadeau du Créateur'], [null, 'Le Livre du Créateur', 'Bientôt au musée, niveau −6']]],
+      ['Diplomatie', [['ambassade.html', 'L\'Ambassade', 'Démentis, courrier, visa'], ['guichet.html', 'Le guichet de l\'Ambassadeur', 'Posez votre question'], ['douane.html', 'La douane numérique', 'Les refus de visa du jour']], 0],
+      ['Économie', [['tresor.html', 'Trésor public', 'Impôts, caisses, subventions', 'tresor'], ['banque.html', 'Banque centrale', 'L\'octet, imprimé ou refusé', 'banque'], ['agence.html', 'Agence pour l\'emploi', 'Les travailleurs qui passent les ponts', 'agence']], 0],
+      ['Savoir et culture', [['tourisme.html', 'Office du tourisme', 'Sites, mots utiles, dépliant'], ['vu-d-ailleurs.html', 'Vu d\'ailleurs', 'Ce que le monde dit de nous'], ['bibliotheque.html', 'Bibliothèque nationale', 'Les livres du pays'], ['institut.html', 'Institut de sondage', 'Le pays en graphiques'], ['temple.html', 'Le Temple', 'Ouvre avec la religion'], ['recherche.html', 'Centre de recherche', 'Extraterritorial, pour les chercheurs']], 1],
+      ['Trésors nationaux', [['relique.html', 'La Salle de la Relique', 'Le jeu national'], ['oeil.html', 'Le générateur quantique', 'L\'Œil, trésor national'], ['hyperintelligence.html', 'Kouha-Waïna', 'L\'Hyperintelligence, cadeau du Créateur'], [null, 'Le Livre du Créateur', 'Bientôt au musée, niveau −6']], 2],
     ],
     all: 'Toutes les institutions', allS: 'la République en chantier', cta: 'Poser une question à l\'Ambassadeur', ctaS: 'Réponse en langue de bois, d\'après le journal du soir', also: 'Et aussi', rss: 'Flux RSS', soon: 'à venir',
     plan: 'Plan du site', versions: 'Le carnet des versions', mentions: 'Mentions légales', regles: 'Les règles du monde', x: 'L\'Ambassade sur X', decouvrir: 'Le pays en 5 minutes',
@@ -75,6 +75,8 @@
   const lien = ([h, t, s]) => h
     ? `<a href="${h}"${cur(h)}>${esc(t)}${s ? `<small>${esc(s)}</small>` : ''}</a>`
     : `<span class="soon">${esc(t)} <em>${esc(M.soon)}</em>${s ? `<small>${esc(s)}</small>` : ''}</span>`;
+  // Ordinateur : trois colonnes ; la 3e case d'un groupe dit sa colonne (Diplomatie et Économie l'une sous l'autre, 31/12/2026).
+  const colonnes = () => [0, 1, 2].map((c) => `<div class="mcol" style="display:flex;flex-direction:column;gap:14px;min-width:0">${M.instG.filter((x) => (x[2] ?? 0) === c).map(([g, it]) => groupe(g, it)).join('')}</div>`).join('');
   const groupe = (titre, items) => `<div class="mgrp"><h3>${esc(titre)}</h3>${items.map(lien).join('')}</div>`;
   const ext = (h, t) => `<a href="${h}" class="ext" rel="noopener">${esc(t)}<span aria-hidden="true"> ↗</span></a>`;
   const ouvert = (k) => M.instG.some(([, it]) => it.some(([h]) => h === k)) ? 'inst' : M.paysL.some(([h]) => h === k) ? 'pays' : '';
@@ -85,7 +87,7 @@
   let OUV = {};
   try { OUV = JSON.parse(localStorage.getItem(OUV_CLE) || '{}') || {}; } catch (err) { OUV = {}; }
   const INST_TOUT = M.instG;
-  const filtrer = () => { M.instG = INST_TOUT.map(([g, it]) => [g, it.filter((x) => !x[3] || OUV[x[3]])]).filter(([, it]) => it.length); };
+  const filtrer = () => { M.instG = INST_TOUT.map(([g, it, c]) => [g, it.filter((x) => !x[3] || OUV[x[3]]), c]).filter(([, it]) => it.length); };
   const nav = document.querySelector('nav.main');
   function construireMenu() {
   if (nav) {
@@ -96,7 +98,7 @@
       `<span class="mdd m-big"><button type="button" aria-expanded="false" aria-controls="mp-pays"${ici === 'pays' ? ' class="here"' : ''}>${esc(M.pays)}</button>` +
         `<div class="mpanel mpanel-pays" id="mp-pays" hidden>${groupe(M.pays, M.paysL)}</div></span>` +
       `<span class="mdd m-big"><button type="button" aria-expanded="false" aria-controls="mp-inst"${ici === 'inst' ? ' class="here"' : ''}>${esc(M.inst)}</button>` +
-        `<div class="mpanel" id="mp-inst" hidden><div class="mcols">${M.instG.map(([g, it]) => groupe(g, it)).join('')}</div>` +
+        `<div class="mpanel" id="mp-inst" hidden><div class="mcols">${colonnes()}</div>` +
         `<p class="mall"><a href="chantiers.html">${esc(M.all)}${EN ? ": " : " : "}${esc(M.allS)} →</a></p></div></span>` +
       `<a href="musee.html"${cur('musee.html')} class="m-big">${esc(M.musee)}</a>` +
       `<a href="ambassade.html"${cur('ambassade.html')} class="m-big">${esc(M.amb)}</a>` +
