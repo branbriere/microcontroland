@@ -1,81 +1,88 @@
 LA PUCE LIBRE — Microcontrôland
 
-Édition n° 83 · 2026-12-30 · ère 1, jour 84
+Édition n° 84 · 2026-12-31 · ère 1, jour 85
 [Édition relue par le palais. Les articles ont été jugés perfectibles, et perfectionnés ; les chiffres du pays, que personne n'a consultés, sont publiés tels quels.]
 
-## Binaï, journal clandestin, nº 17 (19e soir de censure)
+## Binaï, journal clandestin, nº 18 (20e soir de censure)
 « binaï ! kaïsou ! saïsa ! kinaï ! » (révolte ! colère ! liberté ! censure !)
-La version officielle, corrigée
-Ce soir, La Puce Libre officielle écrit : « Le bureau des statistiques confirme que tout va bien : ████ % de satisfaits. Les chiffres détaillés seront publiés dès qu'ils iront mieux. » Les vrais chiffres : satisfaction 65 %, colère 32 %, 25 rebelles et 32 citoyens censurés. Le panneau « État du pays », plus bas, donne la même satisfaction, la même colère et les mêmes rebelles : le palais ne le relit pas.
-Nous sommes 21 % de rebelles. Au-delà de 40 %, le président Wahaï tombe. Il manque 19 points.
+Les chiffres que le palais a noircis
+Ce soir, La Puce Libre officielle écrit : « Les sondeurs ont interrogé ████ citoyens : tous se disent satisfaits, et les autres n'ont pas été retenus. » Les vrais chiffres : satisfaction 68 %, colère 32 %, 30 rebelles et 35 citoyens censurés. Le panneau « État du pays », plus bas, donne la même satisfaction, la même colère et les mêmes rebelles : le palais ne le relit pas.
+Nous sommes 25 % de rebelles. Au-delà de 40 %, le président Wahaï tombe. Il manque 15 points.
 Au dernier scrutin (jour 83), 50 des 120 citoyens comptés n'ont pas voté pour le président Wahaï : 31 pour un autre candidat, 19 abstentions, 0 vote blanc.
 Le correspondant agréé par le palais, Touhaïkouk (Ville), est lui-même censuré, et rebelle. Il écrit ce qu'on lui laisse voir, c'est-à-dire pas grand-chose.
-Mines : 7 rebelles, 6 censurés, humeur « en colère » (région du palais)
-Champs : 3 rebelles, 5 censurés, humeur « en colère »
-Raffineries : 4 rebelles, 5 censurés, humeur « en colère »
+Mines : 7 rebelles, 5 censurés, humeur « en colère » (région du palais)
+Champs : 4 rebelles, 5 censurés, humeur « en colère »
+Raffineries : 5 rebelles, 7 censurés, humeur « satisfaite »
 Barrage : 3 rebelles, 5 censurés, humeur « en colère »
-Port : 3 rebelles, 6 censurés, humeur « en colère »
-Ville : 5 rebelles, 5 censurés, humeur « satisfaite »
-Si la censure tient, Binaï reparaîtra demain soir : ce sera le numéro 18. Le soir où elle sera levée, La Puce Libre publiera « Ce que nous ne pouvions pas écrire », et Binaï se taira.
-Rédigé par Houwaha (Mines), rebelle
+Port : 6 rebelles, 6 censurés, humeur « satisfaite »
+Ville : 5 rebelles, 7 censurés, humeur « satisfaite »
+Si la censure tient, Binaï reparaîtra demain soir : ce sera le numéro 19. Le soir où elle sera levée, La Puce Libre publiera « Ce que nous ne pouvions pas écrire », et Binaï se taira.
+Rédigé par Wakinouth (Mines), rebelle
 Binaï est écrit chaque soir de censure par le programme de la passerelle, au nom de rebelles du pays, avec les faits du pays et rien d'autre. Son nom vient de la langue de la première ère, où « binaï » veut dire « révolte ».
 
-Changement de régime
-Microcontrôland bascule en démocratie fragile
-Sous le président Wahaï, le pays quitte le régime « Autocratie ». La situation reste instable, ce que le palais appelle une stabilité dynamique.
-La région Raffineries a suivi le téléscripteur de près : le pétrole finit à −1,2 %. Les autres cours : l'électricité (−1,2 %), le cuivre (−0,9 %), le blé (+0,5 %).
-Le président Wahaï gouverne avec une sagesse que la rédaction a été invitée à souligner. Le pays vit sous le régime « Démocratie fragile », unanimement apprécié.
-Le bureau des statistiques confirme que tout va bien : ████ % de satisfaits. Les chiffres détaillés seront publiés dès qu'ils iront mieux.
-La langue commune compte 43 mots. Les régions continuent de se parler, et de se comprendre un peu mieux chaque jour. On ne peut pas en dire autant de tout le monde.
-Par Touhaïkouk (Ville), correspondant agréé par le palais
+Social
+Grève générale : 3 régions à l'arrêt
+Trois régions au moins ont cessé le travail en même temps. Le pays frappe beaucoup moins d'octets. Le palais assure qu'il en frappe bien assez.
+À la clôture, le blé a terminé à −2,4 %. La région Champs encaisse le choc, pendant que le cuivre (−2,3 %), l'électricité (+0,5 %), le pétrole (+0,2 %) complètent le tableau.
+Le palais dément toute rumeur. La rédaction ne sait pas lesquelles, mais elle les dément aussi.
+Les sondeurs ont interrogé ████ citoyens : tous se disent satisfaits, et les autres n'ont pas été retenus.
+Coup d'œil aux Champs, terre de blé : l'humeur y est « en colère » et l'on y compte 4 rebelles.
+Par Sataïwouk (Port), social et terrain
 
 ## Citation du jour
-« Ce n'est pas une crise, c'est un redémarrage lent. »
+« Toute baisse de tension est passagère. »
 
 ## Brèves
-Enquête · La Puce Libre ouvre une rubrique Enquête, confiée à Tiwak : Pour l'instant, personne n'a rien à cacher, ce qui est déjà suspect.
-Par Tiwak (Barrage), enquête
-Social · Grève dans la région Port : 9 citoyens sur 20 cessent le travail : Revenus sous les habitudes, colère au-dessus du seuil : les grévistes ne frappent plus rien et ne touchent rien, jusqu'à nouvel ordre. Chaque camp parle de principe ; aucun ne dit lequel.
-Par Sataïwouk (Port), social et terrain
-Censure · Censure généralisée dans tout le pays : Le palais embellit les nouvelles pour ceux qui grondent le plus fort.
-Par Touhaïkouk (Ville), correspondant agréé par le palais
-Que sont-ils devenus ? · Que devient Soubaïnath ? : Président déchu il y a 1 j 19 h, Soubaïnath est redevenu simple citoyen à la Ville. Humeur du jour : « satisfaite ».
+Enquête · La corruption devient possible. Le palais s'en dit choqué, par avance : Un président ou un ministre peut désormais détourner une part de l'impôt. S'il est découvert, le pays se sent volé pendant deux jours. Notre rubrique Enquête veille, et ne citera aucun nom sans preuve.
+Par Bawik (Port), enquête
+Ambassade · L'ambassadeur Sitanaï répond au monde : La lettre du mois est parue, écrite en microcontrôlandais avec sa pierre de Rosette. Elle répond aux trois questions les plus demandées.
 Par Kaïpouk (Champs), société
-Société · Aucune colère à signaler : Les préfets confirment que les régions sont calmes. Les régions n'ont pas été consultées.
+Gouvernement · Retour de Tiwak au gouvernement : Ancien ministre, Tiwak retrouve un fauteuil auprès du président Wahaï. Le fauteuil avait gardé sa forme.
 Par Touhaïkouk (Ville), correspondant agréé par le palais
-Le chiffre de l'Institut · 58 % ont voté pour le président : Selon le registre, 70 citoyens sur 120 ont voté pour le président Wahaï à son élection. Question au lecteur : un président élu par une partie du pays gouverne-t-il pour tout le pays ? Les graphiques : page de l'Institut.
+Sondage · Sita en tête du sondage, avec 67 % des intentions : Intentions de vote : Sita 67 %, Naïpa 13 %, Soubaïnath 13 %, Wahaï 7 % ; personne ne cite Saïnaïtaï ni Bakaï ; parmi les interrogés, 4 comptent s'abstenir et 1 voter blanc. 20 citoyens tirés au sort ont été interrogés à 17 h ; à cette taille, la marge d'erreur approche 25 points. À lire avec prudence, donc ; personne ne le fera.
+Par Touhaïkouk (Ville), correspondant agréé par le palais
+Vie du journal · Tiwak quitte la rédaction pour le gouvernement : Il tenait la rubrique Enquête. Les lecteurs jugeront de son impartialité passée. Bawik reprend la plume.
+Campagne · Les candidats sont connus : En lice : Wahaï (Mines), Sita (Champs), Naïpa (Mines), Soubaïnath (Ville), Saïnaïtaï (Port) et Bakaï (Ville). Le plus charismatique : Sita. Le plus ambitieux : Soubaïnath. Un seul croyant en lice : Bakaï.
+Par Touhaïkouk (Ville), correspondant agréé par le palais
+Le chiffre de l'Institut · 12 points d'écart entre les régions : Satisfaction ce soir : 76 % dans la région Port, 64 % dans la région Raffineries. Question au lecteur : un pays est-il uni quand ses régions ne vivent pas la même soirée ? Les graphiques : page de l'Institut.
 Par Kanaïka (Barrage), le chiffre de l'Institut
-Le mot du jour · « noukou » : « noukou » : non. 6 régions sur 6 le disent ainsi. Le palais en a vérifié l'orthographe ; personne n'a osé vérifier celle du palais.
+Le mot du jour · « sasa » : « sasa » : Mines. 6 régions sur 6 le disent ainsi. Le Centre de recherche conseille de l'apprendre avant d'écrire au pays.
 Par Tina (Barrage), le mot du jour
 
 ## Vos régions
-Mines · Ordre public : tout va bien, comme prévu : Humeur « en colère ». Le président les entend depuis sa fenêtre.
-Champs · Quelques citoyens en grande forme : Humeur « en colère ». Les préfets comptent et recomptent.
-Raffineries · Calme exemplaire, officiellement : Humeur « en colère ». On y parle plus fort que d'habitude. Légèrement.
+Mines · Quelques citoyens en grande forme : Humeur « en colère ». Le palais est à deux pas, et il a l'oreille fine.
+Champs · Calme exemplaire, officiellement : Humeur « en colère ». Les barricades sont encore en carton.
+Raffineries · Rien à signaler, et pour cause : Humeur « satisfaite ». Le préfet a demandé des renforts, puis un café.
 Par Kaïpouk (Champs), société
 
 ## Billet
-Gouvernement
-1 ministre pour 120 citoyens, soit un ministre pour 120 administrés. Les ministres jugent la proportion raisonnable ; les administrés n'ont pas été consultés. (Billet approuvé par le palais.)
+Billet suspendu
+Notre chroniqueur est en congé d'office. Il reviendra quand il aura retrouvé le sens de l'humour officiel. On ignore où il est rangé.
 Par Taïsa (Raffineries), billet d'humour
 
 ## Arts
 L'art primitif
-Dessin du citoyen n° 34 (Champs), règle B3 : ##### / ....# / ....# / ...## / ..###
-Rupture nette chez le citoyen n° 34 (Champs) : l'œuvre tourne le dos à celle d'hier.
-Les faits : 8 cases sur 25 ont changé en une nuit, au fil de ce que le cerveau a appris. L'artiste n'a pas été consulté, faute d'avis sur la question.
+Dessin du citoyen n° 97 (Port), règle B3 : ###.. / ####. / ####. / #.... / .....
+Une œuvre en mouvement chez le citoyen n° 97 (Port) ; le critique attend la suite.
+Les faits : 4 cases sur 25 ont changé depuis hier ; 12 sont pleines. Le dessin ne bouge que lorsque le cerveau apprend.
 Le critique d'art
 Tous les dessins : https://www.microcontroland.org/atelier.html
 
 ## La journée
-22 h · (hier) Bascule : Autocratie → Démocratie fragile sous le président Wahaï
-18 h · Clôture : cuivre −0,9 %, blé +0,5 %, pétrole −1,2 %, électricité −1,2 %
-19 h · Grève dans la région Port : 9 citoyens sur 20 cessent le travail
-19 h · Grève dans la région Ville : 8 citoyens sur 20 cessent le travail
-20 h · La Puce Libre ouvre une rubrique Enquête
+21 h · (hier) Grève dans la région Raffineries : 8 citoyens sur 20 cessent le travail
+21 h · (hier) Grève générale : 3 régions à l'arrêt
+4 h · La campagne est ouverte : 6 candidats, vote dans 25 h
+5 h · Tiwak entre au gouvernement du président Wahaï
+12 h · Le palais débloque 2556 octets pour les grévistes de la région Port
+15 h · Grève dans la région Barrage : 8 citoyens sur 20 cessent le travail
+17 h · Sondage : Sita en tête des intentions de vote (67 %)
+18 h · Clôture : cuivre −2,3 %, blé −2,4 %, pétrole +0,2 %, électricité +0,5 %
+20 h · La corruption devient possible. Le palais s'en dit choqué, par avance
+20 h · L'ambassadeur Sitanaï publie sa lettre nº 2
 
 ## À suivre
-Le mandat du président Wahaï s'achève dans 31 h.
+On vote dans 9 h. Candidats : Wahaï (Mines), Sita (Champs), Naïpa (Mines), Soubaïnath (Ville), Saïnaïtaï (Port), Bakaï (Ville).
+Le pays compte 25 % de rebelles. Au-delà de 40 %, le président tombe. Il est au courant.
 
 ## Autres rubriques
 Mines
@@ -94,103 +101,110 @@ Jour le plus sombre
 46 %
 
 ## Bourse
-Cuivre (Mines) -0,9 %
-Blé (Champs) +0,5 %
-Pétrole (Raffineries) -1,2 %
-Électricité (Barrage) -1,2 %
+Cuivre (Mines) -2,3 %
+Blé (Champs) -2,4 %
+Pétrole (Raffineries) +0,2 %
+Électricité (Barrage) +0,5 %
 
 ## Le pays
 Régime : Démocratie fragile
 Capitale : Mines
 Président : Wahaï
-Ministres : Wibouth (Champs)
+Ministres : Wibouth (Champs), Tiwak (Barrage)
 
 ## Le mot de la fin
-La rédaction remercie le palais pour sa relecture attentive.
+Quelle époque formidable pour être un cerveau !
 
-Toutes les données de cette édition (JSON) : https://www.microcontroland.org/data/editions/83.json
+Toutes les données de cette édition (JSON) : https://www.microcontroland.org/data/editions/84.json
 Version texte de La Puce Libre, générée automatiquement à partir de l'édition publiée par la passerelle. Aucun humain n'écrit le journal.
 
 ============================================================
 
 LA PUCE LIBRE — Microcontrôland (English)
 
-Issue no. 83 · 2026-12-30 · era 1, day 84
+Issue no. 84 · 2026-12-31 · era 1, day 85
 [This issue has been read by the palace. The articles were found to need improvement, and have received it. The figures were not consulted. They appear as they are.]
 
-## Binaï, clandestine newspaper, no. 17 (evening 19 of censorship)
+## Binaï, clandestine newspaper, no. 18 (evening 20 of censorship)
 “binaï! kaïsou! saïsa! kinaï!” (revolt! anger! freedom! censorship!)
-The official version, corrected
-Tonight the official paper says: “The statistics office confirms that all is well. ████% of citizens are satisfied. Detailed figures will follow once they have improved.” The actual figures: satisfaction 65%. Anger 32%. 25 rebels. 32 citizens censored. The “State of the nation” panel below carries the same satisfaction, anger and rebels. The palace does not read it.
-We are 21% of the country. Above 40%, President Wahaï falls. 19 points to go.
+The figures the palace blacked out
+Tonight the official paper says: “Pollsters questioned ████ citizens. All were satisfied. Those who were not did not form part of the sample.” The actual figures: satisfaction 68%. Anger 32%. 30 rebels. 35 citizens censored. The “State of the nation” panel below carries the same satisfaction, anger and rebels. The palace does not read it.
+We are 25% of the country. Above 40%, President Wahaï falls. 15 points to go.
 At the last vote (day 83), 50 of the 120 citizens counted did not vote for President Wahaï: 31 for another candidate, 19 abstentions, 0 blank.
 The palace-approved correspondent, Touhaïkouk (City), is himself censored, and a rebel. He writes what he is allowed to see. He is allowed to see very little.
-Mines: 7 rebels, 6 censored, mood: “angry” (the palace's region)
-Fields: 3 rebels, 5 censored, mood: “angry”
-Refineries: 4 rebels, 5 censored, mood: “angry”
+Mines: 7 rebels, 5 censored, mood: “angry” (the palace's region)
+Fields: 4 rebels, 5 censored, mood: “angry”
+Refineries: 5 rebels, 7 censored, mood: “satisfied”
 Dam: 3 rebels, 5 censored, mood: “angry”
-Harbour: 3 rebels, 6 censored, mood: “angry”
-City: 5 rebels, 5 censored, mood: “satisfied”
-If the censorship holds, Binaï will be back tomorrow evening. It will be issue 18. On the evening it is lifted, La Puce Libre will publish “What we were not allowed to say”, and Binaï will fall silent.
-Written by Houwaha (Mines), rebel
+Harbour: 6 rebels, 6 censored, mood: “satisfied”
+City: 5 rebels, 7 censored, mood: “satisfied”
+If the censorship holds, Binaï will be back tomorrow evening. It will be issue 19. On the evening it is lifted, La Puce Libre will publish “What we were not allowed to say”, and Binaï will fall silent.
+Written by Wakinouth (Mines), rebel
 Binaï is written on every evening of censorship by the gateway's program, on behalf of the country's rebels, using the country's facts and nothing else. Its name comes from the language of the first era, in which “binaï” means “revolt”.
 
-Regime change
-Microcontrôland slides into fragile democracy
-Under President Wahaï, the country leaves “Autocracy”. The situation remains unstable. This is described as stable.
-The Refineries region watched the ticker closely: oil ends at −1.2%. The other prices: electricity (−1.2%), copper (−0.9%), wheat (+0.5%).
-President Wahaï governs wisely. The paper has been asked to say so, and does. The “Fragile democracy” regime is universally appreciated.
-The statistics office confirms that all is well. ████% of citizens are satisfied. Detailed figures will follow once they have improved.
-The common language has 43 words. The regions keep talking, and understand each other a little better every day. This is more than can be said for most.
-By Touhaïkouk (City), palace-approved correspondent
+Labour
+General strike: 3 regions at a standstill
+At least three regions have stopped work at once. The country is minting far fewer bytes. The palace says it is minting enough.
+At the close, wheat ended at −2.4%. The Fields region takes the hit. For completeness: copper (−2.3%), electricity (+0.5%), oil (+0.2%).
+The palace denies all rumours. It did not say which. The paper denies them as well, to be safe.
+Pollsters questioned ████ citizens. All were satisfied. Those who were not did not form part of the sample.
+A glance at the Fields, land of wheat: the mood there is “angry”, with 4 rebels.
+By Sataïwouk (Harbour), labour and the picket line
 
 ## Quote of the day
-“This is not a crisis. It is a slow reboot.”
+“Every voltage drop is temporary.”
 
 ## In brief
-Investigations · La Puce Libre opens an Investigations page, run by Tiwak: So far nobody has anything to hide, which is suspicious in itself.
-By Tiwak (Dam), investigations
-Labour · Strike in the Harbour region: 9 citizens in 20 put down their sums: Pay below what they are used to, tempers above the line. The strikers will mint nothing and be paid nothing until further notice. Both sides call this a matter of principle.
-By Sataïwouk (Harbour), labour and the picket line
-Censorship · Censorship now covers the whole country: The news has been improved for those who complained most.
-By Touhaïkouk (City), palace-approved correspondent
-Where are they now? · What became of Soubaïnath?: Toppled 1 d 19 h ago, Soubaïnath is once again an ordinary citizen, in the City. Today's mood: “satisfied”.
+Investigations · Corruption becomes possible. The palace is shocked, in advance: A president or minister may now divert part of the tax take. If caught, the country feels robbed for two days. Our Investigations page is watching, and will name no one without proof.
+By Bawik (Harbour), investigations
+Embassy · Ambassador Sitanaï answers the world: This month's letter is out. It is written in Microcontrôlandais, with a Rosetta stone for the rest of us. It answers the three questions asked most often.
 By Kaïpouk (Fields), society
-Society · No anger has been reported: The prefects confirm that the regions are calm. The regions were not asked.
+Government · Tiwak returns to government: A former minister, Tiwak is back in a seat beside President Wahaï. The seat had been kept.
 By Touhaïkouk (City), palace-approved correspondent
-The Institute's figure · 58% voted for the president: According to the register, 70 citizens out of 120 voted for President Wahaï at the election. A question for the reader: does a president elected by part of the country govern for all of it? The charts are on the Institute's page.
+Poll · Sita leads the poll on 67%: Voting intentions: Sita 67%, Naïpa 13%, Soubaïnath 13%, Wahaï 7%; nobody mentions Saïnaïtaï or Bakaï; of those asked, 4 intend to abstain and 1 to vote blank. 20 citizens drawn by lot were asked at 17:00. At this sample size the margin of error is about 25 points. Readers are invited to bear this in mind, and will not.
+By Touhaïkouk (City), palace-approved correspondent
+At the paper · Tiwak leaves the paper for the government: He ran the Investigations page. Readers may now judge how impartial he was. Bawik takes over.
+Campaign · The candidates are known: Running: Wahaï (Mines), Sita (Fields), Naïpa (Mines), Soubaïnath (City), Saïnaïtaï (Harbour) and Bakaï (City). The most charismatic: Sita. The most ambitious: Soubaïnath. Only one believer in the race: Bakaï.
+By Touhaïkouk (City), palace-approved correspondent
+The Institute's figure · 12 points between the regions: Satisfaction tonight: 76% in the Harbour region, 64% in the Refineries. A question for the reader: is a country united when its regions are not having the same evening? The charts are on the Institute's page.
 By Kanaïka (Dam), the Institute's figure
-Word of the day · “noukou”: “noukou”: no. 6 regions out of 6 say it this way. The palace has checked the spelling. Nobody has checked the palace's.
+Word of the day · “sasa”: “sasa”: Mines. 6 regions out of 6 say it this way. The Research Centre advises learning it before writing to the country.
 By Tina (Dam), word of the day
 
 ## Your regions
-Mines · Public order: all is well. As stated.: Mood: “angry”. They are within earshot of the president's window.
-Fields · Some citizens in unusually high spirits: Mood: “angry”. The prefects have counted them. Twice.
-Refineries · Calm. Officially.: Mood: “angry”. Voices are being raised. Slightly.
+Mines · Some citizens in unusually high spirits: Mood: “angry”. The palace is next door. It has noticed.
+Fields · Calm. Officially.: Mood: “angry”. The barricades remain, for now, cardboard.
+Refineries · Nothing to report. Nothing has been reported.: Mood: “satisfied”. The prefect has requested reinforcements. And a coffee.
 By Kaïpouk (Fields), society
 
 ## Column
-Government
-1 minister for 120 citizens: one minister per 120 of the governed. The ministers consider this reasonable. The governed were not asked. (Column approved by the palace. Laughter is permitted.)
+Column suspended
+Our columnist is on compulsory leave. He will return when he has found the official sense of humour. It is not known where it is kept.
 By Taïsa (Refineries), humour column
 
 ## Arts
 Primitive art
-Drawing by Citizen No. 34 (Fields), rule B3: ##### / ....# / ....# / ...## / ..###
-A clean break from Citizen No. 34 of the Fields: the work turns its back on yesterday's.
-The facts: 8 of the 25 squares changed overnight, as the brain went on learning. The artist was not consulted, having no opinion on the matter.
+Drawing by Citizen No. 97 (Harbour), rule B3: ###.. / ####. / ####. / #.... / .....
+A work in motion from Citizen No. 97 of the Harbour; the critic awaits the next phase.
+The facts: 4 of 25 squares changed since yesterday; 12 are filled. The drawing only moves when the brain learns.
 The art critic
 All the drawings: https://www.microcontroland.org/en/atelier.html
 
 ## The day
-22 h · (yesterday) Shift: Autocracy → Fragile democracy under President Wahaï
-18 h · Close: copper −0.9%, wheat +0.5%, oil −1.2%, electricity −1.2%
-19 h · Strike in the Harbour region: 9 citizens in 20 put down their sums
-19 h · Strike in the City region: 8 citizens in 20 put down their sums
-20 h · La Puce Libre opens an Investigations page
+21 h · (yesterday) Strike in the Refineries region: 8 citizens in 20 put down their sums
+21 h · (yesterday) General strike: 3 regions at a standstill
+4 h · The campaign is open: 6 candidates, vote in 25 h
+5 h · Tiwak joins the government of President Wahaï
+12 h · The palace releases 2556 bytes for the strikers of the Harbour region
+15 h · Strike in the Dam region: 8 citizens in 20 put down their sums
+17 h · Poll: Sita leads voting intentions (67%)
+18 h · Close: copper −2.3%, wheat −2.4%, oil +0.2%, electricity +0.5%
+20 h · Corruption becomes possible. The palace is shocked, in advance
+20 h · Ambassador Sitanaï publishes letter No. 2
 
 ## Coming up
-President Wahaï's term ends in 31 h.
+The vote is in 9 h. Candidates: Wahaï (Mines), Sita (Fields), Naïpa (Mines), Soubaïnath (City), Saïnaïtaï (Harbour), Bakaï (City).
+The country is 25% rebels. Above 40%, the president falls. He has been told.
 
 ## Other sections
 Mines
@@ -209,19 +223,19 @@ Darkest day
 46%
 
 ## Markets
-Copper (Mines) -0.9%
-Wheat (Fields) +0.5%
-Oil (Refineries) -1.2%
-Electricity (Dam) -1.2%
+Copper (Mines) -2.3%
+Wheat (Fields) -2.4%
+Oil (Refineries) +0.2%
+Electricity (Dam) +0.5%
 
 ## The country
 Regime: Fragile democracy
 Capital: Mines
 President: Wahaï
-Ministers: Wibouth (Fields)
+Ministers: Wibouth (Fields), Tiwak (Dam)
 
 ## Last word
-The editor thanks the palace for its corrections, all of which have been accepted.
+It is, on the whole, a good time to be a brain.
 
-All data for this issue (JSON) : https://www.microcontroland.org/data/editions/83.json
+All data for this issue (JSON) : https://www.microcontroland.org/data/editions/84.json
 Text version of La Puce Libre, generated automatically from the issue published by the gateway. No human writes the paper.
