@@ -1,0 +1,53 @@
+# Microcontrôland : « Alerte du pays » (31/12/2026).
+# Contrôle de santé technique fait par GitHub, pas par la passerelle : il marche même si le pays est éteint.
+# Silence quand tout va bien (exécution verte). En cas de souci, l'exécution échoue et GitHub envoie son
+# courriel « Run failed » à Bran. Le détail est dans le résumé de l'exécution (onglet Actions).
+# Lecture seule : rien n'est écrit dans les dépôts, aucune issue n'est créée. Voir .github/alerte.py.
+name: Alerte du pays
+
+on:
+  schedule:
+    - cron: "40 19 * * *"   # soir : 20 h 40 à Paris en heure d'hiver
+    - cron: "40 18 * * *"   # soir : 20 h 40 à Paris en heure d'été
+    - cron: "10 7 * * *"    # matin : 8 h 10 à Paris en heure d'hiver (rappel si l'édition manque encore)
+    - cron: "10 6 * * *"    # matin : 8 h 10 à Paris en heure d'été
+  workflow_dispatch:
+    inputs:
+      quand:
+        description: "Rejouer comme à cette heure de Paris (AAAA-MM-JJ HH:MM), vide = maintenant"
+        required: false
+        default: ""
+      mode:
+        description: "soir (tout) ou matin (parution seulement)"
+        required: false
+        default: "soir"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: alerte
+  cancel-in-progress: false
+
+jobs:
+  alerte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: .github
+
+      - name: Contrôler la santé du pays
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          CRENEAU: ${{ github.event.schedule }}
+          QUAND: ${{ github.event.inputs.quand }}
+          MODE: ${{ github.event.inputs.mode }}
+        run: |
+          if [ -n "$CRENEAU" ]; then
+            python3 .github/alerte.py --creneau "$CRENEAU"
+          else
+            python3 .github/alerte.py --mode "${MODE:-soir}" --quand "$QUAND"
+          fi
