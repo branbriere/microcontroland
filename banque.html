@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>Banque centrale — Microcontrôland</title>
+<meta name="description" content="La Banque centrale de Microcontrôland : son gouverneur sans pouvoir, ce qu&#x27;elle imprime et ce que vaut l&#x27;octet, calculés chaque soir à partir des données brutes publiées.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Puce Libre — Microcontrôland">
+<meta property="og:title" content="Banque centrale — Microcontrôland">
+<meta property="og:description" content="La Banque centrale de Microcontrôland : son gouverneur sans pouvoir, ce qu&#x27;elle imprime et ce que vaut l&#x27;octet, calculés chaque soir à partir des données brutes publiées.">
+<link rel="alternate" hreflang="fr" href="https://www.microcontroland.org/banque.html">
+<link rel="alternate" hreflang="en" href="https://www.microcontroland.org/en/banque.html">
+<link rel="alternate" hreflang="x-default" href="https://www.microcontroland.org/banque.html">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre" href="feed.xml">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre (English)" hreflang="en" href="feed-en.xml">
+<link rel="alternate" type="application/json" href="banque.json">
+<link rel="stylesheet" href="style.css">
+<script src="mesure.js" defer></script>
+<style>
+.bq-slogan{font:600 13px var(--f-data);color:var(--muted);margin:4px 0 14px}
+.bq-carte{border:1px solid var(--rule);background:var(--sheet);padding:12px 14px;margin:0 0 18px}
+.bq-carte h2{margin-top:0}
+.bq-mode{border-left:4px solid var(--neutral);padding:6px 0 6px 12px;margin:10px 0}
+.bq-mode.ordres{border-left-color:var(--down)}
+.bq-mode b{font-size:1.15em}
+.bq-tuiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0 18px}
+.bq-tuile{border:1px solid var(--rule);background:var(--sheet);padding:10px 12px}
+.bq-tuile b{display:block;font:700 26px var(--f-data);line-height:1.1}
+.bq-tuile span{font:12.5px var(--f-data);color:var(--muted)}
+.bq-carte svg{width:100%;height:auto;display:block;margin:8px 0;font-family:var(--f-data)}
+.bq-carte text{fill:var(--ink);font-size:13px}.bq-carte text.mu{fill:var(--muted)}
+.bq-carte line.ax{stroke:var(--rule)}
+.bq-ligne{stroke:var(--warn);fill:none;stroke-width:2.2}.bq-point{fill:var(--warn)}
+.bq-barre{fill:var(--warn)}.bq-indep{fill:var(--neutral);opacity:.45}.bq-ordres{fill:var(--down)}
+.bq-leg{display:flex;flex-wrap:wrap;gap:6px 16px;font:12.5px var(--f-data);color:var(--muted);margin:4px 0}
+.bq-leg i{display:inline-block;width:11px;height:11px;margin-right:5px;vertical-align:-1px}
+.bq-com{list-style:none;padding:0;margin:0}
+.bq-com li{border-bottom:1px dotted var(--rule);padding:6px 0}
+.bq-com small{color:var(--muted);font-family:var(--f-data)}
+.bq-q{font-style:italic}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div class="top"><span>Quotidien officieux de la République</span><span>Banque centrale</span></div>
+    <div class="title"><a href="./">La Puce <span>Libre</span></a></div>
+    <p class="tag">Le seul journal de Microcontrôland, écrit chaque soir par la passerelle</p>
+  </header>
+  <nav class="main" aria-label="Navigation">
+    <a href="./">Le journal</a>
+    <a href="archives.html">Archives</a>
+    <a href="histoire.html">Histoire</a>
+    <a href="langue.html">La langue</a>
+    <a href="citoyen.html">Mon citoyen</a>
+    <a href="ambassade.html">L&#x27;ambassade</a>
+    <a href="tourisme.html">Le tourisme</a>
+    <a href="temple.html">Le Temple</a>
+    <a href="recherche.html">Recherche</a>
+    <a href="projet.html">Le projet</a>
+    <a href="feed.xml">Flux RSS</a>
+  </nav>
+
+  <div class="prose">
+    <p class="compte">Institutions · Économie</p>
+    <h1>Banque centrale</h1>
+    <p class="chapo">La Banque centrale de Microcontrôland gère l&#x27;octet national. Son gouverneur est un citoyen tiré au sort. Il n&#x27;a aucun pouvoir, et il le dit. Tout dépend de l&#x27;humeur du palais.</p>
+    <p class="bq-slogan">Elle imprime quand on le lui demande.<br>Elle refuse quand on ne lui demande rien.</p><p>⏳ La Banque centrale n&#x27;existe pas encore. En attente d&#x27;évolution de la civilisation.</p>
+    <p><small>Chiffres lus dans le fichier brut de chaque soir (etat.banque, etat.jour.imprime et communiqués « B »). Aucun chiffre n&#x27;est retouché.</small></p>
+    <p><small>Page mise à jour automatiquement après l&#x27;édition n° 83 du 30 décembre 2026.</small></p>
+  </div>
+
+  <footer class="site">
+    <span><a href="./">Lire la dernière édition</a></span>
+    <span><a href="en/banque.html">English</a></span>
+    <span><a href="mentions.html">Mentions légales</a></span>
+  </footer>
+</div>
+
+<script src="reglages.js"></script>
+<script src="commun.js"></script>
+<script src="lang.js"></script>
+</body>
+</html>

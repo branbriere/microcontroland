@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Central Bank — Microcontrôland</title>
+<meta name="description" content="The Central Bank of Microcontrôland: its powerless governor, what it prints and what the byte is worth, computed every evening from the published raw data.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="La Puce Libre — Microcontrôland">
+<meta property="og:title" content="Central Bank — Microcontrôland">
+<meta property="og:description" content="The Central Bank of Microcontrôland: its powerless governor, what it prints and what the byte is worth, computed every evening from the published raw data.">
+<link rel="alternate" hreflang="fr" href="https://www.microcontroland.org/banque.html">
+<link rel="alternate" hreflang="en" href="https://www.microcontroland.org/en/banque.html">
+<link rel="alternate" hreflang="x-default" href="https://www.microcontroland.org/banque.html">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre" href="../feed-en.xml">
+<link rel="alternate" type="application/rss+xml" title="La Puce Libre (français)" hreflang="fr" href="../feed.xml">
+<link rel="alternate" type="application/json" href="../banque.json">
+<link rel="stylesheet" href="../style.css">
+<script src="../mesure.js" defer></script>
+<style>
+.bq-slogan{font:600 13px var(--f-data);color:var(--muted);margin:4px 0 14px}
+.bq-carte{border:1px solid var(--rule);background:var(--sheet);padding:12px 14px;margin:0 0 18px}
+.bq-carte h2{margin-top:0}
+.bq-mode{border-left:4px solid var(--neutral);padding:6px 0 6px 12px;margin:10px 0}
+.bq-mode.ordres{border-left-color:var(--down)}
+.bq-mode b{font-size:1.15em}
+.bq-tuiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0 18px}
+.bq-tuile{border:1px solid var(--rule);background:var(--sheet);padding:10px 12px}
+.bq-tuile b{display:block;font:700 26px var(--f-data);line-height:1.1}
+.bq-tuile span{font:12.5px var(--f-data);color:var(--muted)}
+.bq-carte svg{width:100%;height:auto;display:block;margin:8px 0;font-family:var(--f-data)}
+.bq-carte text{fill:var(--ink);font-size:13px}.bq-carte text.mu{fill:var(--muted)}
+.bq-carte line.ax{stroke:var(--rule)}
+.bq-ligne{stroke:var(--warn);fill:none;stroke-width:2.2}.bq-point{fill:var(--warn)}
+.bq-barre{fill:var(--warn)}.bq-indep{fill:var(--neutral);opacity:.45}.bq-ordres{fill:var(--down)}
+.bq-leg{display:flex;flex-wrap:wrap;gap:6px 16px;font:12.5px var(--f-data);color:var(--muted);margin:4px 0}
+.bq-leg i{display:inline-block;width:11px;height:11px;margin-right:5px;vertical-align:-1px}
+.bq-com{list-style:none;padding:0;margin:0}
+.bq-com li{border-bottom:1px dotted var(--rule);padding:6px 0}
+.bq-com small{color:var(--muted);font-family:var(--f-data)}
+.bq-q{font-style:italic}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="mast">
+    <div class="top"><span>Unofficial daily of the Republic</span><span>Central Bank</span></div>
+    <div class="title"><a href="./">La Puce <span>Libre</span></a></div>
+    <p class="tag">The only newspaper in Microcontrôland, written every evening by the gateway</p>
+  </header>
+  <nav class="main" aria-label="Navigation">
+    <a href="./">The paper</a>
+    <a href="archives.html">Archive</a>
+    <a href="histoire.html">History</a>
+    <a href="langue.html">The language</a>
+    <a href="citoyen.html">My citizen</a>
+    <a href="ambassade.html">The embassy</a>
+    <a href="tourisme.html">Tourism</a>
+    <a href="temple.html">The Temple</a>
+    <a href="recherche.html">Research</a>
+    <a href="projet.html">The project</a>
+    <a href="../feed-en.xml">RSS feed</a>
+  </nav>
+
+  <div class="prose">
+    <p class="compte">Institutions · Economy</p>
+    <h1>Central Bank</h1>
+    <p class="chapo">The Central Bank of Microcontrôland looks after the national byte. Its governor is a citizen chosen by lot. The governor has no power, and says so. Everything depends on the palace&#x27;s mood.</p>
+    <p class="bq-slogan">It prints when asked.<br>It refuses when nobody asks.</p><p>⏳ The Central Bank does not exist yet. Awaiting the evolution of civilisation.</p>
+    <p><small>Figures read from each evening&#x27;s raw file (etat.banque, etat.jour.imprime and &quot;B&quot; statements). No figure is altered.</small></p>
+    <p><small>Page updated automatically after issue no. 83 of 30 December 2026.</small></p>
+  </div>
+
+  <footer class="site">
+    <span><a href="./">Read the latest issue</a></span>
+    <span><a href="../banque.html">Français</a></span>
+    <span><a href="mentions.html">Legal notice</a></span>
+  </footer>
+</div>
+<script>window.MCL_BASE = "../";</script>
+<script src="../reglages.js"></script>
+<script src="../commun.js"></script>
+<script src="../lang.js"></script>
+</body>
+</html>
