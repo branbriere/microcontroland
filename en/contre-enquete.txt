@@ -504,6 +504,7 @@ The investigator's verdict : Two presidents, twenty-five hours each: no curse an
 The investigator's notebook
 One card per election, revolt, palace coup or power vacuum, recomputed every evening from the published raw files. Figures, nothing but figures: the jokes are kept for the files.
 
+- 1 January 2027, 5 am · Election: Sita (Fields) elected with 71%, Wahaï defeated (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2027-01-01.json)
 - 29 December 2026, 3 am · Post-revolution election: Wahaï (Mines) elected with 69% (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-29.json)
 - 29 December 2026, 1 am · Revolt! President Soubaïnath toppled by 73 rebel brains (730k inhabitants) (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-29.json)
 - 28 December 2026, midnight · Post-revolution election: Soubaïnath (City) elected with 52% (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-28.json)

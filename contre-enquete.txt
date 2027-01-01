@@ -504,6 +504,7 @@ Verdict de l'enquêteur : Deux présidents, deux fois vingt-cinq heures : ni mal
 Le carnet de l'enquêteur
 Une fiche par élection, révolte, coup de palais ou vacance du pouvoir, recalculée chaque soir à partir des fichiers bruts publiés. Les chiffres, rien que les chiffres : l'humour est réservé aux dossiers.
 
+- 1er janvier 2027, 5 h · Élection : Sita (Champs) élu avec 71 %, Wahaï battu (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2027-01-01.json)
 - 29 décembre 2026, 3 h · Élection post-révolution : Wahaï (Mines) élu avec 69 % (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-29.json)
 - 29 décembre 2026, 1 h · Révolte ! Le président Soubaïnath est renversé par 73 cerveaux rebelles (730 k hab) (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-29.json)
 - 28 décembre 2026, 0 h · Élection post-révolution : Soubaïnath (Ville) élu avec 52 % (https://donnees.microcontroland.org/donnees/ere-001/quotidien/2026-12-28.json)
